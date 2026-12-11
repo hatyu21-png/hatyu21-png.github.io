@@ -103,7 +103,7 @@
 <style>
 /* VOICE everyday reference, calm and trustworthy, like a newspaper's explainer page
    IDEA a weekly explainer page: red tab, finding as headline, ruled panels, every number dated and sourced
-   PICTURE the AI講座 consultation jump drawn as two large bars, with the average contract beside it
+   PICTURE the AI講座 consultation jump drawn as large bars; every section gets its own drawn figure: icons, flows, scales
    COLOUR white, ink #121212, red #e3120b for warnings, slate #2e6f8e for facts, pale panels #e3ecf0; night #10191e
    TYPE Noto Serif JP 700 display + Noto Sans JP text
    LAYOUT laptop: title band, then chart panel full width with figures beside; phone: title, chart, figures stacked */
@@ -185,9 +185,88 @@ td.d{white-space:nowrap;font-weight:700}
 footer{background:var(--panel)}
 @media(max-width:860px){.hero,.split{grid-template-columns:minmax(0,1fr)}.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.grid2,.grid3,.call{grid-template-columns:minmax(0,1fr)}.srcs{columns:1}.bars{height:200px}table{font-size:14px}th,td{padding:8px 4px}}
+
+.ic{width:24px;height:24px;flex:none}
+.dot{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--panel);color:var(--slate);flex:none}
+.dot.r{color:var(--red)}
+.dot.big{width:56px;height:56px}
+.dot.big .ic{width:30px;height:30px}
+.ih{display:flex;gap:12px;align-items:center;margin-bottom:6px}
+.ih h3{margin:0}
+.callout{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;margin-top:10px}
+.callout b{font-family:"Noto Serif JP",serif;font-size:clamp(44px,6vw,64px);line-height:1;color:var(--red)}
+.callout span{font-size:15px;color:var(--sub)}
+.chart{position:relative}
+.mini{display:grid;gap:4px;margin:10px 0 4px}
+.mini div{display:grid;grid-template-columns:minmax(0,6.5em) minmax(0,1fr) auto;gap:8px;align-items:center;font-size:13px}
+.mini i{display:block;height:12px;background:var(--slate)}
+.mini .hot i{background:var(--red)}
+.mini em{font-style:normal;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ring{--p:49.3;width:76px;height:76px;border-radius:50%;flex:none;background:conic-gradient(var(--slate) calc(var(--p)*1%),var(--panel) 0);display:grid;place-items:center}
+.ring::after{content:"";width:52px;height:52px;border-radius:50%;background:var(--paper)}
+.fig1.row1{display:flex;gap:14px;align-items:center}
+.pct{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 40px;margin-bottom:24px}
+.pct .box{background:var(--panel);padding:18px}
+.pct h3{font-size:17px;margin-bottom:10px}
+.hb{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3.4em;gap:10px;align-items:center;margin-bottom:8px;font-size:15px}
+.hb .t{height:20px;background:var(--paper)}
+.hb .t i{display:block;height:100%;background:var(--slate)}
+.hb.hot .t i{background:var(--red)}
+.hb .v{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.axis{display:flex;justify-content:space-between;font-size:13px;color:var(--sub);margin-left:calc(11em + 10px);margin-right:calc(3.4em + 10px)}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:8px 0 28px;counter-reset:f}
+.st{position:relative;text-align:center;padding:0 8px}
+.st .dot{width:64px;height:64px;background:var(--paper);border:2px solid var(--slate)}
+.st .dot .ic{width:30px;height:30px}
+.st.end .dot{border-color:var(--red);color:var(--red);background:var(--paper)}
+.st:not(:last-child)::after{content:"";position:absolute;top:31px;left:calc(50% + 40px);right:calc(-50% + 40px);border-top:2px dashed var(--slate)}
+.st:not(:last-child)::before{content:"";position:absolute;top:26px;right:calc(-50% + 34px);border:6px solid transparent;border-left:9px solid var(--slate)}
+.st b{display:block;margin-top:8px;font-size:15px}
+.st span{display:block;font-size:13px;color:var(--sub)}
+.pair{background:var(--panel);padding:18px;margin-bottom:28px}
+.pair h3{margin-bottom:12px}
+.pr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 40px}
+.pr .ratio{font-family:"Noto Serif JP",serif;font-size:clamp(30px,4vw,40px);font-weight:700;color:var(--red);line-height:1.1}
+.card .ih{margin-bottom:8px}
+.meter{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;margin-top:12px}
+.meter i{height:14px;background:var(--rule)}
+.meter i.on{background:var(--red)}
+.meter-l{display:flex;justify-content:space-between;font-size:13px;color:var(--sub);margin-top:4px}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;position:relative;padding-bottom:16px}
+.tl li:not(:last-child)::before{content:"";position:absolute;left:21px;top:46px;bottom:2px;border-left:2px solid var(--rule)}
+.tl li:first-child .dot{background:var(--red);color:#fff}
+.tl p{margin:0}
+.co{display:grid;gap:12px;margin-top:10px}
+.co .r1{display:grid;grid-template-columns:minmax(0,1fr) 4em;gap:4px 12px;align-items:center}
+.co .tk{grid-column:1/-1;height:22px;background:var(--panel);position:relative}
+.co .tk i{display:block;height:100%;background:var(--slate)}
+.co .tk.none{background:repeating-linear-gradient(45deg,var(--panel) 0 6px,transparent 6px 12px);border:1px solid var(--rule)}
+.co .d{text-align:right;font-weight:700;font-family:"Noto Serif JP",serif;font-size:20px;white-space:nowrap}
+.co .d.r{color:var(--red)}
+.co small{font-size:14px}
+.scale{margin-top:12px}
+.scale .bar3{display:grid;grid-template-columns:4fr 6fr;height:26px}
+.scale .bar3 i{background:var(--panel)}
+.scale .bar3 i+i{background:var(--red)}
+.scale .lb{display:grid;grid-template-columns:4fr 6fr;font-size:13px;margin-top:4px}
+.scale .lb span+span{border-left:2px solid var(--ink);padding-left:6px}
+.tag.ok{background:var(--panel);color:var(--slate)}
+.teaser{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:12px 0 18px}
+.teaser div{display:flex;gap:10px;align-items:center;background:var(--panel);padding:10px 12px;font-size:15px;font-weight:500}
+.teaser .ic{color:var(--slate)}
+.go{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none}
+.go:focus-visible{outline:2px solid var(--slate);outline-offset:2px}
+a.tel{display:flex;gap:16px;align-items:center;color:#fff;text-decoration:none}
+a.tel:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+a.tel .ic{width:40px;height:40px}
+.tel .hint{font-size:14px;opacity:.9}
+@media(max-width:860px){.flow{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 0}.st:nth-child(2)::after,.st:nth-child(2)::before{display:none}.teaser{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.pct,.pr{grid-template-columns:minmax(0,1fr)}.hb{grid-template-columns:minmax(0,1fr) 3em}.hb .t{grid-column:1/-1;grid-row:2}.axis{margin-left:0;margin-right:0}.flow{grid-template-columns:minmax(0,1fr);gap:0}.st{display:grid;grid-template-columns:64px minmax(0,1fr);gap:4px 14px;text-align:left;padding:0 0 18px;align-items:center}.st b{margin:0}.st span{grid-column:2}.st .dot{grid-row:1/3}.st::after,.st::before{display:none}.st:not(:last-child)::after{display:block;top:66px;bottom:0;left:31px;right:auto;border-top:0;border-left:2px dashed var(--slate)}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-yen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 7 12 11.5 15.5 7M12 11.5V17M9 12h6M9 14.8h6"/></symbol><symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol><symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4h10v17M15 9h4v12M3 21h18M8 8h4M8 12h4M8 16h4"/></symbol><symbol id="i-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 12.5h18"/></symbol><symbol id="i-receipt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6M9 16h3"/></symbol><symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 2.5 20h19zM12 10v4.5M12 17.2v.3"/></symbol><symbol id="i-chip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M10 10h4v4h-4zM9 2.5V6M15 2.5V6M9 18v3.5M15 18v3.5M2.5 9H6M2.5 15H6M18 9h3.5M18 15h3.5"/></symbol><symbol id="i-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 16a4 4 0 0 1-.6-8 5.5 5.5 0 0 1 10.7-1.3A4 4 0 0 1 17 16zM9 20l1-2M13 20l1-2"/></symbol><symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.5h4l2 5-2.5 1.6a11 11 0 0 0 5.4 5.4L15.5 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5.5a2 2 0 0 1 2-2z"/></symbol><symbol id="i-ban" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></symbol><symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5"/></symbol><symbol id="i-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 10h19M6 15h4"/></symbol><symbol id="i-mega" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4h4l7 5V5L7 10zM17.5 9a4 4 0 0 1 0 6"/></symbol><symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5h16v11H9.5L4 20z"/><path d="M8 9h8M8 12h5"/></symbol><symbol id="i-video" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="13" height="12" rx="2"/><path d="M15.5 10.5 21 7.5v9l-5.5-3"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19.5 7"/></symbol><symbol id="i-pencil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4.5-1L19.5 8l-3.5-3.5L5 15.5zM14 6.5l3.5 3.5"/></symbol><symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.8-6.5 10-6.5S22 12 22 12s-3.8 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></symbol><symbol id="i-trend" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></symbol><symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-8-4.8-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.2 12 20 12 20z"/></symbol><symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol><symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v15H6a2 2 0 0 0-2 2 2 2 0 0 0 2 2h14"/></symbol><symbol id="i-undo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.5-5.8L4 8.5M4 3.5v5h5"/></symbol></svg>
 <header class="band" style="padding-bottom:0">
 <div class="wrap">
 <span class="tab">AIと副業のあつまるば</span>
@@ -206,14 +285,21 @@ footer{background:var(--panel)}
 <div class="hero">
 <div>
 <h2>AI講座を含む「ビジネス講座」の相談は、5年で約3倍に</h2>
+<div class="chart">
+<div class="callout"><b>約3倍</b><span>2020年度から2025年度で</span></div>
 <div class="bars" id="bars" role="img" aria-label="ビジネス講座の相談件数。2020年度1,169件、2025年度3,551件。2026年度は7月末までで1,121件。"><div class="bar"><b>1,169件</b><i data-h="27.0"></i></div><div class="bar hot"><b>3,551件</b><i data-h="82.0"></i></div><div class="bar"><b>1,121件</b><i data-h="25.9"></i></div></div>
+</div>
 <div class="yrs" id="yrs"><span>2020年度</span><span>2025年度</span><span>2026年度（7月末まで）</span></div>
 <p class="src">国民生活センター「ビジネス講座のトラブルにご注意」2026年9月16日。2026年度は7月31日までの登録分。相談件数で、すべてが詐欺と決まったものではありません。</p>
 </div>
 <div class="figs">
-<div class="fig1 r"><div class="n">87万円</div><div class="l">Web会議を含む電話勧誘で結んだビジネス講座の平均契約額（2025年度）。2020年度は60万円でした。</div><p class="src">国民生活センター、2026年9月16日</p></div>
-<div class="fig1 r"><div class="n">797.9億円</div><div class="l">SNS型投資詐欺の被害額（2026年上半期、暫定値）。前年同期より444.9億円増えています。</div><p class="src">警察庁、2026年7月31日</p></div>
-<div class="fig1"><div class="n">49.3%</div><div class="l">副業に会社の申請が必要な人のうち、申請していない人の割合。</div><p class="src">リスクワ調べ、339人、2026年1月（公募ガイドの記事）</p></div>
+<div class="fig1 r"><div class="n">87万円</div><div class="l">Web会議を含む電話勧誘で結んだビジネス講座の平均契約額（2025年度）。</div>
+<div class="mini" role="img" aria-label="平均契約額。2020年度60万円、2025年度87万円。"><div><span>2020年度</span><i style="width:69%"></i><em>60万円</em></div><div class="hot"><span>2025年度</span><i style="width:100%"></i><em>87万円</em></div></div>
+<p class="src">国民生活センター、2026年9月16日</p></div>
+<div class="fig1 r"><div class="n">797.9億円</div><div class="l">SNS型投資詐欺の被害額（2026年上半期、暫定値）。前年同期より444.9億円増えています。</div>
+<div class="mini" role="img" aria-label="SNS型投資詐欺の被害額。前年同期は約353億円、2026年上半期は797.9億円。"><div><span>前年同期</span><i style="width:44%"></i><em>約353億円</em></div><div class="hot"><span>2026年上半期</span><i style="width:100%"></i><em>797.9億円</em></div></div>
+<p class="src">警察庁、2026年7月31日。前年同期の額は、増えた額から計算しました。</p></div>
+<div class="fig1 row1"><div class="ring" role="img" aria-label="49.3パーセント"></div><div><div class="n">49.3%</div><div class="l">副業に会社の申請が必要な人のうち、申請していない人の割合。約半分です。</div><p class="src">リスクワ調べ、339人、2026年1月（公募ガイドの記事）</p></div></div>
 </div>
 </div>
 </div>
@@ -223,15 +309,22 @@ footer{background:var(--panel)}
 <div class="wrap">
 <h2>副業のリアル：多くの人がつまずく所</h2>
 <p class="intro">2026年に出た調査や相談から、副業をしている人、始めたい人の困り事をまとめました。上の3つは、どの調査でも上位に出てきます。</p>
-<div class="grid2" id="real-list"><div class="item"><span class="tag">稼げない</span><h3>手間のわりに収入が少ない</h3><p>副業で「心が折れた瞬間」の1位は「満足いく収入を得られない」。始める前の不安でも「安定して稼げるか」が40.1%で1位です。</p><p class="src">エムフロ調べ 497人 2026年6月（Forbes JAPAN）、フォーイット調べ 2,000人（livedoorニュース）</p></div><div class="item"><span class="tag">時間</span><h3>本業が忙しくて続かない</h3><p>副業をやめた理由の1位は、Z世代もY世代も「本業が忙しくて続ける時間がなかった」でした。</p><p class="src">僕と私と社調べ 7,000人 2026年4月（PR TIMES）</p></div><div class="item"><span class="tag">会社</span><h3>会社に言えない、バレるのが不安</h3><p>申請が必要な人の49.3%が未申請で、理由は「却下されそう」38.4%、「手続きが面倒」27.4%でした。住民税で会社に知られないかという質問も昔から多く見られます。</p><p class="src">リスクワ調べ 339人 2026年1月（公募ガイド）</p></div><div class="item"><span class="tag">仕事</span><h3>案件が取れない、応募が通らない</h3><p>「心が折れた瞬間」の4位が「案件をとれない」。人気の案件には募集の20倍以上の応募が来ることもあると紹介されています。</p><p class="src">Forbes JAPAN、GENAIブログ 2026年8月</p></div><div class="item"><span class="tag">税金</span><h3>確定申告や住民税がわからない</h3><p>「20万円以下でも申告は要るのか」「経費はどこまでか」という疑問への解説記事が数多くあります。2〜3月の確定申告の時期に向けて増える話題です。</p><p class="src">税理士ドットコム、freee</p></div><div class="item"><span class="tag">AI</span><h3>AIで仕事が減る、単価が下がる</h3><p>Webライターの最初の文字単価は0.1〜0.5円ほどという体験談や、AIに置き換えられて取引が終わった例が出ています。</p><p class="src">GENAIブログ 2026年8月、@IT 2026年2月</p></div></div>
+<div class="pct">
+<div class="box"><h3>始める前の不安、上位3つ</h3><div class="hb hot"><span>安定して稼げるか</span><div class="t"><i style="width:80.2%"></i></div><span class="v">40.1%</span></div><div class="hb"><span>継続できるか</span><div class="t"><i style="width:78.4%"></i></div><span class="v">39.2%</span></div><div class="hb"><span>時間管理</span><div class="t"><i style="width:65.6%"></i></div><span class="v">32.8%</span></div><div class="axis"><span>0%</span><span>25%</span><span>50%</span></div><p class="src">フォーイット調べ 2,000人（livedoorニュース）</p></div>
+<div class="box"><h3>会社に申請していない理由</h3><div class="hb hot"><span>却下されそう</span><div class="t"><i style="width:76.8%"></i></div><span class="v">38.4%</span></div><div class="hb"><span>手続きが面倒</span><div class="t"><i style="width:54.8%"></i></div><span class="v">27.4%</span></div><div class="hb"><span>詳しく知られたくない</span><div class="t"><i style="width:52.0%"></i></div><span class="v">26.0%</span></div><div class="axis"><span>0%</span><span>25%</span><span>50%</span></div><p class="src">リスクワ調べ 339人 2026年1月（公募ガイド）</p></div>
+</div>
+<div class="grid2" id="real-list"><div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-yen"/></svg></span><div><span class="tag">稼げない</span><h3>手間のわりに収入が少ない</h3></div></div><p>副業で「心が折れた瞬間」の1位は「満足いく収入を得られない」。始める前の不安でも「安定して稼げるか」が40.1%で1位です。</p><p class="src">エムフロ調べ 497人 2026年6月（Forbes JAPAN）、フォーイット調べ 2,000人（livedoorニュース）</p></div><div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg></span><div><span class="tag">時間</span><h3>本業が忙しくて続かない</h3></div></div><p>副業をやめた理由の1位は、Z世代もY世代も「本業が忙しくて続ける時間がなかった」でした。</p><p class="src">僕と私と社調べ 7,000人 2026年4月（PR TIMES）</p></div><div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg></span><div><span class="tag">会社</span><h3>会社に言えない、バレるのが不安</h3></div></div><p>申請が必要な人の49.3%が未申請で、理由は「却下されそう」38.4%、「手続きが面倒」27.4%でした。住民税で会社に知られないかという質問も昔から多く見られます。</p><p class="src">リスクワ調べ 339人 2026年1月（公募ガイド）</p></div><div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg></span><div><span class="tag">仕事</span><h3>案件が取れない、応募が通らない</h3></div></div><p>「心が折れた瞬間」の4位が「案件をとれない」。人気の案件には募集の20倍以上の応募が来ることもあると紹介されています。</p><p class="src">Forbes JAPAN、GENAIブログ 2026年8月</p></div><div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-receipt"/></svg></span><div><span class="tag">税金</span><h3>確定申告や住民税がわからない</h3></div></div><p>「20万円以下でも申告は要るのか」「経費はどこまでか」という疑問への解説記事が数多くあります。2〜3月の確定申告の時期に向けて増える話題です。</p><p class="src">税理士ドットコム、freee</p></div><div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-chip"/></svg></span><div><span class="tag">AI</span><h3>AIで仕事が減る、単価が下がる</h3></div></div><p>Webライターの最初の文字単価は0.1〜0.5円ほどという体験談や、AIに置き換えられて取引が終わった例が出ています。</p><p class="src">GENAIブログ 2026年8月、@IT 2026年2月</p></div></div>
 </div>
 </section>
 
 <section class="band sec" id="report">
 <div class="wrap">
 <h2>毎日の困り事レポート</h2>
-<p class="intro">副業とAIまわりで世の中の人が困っていることを毎日集めて、分析して載せています。最新は2026年12月11日の分です。</p>
-<p><a href="komarigoto.html"><b>困り事レポートを読む</b></a></p>
+<p class="intro">副業とAIまわりで世の中の人が困っていることを毎日集めて、分析して載せています。次の8つに分けて、日ごとの変化をグラフで見られます。</p>
+<div class="teaser">
+<div><svg class="ic" aria-hidden="true"><use href="#i-yen"/></svg>稼げない</div><div><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>時間が足りない</div><div><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>案件が取れない</div><div><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg>会社のルール</div><div><svg class="ic" aria-hidden="true"><use href="#i-receipt"/></svg>税金・申告</div><div><svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg>詐欺・高額な講座</div><div><svg class="ic" aria-hidden="true"><use href="#i-chip"/></svg>AIで仕事が変わる</div><div><svg class="ic" aria-hidden="true"><use href="#i-cloud"/></svg>お金やキャリアの不安</div>
+</div>
+<a class="go" href="komarigoto.html">困り事レポートを読む<svg class="ic" aria-hidden="true"><use href="#i-trend"/></svg></a>
 </div>
 </section>
 
@@ -239,33 +332,47 @@ footer{background:var(--panel)}
 <div class="wrap">
 <h2>AIで稼げるとうたう詐欺：よくある手口5つ</h2>
 <p class="intro">「AIで簡単に稼げる」は、多くの場合入口の売り文句です。中身は、高額な講座を売る、少しお金を渡して信用させてから払わせる、投資に誘ってお金を返さない、のどれかが多いです。</p>
-<div class="grid3" id="scam-list"><div class="card"><div class="no">手口1</div><h3>高額な「AI講座」「副業スクール」</h3><p>SNS広告からLINEなどへ誘われ、説明会やWeb会議で数十万〜100万円超の契約を分割払いで組まされます。副業の面接のはずが「AIの知識が必須」と有料研修を勧められた例もあります。</p><p class="src">国民生活センター 2026年9月16日</p></div><div class="card"><div class="no">手口2</div><h3>安い教材から高額サポートへ</h3><p>数千円〜1万円ほどの教材を入口に、電話やWeb会議で高額なコンサルやサポート契約へ進ませます。「月50万が当たり前」とうたった事業者に消費者庁が注意を呼びかけました。</p><p class="src">国民生活センター、消費者庁 2025年6月</p></div><div class="card"><div class="no">手口3</div><h3>「いいねを押すだけ」の副業</h3><p>約2,500円の報酬で信用させた後、「失敗したので連帯責任」と約50万円の入金を求めた例があります。遠隔操作アプリを入れさせ、借金をさせる例も。20〜30代に多い手口です。</p><p class="src">国民生活センター 2026年5月19日</p></div><div class="card"><div class="no">手口4</div><h3>「放っておくだけ」の自動売買ツール</h3><p>高額なツールを買わせ、利益が出ているように見せて追加で入金させ、最後はお金を引き出せなくなります。ツール代180万円、合計約500万円の例があります。</p><p class="src">堺市消費生活センター 2024年5月</p></div><div class="card"><div class="no">手口5</div><h3>有名人のなりすまし広告から投資へ</h3><p>有名人の顔や声を無断で使った広告から投資グループに誘います。振込先が個人名義、利益が出た後に「手数料」「税金」名目で入金を求めるのが特徴です。</p><p class="src">警察庁 2026年7月31日、国民生活センター 2026年9月1日</p></div></div>
+<h3>よくある流れ</h3>
+<div class="flow" role="img" aria-label="よくある流れ。SNSの広告から、LINEなどの個別チャットへ、説明会やWeb会議を経て、高額な契約や入金へ。">
+<div class="st"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-mega"/></svg></span><b>SNSの広告</b><span>「誰でも」「スマホだけ」</span></div>
+<div class="st"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg></span><b>LINEなどへ誘導</b><span>個別のチャットに移る</span></div>
+<div class="st"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-video"/></svg></span><b>説明会・Web会議</b><span>「今日だけ」と急かす</span></div>
+<div class="st end"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-yen"/></svg></span><b>高額な契約・入金</b><span>分割払いや借金も</span></div>
+</div>
+<div class="pair">
+<h3>少し渡して信用させ、大きく払わせる</h3>
+<div class="pr">
+<div><div class="mini" role="img" aria-label="いいね副業の例。受け取った報酬は約2,500円、求められた入金は約50万円。"><div><span>受け取った</span><i style="width:2px;min-width:2px"></i><em>約2,500円</em></div><div class="hot"><span>払わされた</span><i style="width:100%"></i><em>約50万円</em></div></div><p class="ratio">約200倍</p><p>「いいねを押すだけ」の副業の例です。</p><p class="src">国民生活センター 2026年5月19日</p></div>
+<div><div class="mini" role="img" aria-label="自動売買ツールの例。ツール代180万円、支払いの合計は約500万円。"><div><span>ツール代</span><i style="width:36%"></i><em>180万円</em></div><div class="hot"><span>支払いの合計</span><i style="width:100%"></i><em>約500万円</em></div></div><p class="ratio">約2.8倍</p><p>「放っておくだけ」の自動売買ツールの例です。</p><p class="src">堺市消費生活センター 2024年5月</p></div>
+</div>
+</div>
+<div class="grid3" id="scam-list"><div class="card"><div class="ih"><span class="dot r"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg></span><div class="no">手口1</div></div><h3>高額な「AI講座」「副業スクール」</h3><p>SNS広告からLINEなどへ誘われ、説明会やWeb会議で数十万〜100万円超の契約を分割払いで組まされます。副業の面接のはずが「AIの知識が必須」と有料研修を勧められた例もあります。</p><p class="src">国民生活センター 2026年9月16日</p></div><div class="card"><div class="ih"><span class="dot r"><svg class="ic" aria-hidden="true"><use href="#i-trend"/></svg></span><div class="no">手口2</div></div><h3>安い教材から高額サポートへ</h3><p>数千円〜1万円ほどの教材を入口に、電話やWeb会議で高額なコンサルやサポート契約へ進ませます。「月50万が当たり前」とうたった事業者に消費者庁が注意を呼びかけました。</p><p class="src">国民生活センター、消費者庁 2025年6月</p></div><div class="card"><div class="ih"><span class="dot r"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></span><div class="no">手口3</div></div><h3>「いいねを押すだけ」の副業</h3><p>約2,500円の報酬で信用させた後、「失敗したので連帯責任」と約50万円の入金を求めた例があります。遠隔操作アプリを入れさせ、借金をさせる例も。20〜30代に多い手口です。</p><p class="src">国民生活センター 2026年5月19日</p></div><div class="card"><div class="ih"><span class="dot r"><svg class="ic" aria-hidden="true"><use href="#i-chip"/></svg></span><div class="no">手口4</div></div><h3>「放っておくだけ」の自動売買ツール</h3><p>高額なツールを買わせ、利益が出ているように見せて追加で入金させ、最後はお金を引き出せなくなります。ツール代180万円、合計約500万円の例があります。</p><p class="src">堺市消費生活センター 2024年5月</p></div><div class="card"><div class="ih"><span class="dot r"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg></span><div class="no">手口5</div></div><h3>有名人のなりすまし広告から投資へ</h3><p>有名人の顔や声を無断で使った広告から投資グループに誘います。振込先が個人名義、利益が出た後に「手数料」「税金」名目で入金を求めるのが特徴です。</p><p class="src">警察庁 2026年7月31日、国民生活センター 2026年9月1日</p></div></div>
 <div class="split">
 <div>
 <h3>その誘い、立ち止まるサインがいくつある？</h3>
 <p class="note">当てはまるものにチェックを入れてください。チェックはこの画面の中だけで、どこにも送られません。</p>
 <div class="check" id="check"><label for="sign-0"><input type="checkbox" id="sign-0"><span>「誰でも」「スマホだけ」「放置で」「月○十万円」と、簡単さと金額を強く押している</span></label><label for="sign-1"><input type="checkbox" id="sign-1"><span>広告からLINEなどの個別チャットに移るよう言われた</span></label><label for="sign-2"><input type="checkbox" id="sign-2"><span>説明会や面接のはずが、講座やサポートの契約を勧められた</span></label><label for="sign-3"><input type="checkbox" id="sign-3"><span>「今日だけ」などと、その場で決めるよう急かされた</span></label><label for="sign-4"><input type="checkbox" id="sign-4"><span>月々の金額しか言わず、総額や解約条件をはっきり言わない</span></label><label for="sign-5"><input type="checkbox" id="sign-5"><span>「講座代はすぐ取り戻せる」と言われた</span></label><label for="sign-6"><input type="checkbox" id="sign-6"><span>稼ぐ前に、こちらが先にお金を払う必要がある</span></label><label for="sign-7"><input type="checkbox" id="sign-7"><span>振込先が個人名義の口座か、毎回変わる</span></label><label for="sign-8"><input type="checkbox" id="sign-8"><span>遠隔操作アプリを入れる、借金をするよう言われた</span></label><label for="sign-9"><input type="checkbox" id="sign-9"><span>有名人が勧めている投資だと言われた</span></label></div>
+<div class="meter" id="meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="meter-l" aria-hidden="true"><span>0</span><span>10</span></div>
 <div class="verdict" id="verdict" aria-live="polite"><span class="c">0</span>当てはまるものはまだありません。迷ったら、契約やお金を払う前に188へ相談できます。</div>
 <button class="btn" id="reset" type="button">チェックを外す</button>
 </div>
 <div id="paid">
 <h3>もう払ってしまったら</h3>
-<ol class="steps">
-<li><b>すぐ「188」に電話する。</b>近くの消費生活センターにつながります。詐欺の疑いが強いときは警察相談専用電話「#9110」も使えます。</li>
-<li><b>追加では払わない。</b>「出金には手数料が必要」「失敗したので連帯責任」も、さらにお金を取る手口です。</li>
-<li><b>証拠を残す。</b>広告の画面、チャットのやりとり、契約書、振込やカードの明細を保存します。</li>
-<li><b>カードで払ったなら、カード会社にも早めに連絡する。</b>支払いを止められるかは188で相談できます。</li>
-<li><b>「お金を取り戻します」という業者に注意する。</b>国民生活センターが2026年12月1日に、被害回復を期待させる業者とのトラブルについて注意を呼びかけています。</li>
+<ol class="tl">
+<li><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></span><p><b>すぐ「188」に電話する。</b>近くの消費生活センターにつながります。詐欺の疑いが強いときは警察相談専用電話「#9110」も使えます。</p></li>
+<li><span class="dot r"><svg class="ic" aria-hidden="true"><use href="#i-ban"/></svg></span><p><b>追加では払わない。</b>「出金には手数料が必要」「失敗したので連帯責任」も、さらにお金を取る手口です。</p></li>
+<li><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-doc"/></svg></span><p><b>証拠を残す。</b>広告の画面、チャットのやりとり、契約書、振込やカードの明細を保存します。</p></li>
+<li><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-card"/></svg></span><p><b>カードで払ったなら、カード会社にも早めに連絡する。</b>支払いを止められるかは188で相談できます。</p></li>
+<li><span class="dot r"><svg class="ic" aria-hidden="true"><use href="#i-undo"/></svg></span><p><b>「お金を取り戻します」という業者に注意する。</b>国民生活センターが2026年12月1日に、被害回復を期待させる業者とのトラブルについて注意を呼びかけています。</p></li>
 </ol>
 <h3 style="margin-top:20px">クーリング・オフの期間</h3>
 <p class="note">契約の形で、無条件に解約できる期間が変わります。法律で決まった書面を受け取った日から数えます。</p>
-<div class="scroll"><table>
-<thead><tr><th>契約の形</th><th>期間</th></tr></thead>
-<tbody>
-<tr><td>電話勧誘販売（Web会議での勧誘が当たる場合があります）</td><td class="d">8日</td></tr>
-<tr><td>業務提供誘引販売（「仕事を紹介するので稼げる」と誘われ、そのための講座や商品を買った）</td><td class="d">20日</td></tr>
-<tr><td>通信販売（広告を見て自分でネットから申し込んだ）</td><td class="d">なし</td></tr>
-</tbody></table></div>
+<div class="co">
+<div class="r1"><small>電話勧誘販売（Web会議での勧誘が当たる場合があります）</small><span class="d">8日</span><div class="tk"><i style="width:40%"></i></div></div>
+<div class="r1"><small>業務提供誘引販売（「仕事を紹介するので稼げる」と誘われ、そのための講座や商品を買った）</small><span class="d">20日</span><div class="tk"><i style="width:100%"></i></div></div>
+<div class="r1"><small>通信販売（広告を見て自分でネットから申し込んだ）</small><span class="d r">なし</span><div class="tk none"></div></div>
+</div>
 <p class="src">消費者庁「特定商取引法ガイド」。ネットで申し込んだ場合でも、あきらめずにまず188へ相談するのがおすすめです。</p>
 </div>
 </div>
@@ -277,9 +384,11 @@ footer{background:var(--panel)}
 <h2>始める前に知っておくこと</h2>
 <p class="intro">会社員が副業を始めるときに、あとで困りやすい3つです。</p>
 <div class="grid3">
-<div class="item"><span class="tag">会社のルール</span><h3>就業規則で申請が必要か確かめる</h3><p>会社は、働きすぎによる健康への影響、情報漏えい、本業との利益相反を理由に副業を認めないことがあります。</p><p class="src">労働政策研究・研修機構 資料シリーズNo.307、2026年9月9日</p></div>
-<div class="item"><span class="tag">税金</span><h3>副業の所得が年20万円を超えたら確定申告</h3><p>給与を1か所から受け取っている人は、給与以外の所得の合計が20万円を超えると確定申告が必要です。所得は売上から経費を引いた額です。20万円以下でも、住民税の申告は別に必要とされています。</p><p class="src">国税庁 タックスアンサーNo.1900、freeeの解説</p></div>
-<div class="item"><span class="tag">働く時間</span><h3>アルバイトの副業は労働時間が合算される</h3><p>スキマバイトなど雇われて働く副業は、本業と労働時間が合算されます。会社に伝えずに働くと、懲戒や働きすぎのリスクがあると解説されています。</p><p class="src">弁護士ドットコムニュース、2025年12月6日</p></div>
+<div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg></span><div><span class="tag">会社のルール</span><h3>就業規則で申請が必要か確かめる</h3></div></div><p>会社は、働きすぎによる健康への影響、情報漏えい、本業との利益相反を理由に副業を認めないことがあります。</p><p class="src">労働政策研究・研修機構 資料シリーズNo.307、2026年9月9日</p></div>
+<div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-receipt"/></svg></span><div><span class="tag">税金</span><h3>副業の所得が年20万円を超えたら確定申告</h3></div></div><p>給与を1か所から受け取っている人は、給与以外の所得の合計が20万円を超えると確定申告が必要です。所得は売上から経費を引いた額です。20万円以下でも、住民税の申告は別に必要とされています。</p>
+<div class="scale" role="img" aria-label="副業の所得が20万円以下なら住民税の申告、20万円を超えたら確定申告。"><div class="bar3"><i></i><i></i></div><div class="lb"><span>20万円以下：住民税の申告</span><span>20万円を超えたら：確定申告</span></div></div>
+<p class="src">国税庁 タックスアンサーNo.1900、freeeの解説</p></div>
+<div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg></span><div><span class="tag">働く時間</span><h3>アルバイトの副業は労働時間が合算される</h3></div></div><p>スキマバイトなど雇われて働く副業は、本業と労働時間が合算されます。会社に伝えずに働くと、懲戒や働きすぎのリスクがあると解説されています。</p><p class="src">弁護士ドットコムニュース、2025年12月6日</p></div>
 </div>
 </div>
 </section>
@@ -289,10 +398,10 @@ footer{background:var(--panel)}
 <h2>AIを副業に使うときの考え方</h2>
 <p class="intro">ここはこのサイトの考えです。AIは「時間がない」という困り事を少し軽くできますが、収入を約束するものではありません。</p>
 <div class="grid2">
-<div class="item"><h3>下書きと整理に使う</h3><p>文章の下書き、長い資料の要約、アイデア出しなど、時間のかかる最初の一歩をAIに任せると、限られた時間を仕上げに回せます。</p></div>
-<div class="item"><h3>事実と数字は自分で確かめる</h3><p>AIはもっともらしい間違いを書くことがあります。数字や固有名詞は、元の発表や公式ページで確認してから使います。</p></div>
-<div class="item"><h3>会社やお客さんの情報は入れない</h3><p>本業の資料や取引先の情報をAIに入力すると、情報漏えいになるおそれがあります。会社のルールも確かめておきます。</p></div>
-<div class="item"><h3>AIで代わりがきく仕事だけに頼らない</h3><p>経験10年以上のライターが「AIで内製する」と取引を終えられた例が報じられています。自分の経験や確認の手間に価値がある仕事を選ぶと続けやすくなります。</p><p class="src">@IT、2026年2月5日</p></div>
+<div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-pencil"/></svg></span><div><span class="tag ok">こう使う</span><h3>下書きと整理に使う</h3></div></div><p>文章の下書き、長い資料の要約、アイデア出しなど、時間のかかる最初の一歩をAIに任せると、限られた時間を仕上げに回せます。</p></div>
+<div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-eye"/></svg></span><div><span class="tag ok">こう使う</span><h3>事実と数字は自分で確かめる</h3></div></div><p>AIはもっともらしい間違いを書くことがあります。数字や固有名詞は、元の発表や公式ページで確認してから使います。</p></div>
+<div class="item"><div class="ih"><span class="dot r"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg></span><div><span class="tag r">気をつける</span><h3>会社やお客さんの情報は入れない</h3></div></div><p>本業の資料や取引先の情報をAIに入力すると、情報漏えいになるおそれがあります。会社のルールも確かめておきます。</p></div>
+<div class="item"><div class="ih"><span class="dot r"><svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg></span><div><span class="tag r">気をつける</span><h3>AIで代わりがきく仕事だけに頼らない</h3></div></div><p>経験10年以上のライターが「AIで内製する」と取引を終えられた例が報じられています。自分の経験や確認の手間に価値がある仕事を選ぶと続けやすくなります。</p><p class="src">@IT、2026年2月5日</p></div>
 </div>
 </div>
 </section>
@@ -302,9 +411,9 @@ footer{background:var(--panel)}
 <h2>発信や講座で副業にするなら</h2>
 <p class="intro">AIや副業の知識を発信したり教えたりする側になるときの注意です。</p>
 <div class="grid3">
-<div class="item"><span class="tag r">広告の表示</span><h3>広告だと分かるように書く</h3><p>広告であることを隠して第三者のふりで紹介すると、ステルスマーケティングとして景品表示法違反になります（2023年10月から）。</p><p class="src">消費者庁</p></div>
-<div class="item"><span class="tag r">収入の表示</span><h3>根拠のない「稼げる」は書かない</h3><p>「月○万円」のような表示は、根拠がないと景品表示法の優良誤認に当たるおそれがあります。総額と解約条件をはっきり書くことが信頼につながります。</p><p class="src">消費者庁 景品表示法ガイドブック（2026年3月改訂）</p></div>
-<div class="item"><span class="tag r">避けたいもの</span><h3>「お金を取り戻します」系はやらない</h3><p>被害回復を期待させる業者について、契約を急がせる、高額な費用を求める、お金がほとんど戻らないといった相談が寄せられ、注意が呼びかけられています。</p><p class="src">国民生活センター、2026年12月1日</p></div>
+<div class="item"><div class="ih"><span class="dot r"><svg class="ic" aria-hidden="true"><use href="#i-mega"/></svg></span><div><span class="tag r">広告の表示</span><h3>広告だと分かるように書く</h3></div></div><p>広告であることを隠して第三者のふりで紹介すると、ステルスマーケティングとして景品表示法違反になります（2023年10月から）。</p><p class="src">消費者庁</p></div>
+<div class="item"><div class="ih"><span class="dot r"><svg class="ic" aria-hidden="true"><use href="#i-yen"/></svg></span><div><span class="tag r">収入の表示</span><h3>根拠のない「稼げる」は書かない</h3></div></div><p>「月○万円」のような表示は、根拠がないと景品表示法の優良誤認に当たるおそれがあります。総額と解約条件をはっきり書くことが信頼につながります。</p><p class="src">消費者庁 景品表示法ガイドブック（2026年3月改訂）</p></div>
+<div class="item"><div class="ih"><span class="dot r"><svg class="ic" aria-hidden="true"><use href="#i-undo"/></svg></span><div><span class="tag r">避けたいもの</span><h3>「お金を取り戻します」系はやらない</h3></div></div><p>被害回復を期待させる業者について、契約を急がせる、高額な費用を求める、お金がほとんど戻らないといった相談が寄せられ、注意が呼びかけられています。</p><p class="src">国民生活センター、2026年12月1日</p></div>
 </div>
 </div>
 </section>
@@ -321,8 +430,8 @@ footer{background:var(--panel)}
 <div class="wrap">
 <h2>困ったときの相談先</h2>
 <div class="call">
-<div class="tel"><div class="n">188</div><p>消費者ホットライン。近くの消費生活センターにつながります。契約や解約で困ったときに。</p></div>
-<div class="tel s"><div class="n">#9110</div><p>警察相談専用電話。詐欺の疑いが強いときや、脅されているときに。</p></div>
+<a class="tel" href="tel:188"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><div><div class="n">188</div><p>消費者ホットライン。近くの消費生活センターにつながります。契約や解約で困ったときに。</p><p class="hint">押すと電話をかけられます</p></div></a>
+<a class="tel s" href="tel:%239110"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><div><div class="n">#9110</div><p>警察相談専用電話。詐欺の疑いが強いときや、脅されているときに。</p><p class="hint">押すと電話をかけられます</p></div></a>
 </div>
 </div>
 </section>
@@ -331,7 +440,7 @@ footer{background:var(--panel)}
 <div class="wrap grid2">
 <div>
 <h2>更新のお知らせ</h2>
-<ul class="log" id="log-list"><li><b>2026年12月11日</b> 毎日の困り事レポートのページを作りました。副業とAIまわりの困り事を毎日集めて、分析して載せます。</li><li><b>2026年12月11日</b> よくある質問を6つ足しました。AIや検索エンジンが内容を読み取りやすいよう、ページの作りも整えました。</li><li><b>2026年12月11日</b> サイトを公開しました。今月の数字、副業の困り事6つ、詐欺の手口5つ、始める前の注意、相談先をまとめています。</li><li><b>2026年12月1日</b> 国民生活センターが、被害回復をうたう業者とのトラブルについて注意を呼びかけました（「払ってしまったら」に反映）。</li></ul>
+<ul class="log" id="log-list"><li><b>2026年12月11日</b> 文字を読まなくても分かるよう、グラフ、流れの図、アイコンを足しました。中身の数字と出典は変えていません。</li><li><b>2026年12月11日</b> 毎日の困り事レポートのページを作りました。副業とAIまわりの困り事を毎日集めて、分析して載せます。</li><li><b>2026年12月11日</b> よくある質問を6つ足しました。AIや検索エンジンが内容を読み取りやすいよう、ページの作りも整えました。</li><li><b>2026年12月11日</b> サイトを公開しました。今月の数字、副業の困り事6つ、詐欺の手口5つ、始める前の注意、相談先をまとめています。</li><li><b>2026年12月1日</b> 国民生活センターが、被害回復をうたう業者とのトラブルについて注意を呼びかけました（「払ってしまったら」に反映）。</li></ul>
 </div>
 <div>
 <h2>このページについて</h2>
@@ -352,71 +461,15 @@ footer{background:var(--panel)}
 
 <script>
 {
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const bars=[{y:'2020年度',v:1169},{y:'2025年度',v:3551,hot:1},{y:'2026年度（7月末まで）',v:1121}];
-const max=3551;
-document.getElementById('bars').innerHTML=bars.map(b=>`<div class="bar${b.hot?' hot':''}"><b>${b.v.toLocaleString('ja-JP')}件</b><i data-h="${(b.v/max*82).toFixed(1)}"></i></div>`).join('');
-document.getElementById('yrs').innerHTML=bars.map(b=>`<span>${esc(b.y)}</span>`).join('');
 requestAnimationFrame(()=>requestAnimationFrame(()=>{for(const i of document.querySelectorAll('.bar i'))i.style.height=i.dataset.h+'%'}));
-
-const real=[
-{t:'稼げない',h:'手間のわりに収入が少ない',p:'副業で「心が折れた瞬間」の1位は「満足いく収入を得られない」。始める前の不安でも「安定して稼げるか」が40.1%で1位です。',s:'エムフロ調べ 497人 2026年6月（Forbes JAPAN）、フォーイット調べ 2,000人（livedoorニュース）'},
-{t:'時間',h:'本業が忙しくて続かない',p:'副業をやめた理由の1位は、Z世代もY世代も「本業が忙しくて続ける時間がなかった」でした。',s:'僕と私と社調べ 7,000人 2026年4月（PR TIMES）'},
-{t:'会社',h:'会社に言えない、バレるのが不安',p:'申請が必要な人の49.3%が未申請で、理由は「却下されそう」38.4%、「手続きが面倒」27.4%でした。住民税で会社に知られないかという質問も昔から多く見られます。',s:'リスクワ調べ 339人 2026年1月（公募ガイド）'},
-{t:'仕事',h:'案件が取れない、応募が通らない',p:'「心が折れた瞬間」の4位が「案件をとれない」。人気の案件には募集の20倍以上の応募が来ることもあると紹介されています。',s:'Forbes JAPAN、GENAIブログ 2026年8月'},
-{t:'税金',h:'確定申告や住民税がわからない',p:'「20万円以下でも申告は要るのか」「経費はどこまでか」という疑問への解説記事が数多くあります。2〜3月の確定申告の時期に向けて増える話題です。',s:'税理士ドットコム、freee'},
-{t:'AI',h:'AIで仕事が減る、単価が下がる',p:'Webライターの最初の文字単価は0.1〜0.5円ほどという体験談や、AIに置き換えられて取引が終わった例が出ています。',s:'GENAIブログ 2026年8月、@IT 2026年2月'}
-];
-document.getElementById('real-list').innerHTML=real.map(r=>`<div class="item"><span class="tag">${esc(r.t)}</span><h3>${esc(r.h)}</h3><p>${esc(r.p)}</p><p class="src">${esc(r.s)}</p></div>`).join('');
-
-const scams=[
-{h:'高額な「AI講座」「副業スクール」',p:'SNS広告からLINEなどへ誘われ、説明会やWeb会議で数十万〜100万円超の契約を分割払いで組まされます。副業の面接のはずが「AIの知識が必須」と有料研修を勧められた例もあります。',s:'国民生活センター 2026年9月16日'},
-{h:'安い教材から高額サポートへ',p:'数千円〜1万円ほどの教材を入口に、電話やWeb会議で高額なコンサルやサポート契約へ進ませます。「月50万が当たり前」とうたった事業者に消費者庁が注意を呼びかけました。',s:'国民生活センター、消費者庁 2025年6月'},
-{h:'「いいねを押すだけ」の副業',p:'約2,500円の報酬で信用させた後、「失敗したので連帯責任」と約50万円の入金を求めた例があります。遠隔操作アプリを入れさせ、借金をさせる例も。20〜30代に多い手口です。',s:'国民生活センター 2026年5月19日'},
-{h:'「放っておくだけ」の自動売買ツール',p:'高額なツールを買わせ、利益が出ているように見せて追加で入金させ、最後はお金を引き出せなくなります。ツール代180万円、合計約500万円の例があります。',s:'堺市消費生活センター 2024年5月'},
-{h:'有名人のなりすまし広告から投資へ',p:'有名人の顔や声を無断で使った広告から投資グループに誘います。振込先が個人名義、利益が出た後に「手数料」「税金」名目で入金を求めるのが特徴です。',s:'警察庁 2026年7月31日、国民生活センター 2026年9月1日'}
-];
-document.getElementById('scam-list').innerHTML=scams.map((c,i)=>`<div class="card"><div class="no">手口${i+1}</div><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p><p class="src">${esc(c.s)}</p></div>`).join('');
-
-const signs=['「誰でも」「スマホだけ」「放置で」「月○十万円」と、簡単さと金額を強く押している','広告からLINEなどの個別チャットに移るよう言われた','説明会や面接のはずが、講座やサポートの契約を勧められた','「今日だけ」などと、その場で決めるよう急かされた','月々の金額しか言わず、総額や解約条件をはっきり言わない','「講座代はすぐ取り戻せる」と言われた','稼ぐ前に、こちらが先にお金を払う必要がある','振込先が個人名義の口座か、毎回変わる','遠隔操作アプリを入れる、借金をするよう言われた','有名人が勧めている投資だと言われた'];
-const ck=document.getElementById('check'),vd=document.getElementById('verdict');
-ck.innerHTML=signs.map((s,i)=>`<label for="sign-${i}"><input type="checkbox" id="sign-${i}"><span>${esc(s)}</span></label>`).join('');
+const ck=document.getElementById('check'),vd=document.getElementById('verdict'),mt=[...document.querySelectorAll('#meter i')];
 const upd=()=>{const n=ck.querySelectorAll('input:checked').length;
+mt.forEach((c,i)=>c.classList.toggle('on',i<n));
 vd.className='verdict'+(n?' r':'');
-vd.innerHTML=n===0?'<span class="c">0</span>当てはまるものはまだありません。迷ったら、契約やお金を払う前に188へ相談できます。':n===1?'<span class="c">1</span>つ当てはまります。その場では決めず、一度立ち止まるのが安全です。':`<span class="c">${n}</span>つ当てはまります。お金を払う前に、188（消費者ホットライン）に相談するのがおすすめです。`};
+vd.innerHTML=n===0?'<span class="c">0</span>当てはまるものはまだありません。迷ったら、契約やお金を払う前に188へ相談できます。':n===1?'<span class="c">1</span>つ当てはまります。その場では決めず、一度立ち止まるのが安全です。':'<span class="c">'+n+'</span>つ当てはまります。お金を払う前に、188（消費者ホットライン）に相談するのがおすすめです。'};
 ck.addEventListener('change',upd);
 document.getElementById('reset').addEventListener('click',()=>{for(const i of ck.querySelectorAll('input'))i.checked=false;upd()});
 upd();
-
-const log=[
-{d:'2026年12月11日',t:'毎日の困り事レポートのページを作りました。副業とAIまわりの困り事を毎日集めて、分析して載せます。'},
-{d:'2026年12月11日',t:'よくある質問を6つ足しました。AIや検索エンジンが内容を読み取りやすいよう、ページの作りも整えました。'},
-{d:'2026年12月11日',t:'サイトを公開しました。今月の数字、副業の困り事6つ、詐欺の手口5つ、始める前の注意、相談先をまとめています。'},
-{d:'2026年12月1日',t:'国民生活センターが、被害回復をうたう業者とのトラブルについて注意を呼びかけました（「払ってしまったら」に反映）。'}
-];
-document.getElementById('log-list').innerHTML=log.map(l=>`<li><b>${esc(l.d)}</b> ${esc(l.t)}</li>`).join('');
-
-const src=[
-['国民生活センター「ビジネス講座のトラブルにご注意」2026年9月16日','https://www.kokusen.go.jp/news/data/n-20260916_3.html'],
-['国民生活センター「簡単なタスクで稼げるとうたう副業トラブルに注意！」2026年5月19日','https://www.kokusen.go.jp/news/data/n-20260519_1.html'],
-['国民生活センター「消費者被害の回復を期待させる広告や勧誘を行う事業者とのトラブルにご注意」2026年12月1日','https://www.kokusen.go.jp/news/data/n-20261201_1.html'],
-['国民生活センター「儲け話に関するトラブルにご注意！」','https://www.kokusen.go.jp/soudan_now/data/moukebanashi.html'],
-['警察庁 令和8年上半期のSNS型投資・ロマンス詐欺（暫定値）2026年7月31日','https://www.npa.go.jp/bureau/safetylife/sos47/new-topics/260731/01.html'],
-['消費者庁 特定商取引法ガイド（クーリング・オフ）','https://www.no-trouble.caa.go.jp/what/'],
-['消費者庁 ステルスマーケティングは景品表示法違反となります','https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing'],
-['国税庁 No.1900 給与所得者で確定申告が必要な人','https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1900.htm'],
-['freee 副業所得20万円以下でも確定申告と住民税の申告は必要?','https://www.freee.co.jp/personal-business/guide/articles/8924/'],
-['労働政策研究・研修機構 資料シリーズNo.307 2026年9月9日','https://www.jil.go.jp/institute/siryo/2026/307.html'],
-['弁護士ドットコムニュース（スキマバイトと副業）2025年12月6日','https://www.bengo4.com/c_5/n_19713/'],
-['Forbes JAPAN（エムフロ調査）2026年7月22日','https://forbesjapan.com/articles/detail/101102'],
-['エキサイトニュース／PR TIMES（僕と私と社 調査）2026年5月15日','https://www.excite.co.jp/news/article/Prtimes_2026-05-15-71963-237/'],
-['livedoorニュース（フォーイット調査）','https://news.livedoor.com/article/detail/31901516/'],
-['公募ガイド（リスクワ調査）2026年2月5日','https://koubo.jp/article/53273'],
-['GENAIブログ（Webライターの副業）2026年8月','https://genai-ai.co.jp/ai-kanri/blog/web-writer-side-job/'],
-['@IT（AI内製で取引終了の例）2026年2月5日','https://atmarkit.itmedia.co.jp/ait/articles/2601/29/news011.html'],
-['スマートウォッチライフ（国民生活センター発表の要約）','https://www.smartwatchlife.jp/80738/']
-];
-document.getElementById('src-list').innerHTML=src.map(([t,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('');
 }
 </script>
 </body>

@@ -2,11 +2,19 @@
 """Build komarigoto.html from data/reports.json.
 Usage: python3 -I data/build.py SITE_DIR
 Daily update: add a new report (newest first) to data/reports.json, run this, commit.
+Each report: {date, summary[], stats[] (optional: {n, l, who, url}, 2 to 4 key figures), items[{cat,text,who,date,url}]}.
 """
 import json, sys, html, re, os
 site = sys.argv[1]
 d = json.load(open(os.path.join(site, 'data', 'reports.json'), encoding='utf-8'))
 cats = {c['id']: c['name'] for c in d['categories']}
+ICON = {'money':'yen','time':'clock','work':'bag','company':'building','tax':'receipt','scam':'alert','ai':'chip','anxiety':'cloud'}
+idx = open(os.path.join(site, 'index.html'), encoding='utf-8').read()
+sprite = re.search(r'<svg width="0" height="0"[\s\S]*?</svg>', idx).group(0)
+def ic(cat):
+    return f'<svg class="ic" aria-hidden="true"><use href="#i-{ICON.get(cat, "alert")}"/></svg>'
+def dot(cat):
+    return f'<span class="dot{" r" if cat == "scam" else ""}">{ic(cat)}</span>'
 reports = sorted(d['reports'], key=lambda r: r['date'], reverse=True)
 e = html.escape
 def jdate(s):
@@ -16,11 +24,25 @@ def jdate(s):
     if len(p) > 1: out += f'{int(p[1])}月'
     if len(p) > 2: out += f'{int(p[2])}日'
     return out
-style = re.search(r'<style>([\s\S]*?)</style>', open(os.path.join(site, 'index.html'), encoding='utf-8').read()).group(1)
+style = re.search(r'<style>([\s\S]*?)</style>', idx).group(1)
 style = re.sub(r'/\*[\s\S]*?\*/', '', style, count=1)
 style += '''
 .rows{display:grid;gap:10px;margin-top:12px}
-.row{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 3.5em;gap:12px;align-items:center}
+.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 3.5em;gap:12px;align-items:center}
+.row .nm{display:flex;gap:8px;align-items:center}
+.row .nm .ic{color:var(--slate)}
+.row.today .bar2 i{background:var(--red)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:12px;margin:14px 0 18px}
+.stat{background:var(--paper);padding:14px 16px}
+.stat .n{font-family:"Noto Serif JP",serif;font-size:clamp(30px,4vw,40px);font-weight:700;line-height:1.1;white-space:nowrap}
+.stat .pb{height:8px;background:var(--panel);margin:8px 0}
+.stat .pb i{display:block;height:100%;background:var(--slate)}
+.stat .l{font-size:15px}
+.tiles{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}
+.tiles span{display:inline-flex;gap:6px;align-items:center;background:var(--paper);padding:6px 10px;font-size:14px;font-weight:500}
+.tiles .ic{width:20px;height:20px;color:var(--slate)}
+.tiles .s .ic{color:var(--red)}
+.items li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px}
 .row .bar2{height:18px;background:var(--panel)}
 .row .bar2 i{display:block;height:100%;background:var(--slate)}
 .row .num{text-align:right;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
@@ -39,16 +61,30 @@ for r in reports:
 latest_cats = {it['cat'] for it in latest['items']}
 mx = max(total.values()) if total else 1
 rows = ''.join(
-    f'<div class="row"><div>{e(cats[c])}{"<span class=\"new\">今日も</span>" if c in latest_cats else ""}</div>'
+    f'<div class="row{" today" if c in latest_cats else ""}"><div class="nm">{ic(c)}{e(cats[c])}{"<span class=\"new\">今日も</span>" if c in latest_cats else ""}</div>'
     f'<div class="bar2"><i style="width:{n/mx*100:.0f}%"></i></div><div class="num">{n}件</div></div>'
     for c, n in sorted(total.items(), key=lambda x: -x[1]))
 def items_html(r):
     return ''.join(
-        f'<li><span class="tag">{e(cats[it["cat"]])}</span><p>{e(it["text"])}</p>'
-        f'<p class="src">出典：<a href="{e(it["url"])}" target="_blank" rel="noopener">{e(it["who"])}</a>（{e(jdate(it["date"]))}）</p></li>'
+        f'<li>{dot(it["cat"])}<div><span class="tag{" r" if it["cat"] == "scam" else ""}">{e(cats[it["cat"]])}</span><p>{e(it["text"])}</p>'
+        f'<p class="src">出典：<a href="{e(it["url"])}" target="_blank" rel="noopener">{e(it["who"])}</a>（{e(jdate(it["date"]))}）</p></div></li>'
         for it in r['items'])
+def stats_html(r):
+    out = ''
+    for st in r.get('stats', []):
+        n = st['n']
+        pb = ''
+        if n.endswith('%'):
+            try: pb = f'<div class="pb"><i style="width:{float(n[:-1]):.1f}%"></i></div>'
+            except ValueError: pb = ''
+        out += (f'<div class="stat"><div class="n">{e(n)}</div>{pb}<div class="l">{e(st["l"])}</div>'
+                f'<p class="src"><a href="{e(st["url"])}" target="_blank" rel="noopener">{e(st["who"])}</a></p></div>')
+    return f'<div class="stats">{out}</div>' if out else ''
+def tiles_html(r):
+    return '<div class="tiles" aria-label="見つけた困り事の分類">' + ''.join(
+        f'<span class="{"s" if it["cat"] == "scam" else ""}">{ic(it["cat"])}{e(cats[it["cat"]])}</span>' for it in r['items']) + '</div>'
 arts = ''.join(
-    f'<article id="d-{e(r["date"])}"><h2>{e(jdate(r["date"]))}の困り事</h2>'
+    f'<article id="d-{e(r["date"])}"><h2>{e(jdate(r["date"]))}の困り事</h2>{stats_html(r) if r is not latest else ""}'
     f'<h3>分析</h3><ul class="sum">{"".join(f"<li>{e(s)}</li>" for s in r["summary"])}</ul>'
     f'<h3>見つけた困り事（{len(r["items"])}件）</h3><ul class="items">{items_html(r)}</ul></article>'
     for r in reports)
@@ -79,6 +115,7 @@ page = f'''<!DOCTYPE html>
 <style>{style}</style>
 </head>
 <body>
+{sprite}
 <header class="band" style="padding-bottom:0"><div class="wrap">
 <a class="tab" href="./" style="text-decoration:none">AIと副業のあつまるば</a>
 <h1>副業とAIの困り事レポート</h1>
@@ -89,7 +126,7 @@ page = f'''<!DOCTYPE html>
 <main>
 <section class="band" id="latest"><div class="wrap">
 <div class="hero" style="grid-template-columns:minmax(0,1fr)">
-<div><h2>{e(jdate(latest['date']))}の分析</h2><ul class="sum">{"".join(f"<li>{e(s)}</li>" for s in latest["summary"])}</ul></div>
+<div><h2>{e(jdate(latest['date']))}の分析</h2>{stats_html(latest)}<h3>今日見つけた困り事（{len(latest['items'])}件）</h3>{tiles_html(latest)}<h3>読み取れること</h3><ul class="sum">{"".join(f"<li>{e(s)}</li>" for s in latest["summary"])}</ul></div>
 </div></div></section>
 <section class="band sec" id="trend"><div class="wrap">
 <h2>これまでの傾向</h2>
