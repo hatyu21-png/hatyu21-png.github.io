@@ -90,6 +90,14 @@ ld = json.dumps({"@context":"https://schema.org","@type":"WebPage","name":"資�
 page = f'''<!DOCTYPE html>
 <html lang="ja">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RQ995YD4LJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+  gtag('config', 'G-RQ995YD4LJ');
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>資格・タイプ別 副業サイトの選び方｜はじめて副業ナビ</title>
