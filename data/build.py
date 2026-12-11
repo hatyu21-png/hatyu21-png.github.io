@@ -3,6 +3,8 @@
 Usage: python3 -I data/build.py SITE_DIR
 Daily update: add a new report (newest first) to data/reports.json, run this, commit.
 Each report: {date, summary[], stats[] (optional: {n, l, who, url}, 2 to 4 key figures), items[{cat,text,who,date,url}]}.
+Ad slots: an <aside class="ad"> with <!-- AD:name --> stays hidden until ad code replaces the comment.
+AD_PREVIEW=1 shows the empty slots for a preview.
 """
 import json, sys, html, re, os
 site = sys.argv[1]
@@ -16,6 +18,10 @@ def ic(cat):
 def dot(cat):
     return f'<span class="dot{" r" if cat == "scam" else ""}">{ic(cat)}</span>'
 reports = sorted(d['reports'], key=lambda r: r['date'], reverse=True)
+AD_PREVIEW = os.environ.get('AD_PREVIEW') == '1'
+def ADSLOT(name):
+    inner = '<div class="ad-ph">広告の枠（公開サイトでは、広告を入れるまで表示されません）</div>' if AD_PREVIEW else f'<!-- AD:{name} -->'
+    return f'<aside class="ad" aria-label="広告"><span class="adl">広告</span><div class="ad-in">{inner}</div></aside>'
 e = html.escape
 def jdate(s):
     if not s: return '日付記載なし'
@@ -133,6 +139,7 @@ page = f'''<!DOCTYPE html>
 <p class="intro">分類ごとに、これまで見つけた記事や調査の数です。世の中での多さそのものではなく、このページで集めた数です。「今日も」は最新の日にも見つかった分類です。</p>
 <div class="rows">{rows}</div>
 </div></section>
+{ADSLOT("report-1")}
 <section class="band sec" id="log"><div class="wrap">
 <h2 style="margin-bottom:0">日付ごとの記録</h2>
 {arts}

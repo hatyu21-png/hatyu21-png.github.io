@@ -4,6 +4,8 @@ Usage: python3 -I data/build_sites.py SITE_DIR
 Ads: set "ad": true on a service only when its link becomes an affiliate link.
 The page then shows a 広告 label next to that link, adds rel="sponsored",
 and the notice at the top changes to say the page has ad links.
+Ad slots: an <aside class="ad"> with <!-- AD:name --> stays hidden until ad code replaces the comment.
+AD_PREVIEW=1 shows the empty slots for a preview.
 """
 import json, sys, html, re, os
 site = sys.argv[1]
@@ -12,6 +14,10 @@ idx = open(os.path.join(site, 'index.html'), encoding='utf-8').read()
 style = re.search(r'<style>([\s\S]*?)</style>', idx).group(1)
 style = re.sub(r'/\*[\s\S]*?\*/', '', style, count=1)
 sprite = re.search(r'<svg width="0" height="0"[\s\S]*?</svg>', idx).group(0)
+AD_PREVIEW = os.environ.get('AD_PREVIEW') == '1'
+def ADSLOT(name):
+    inner = '<div class="ad-ph">広告の枠（公開サイトでは、広告を入れるまで表示されません）</div>' if AD_PREVIEW else f'<!-- AD:{name} -->'
+    return f'<aside class="ad" aria-label="広告"><span class="adl">広告</span><div class="ad-in">{inner}</div></aside>'
 e = html.escape
 S = {s['id']: s for s in d['services']}
 def ic(n): return f'<svg class="ic" aria-hidden="true"><use href="#i-{e(n)}"/></svg>'
@@ -116,6 +122,7 @@ page = f'''<!DOCTYPE html>
 <p class="intro">当てはまるタイプの下にあるサイトを押すと、そのサイトの説明に移ります。どのタイプにどのサイトが向くかは、このサイトの考えです。</p>
 <div class="types">{types}</div>
 </div></section>
+{ADSLOT("guide-1")}
 <section class="band sec" id="keep"><div class="wrap">
 <h2>1万円の売上で、手元に残る額の目安</h2>
 <p class="intro">手数料の率がわかっているサイトで、1万円分の仕事や売上から手数料を引いた額です。振込手数料などは含めていません。クラウドワークスは10万円以下の部分の率（20%）に消費税を足して計算しました。</p>
@@ -133,6 +140,7 @@ page = f'''<!DOCTYPE html>
 <p class="intro">何ができるか、手数料、気をつけることをまとめました。申し込む前に、必ず公式ページの最新の内容も見てください。</p>
 <div class="svc">{services}</div>
 </div></section>
+{ADSLOT("guide-2")}
 <section class="band sec" id="how"><div class="wrap">
 <h2>このページについて</h2>
 <p class="note">紹介しているのは、運営会社や国がはっきりしているサービスだけです。「誰でも月○万円」のような、稼げる額を約束する話は載せていません。手数料や条件は変わることがあるので、使う前に公式ページで確かめてください。お金を先に払わせる副業の誘いは、トップページの「詐欺の見分け方」も見てください。</p>
