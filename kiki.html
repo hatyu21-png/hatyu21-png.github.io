@@ -221,7 +221,10 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 @media(max-width:720px){.hello{grid-template-columns:minmax(0,1fr)}.hello svg{max-width:220px;order:-1}}
 :root{--leaf1:light-dark(#3cc47c,#2fa866);--leaf2:light-dark(#22a565,#1d8a55);--leaf3:light-dark(#7fdc9a,#4cc07a);--bark:light-dark(#8a5a3b,#a8714c);--barklight:light-dark(#a8714c,#c48a60);--grass:light-dark(#bdeccd,#1f4a35)}
 .hub{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px) minmax(0,1fr);align-items:stretch;margin-top:18px}
-.tree{width:100%;height:auto;display:block}
+.tree{width:100%;height:auto;display:block;position:relative}
+.treesvg{width:100%;height:auto;display:block}
+.sign{position:absolute;left:50%;top:66%;transform:translate(-50%,-50%) rotate(-3deg);display:flex;gap:8px;align-items:center;background:var(--sun);color:var(--ink);border:3px solid var(--bark);border-radius:14px;padding:8px 12px;font-family:"M PLUS Rounded 1c",sans-serif;font-weight:800;font-size:15px;line-height:1.25;text-decoration:none;box-shadow:0 4px 0 var(--bark);white-space:nowrap}
+.sign:hover,.sign:focus-visible{background:var(--sunsoft);outline:none}
 .side{display:grid;grid-template-rows:repeat(4,minmax(0,1fr));align-items:center;gap:6px}
 .door{display:flex;gap:12px;align-items:center;background:var(--paper);border:3px solid var(--bark);border-radius:20px;padding:10px 14px;color:var(--ink);text-decoration:none;min-height:64px}
 .side.l .door{flex-direction:row-reverse;text-align:right}
@@ -303,7 +306,7 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 <p style="margin:8px 0 0">この場合、相場が4%不利に動くだけで、損は10万円になり、預けたお金と同じ額です。相場が急に動くと、預けた額を上回る損が出ることもあると金融庁は説明しています。</p>
 </div>
 <div class="notice" style="margin-top:16px"><svg class="ic" aria-hidden="true"><use href="#i-eye"/></svg><p style="margin:0">FXで損をする人の割合について、国や公的機関が出した信頼できる数字は、このページを作った時点では見つけられませんでした。数字がない分、「損をすることがある」「預けた額以上に損することもある」という公式の説明だけを載せています。</p></div>
-<p class="src">出典：<a href="https://www.fsa.go.jp/ordinary/iwagai/index.html" target="_blank" rel="noopener">金融庁「外国為替証拠金取引について」</a>。計算例はこのサイトによるものです。このページは投資を勧めるものでも、避けるよう指示するものでもありません。</p>
+<p class="src">商品ごとの損をした人の割合は<a href="nagare.html">稼げる話のお金の流れ</a>にまとめています。出典：<a href="https://www.fsa.go.jp/ordinary/iwagai/index.html" target="_blank" rel="noopener">金融庁「外国為替証拠金取引について」</a>。計算例はこのサイトによるものです。このページは投資を勧めるものでも、避けるよう指示するものでもありません。</p>
 </div></section>
 <section class="band sec" id="ask"><div class="wrap">
 <h2>困ったときの相談先</h2>

@@ -117,7 +117,7 @@ page = f'''<!DOCTYPE html>
 <p style="margin:8px 0 0">この場合、相場が4%不利に動くだけで、損は10万円になり、預けたお金と同じ額です。相場が急に動くと、預けた額を上回る損が出ることもあると金融庁は説明しています。</p>
 </div>
 <div class="notice" style="margin-top:16px">{ic("eye")}<p style="margin:0">FXで損をする人の割合について、国や公的機関が出した信頼できる数字は、このページを作った時点では見つけられませんでした。数字がない分、「損をすることがある」「預けた額以上に損することもある」という公式の説明だけを載せています。</p></div>
-<p class="src">出典：<a href="{FSA_FX}" target="_blank" rel="noopener">金融庁「外国為替証拠金取引について」</a>。計算例はこのサイトによるものです。このページは投資を勧めるものでも、避けるよう指示するものでもありません。</p>
+<p class="src">商品ごとの損をした人の割合は<a href="nagare.html">稼げる話のお金の流れ</a>にまとめています。出典：<a href="{FSA_FX}" target="_blank" rel="noopener">金融庁「外国為替証拠金取引について」</a>。計算例はこのサイトによるものです。このページは投資を勧めるものでも、避けるよう指示するものでもありません。</p>
 </div></section>
 <section class="band sec" id="ask"><div class="wrap">
 <h2>困ったときの相談先</h2>

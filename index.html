@@ -339,7 +339,10 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 @media(max-width:720px){.hello{grid-template-columns:minmax(0,1fr)}.hello svg{max-width:220px;order:-1}}
 :root{--leaf1:light-dark(#3cc47c,#2fa866);--leaf2:light-dark(#22a565,#1d8a55);--leaf3:light-dark(#7fdc9a,#4cc07a);--bark:light-dark(#8a5a3b,#a8714c);--barklight:light-dark(#a8714c,#c48a60);--grass:light-dark(#bdeccd,#1f4a35)}
 .hub{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px) minmax(0,1fr);align-items:stretch;margin-top:18px}
-.tree{width:100%;height:auto;display:block}
+.tree{width:100%;height:auto;display:block;position:relative}
+.treesvg{width:100%;height:auto;display:block}
+.sign{position:absolute;left:50%;top:66%;transform:translate(-50%,-50%) rotate(-3deg);display:flex;gap:8px;align-items:center;background:var(--sun);color:var(--ink);border:3px solid var(--bark);border-radius:14px;padding:8px 12px;font-family:"M PLUS Rounded 1c",sans-serif;font-weight:800;font-size:15px;line-height:1.25;text-decoration:none;box-shadow:0 4px 0 var(--bark);white-space:nowrap}
+.sign:hover,.sign:focus-visible{background:var(--sunsoft);outline:none}
 .side{display:grid;grid-template-rows:repeat(4,minmax(0,1fr));align-items:center;gap:6px}
 .door{display:flex;gap:12px;align-items:center;background:var(--paper);border:3px solid var(--bark);border-radius:20px;padding:10px 14px;color:var(--ink);text-decoration:none;min-height:64px}
 .side.l .door{flex-direction:row-reverse;text-align:right}
@@ -367,7 +370,7 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 <p class="meta">最終更新 2026年12月11日 ・ 数字は各出典の発表どおりです</p>
 <div class="hub">
 <div class="side l"><a class="door" href="shikaku.html#type"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg></span><span><b>タイプで選ぶ</b><small>まず試したい人、得意がある人</small></span></a><a class="door" href="shikaku.html#qual"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg></span><span><b>資格で選ぶ</b><small>簿記、FP、語学など</small></span></a><a class="door" href="horidashi.html"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg></span><span><b>掘り出しサイト</b><small>検索の上に出にくい良いページ</small></span></a><a class="door root" href="#start"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg></span><span><b>始める前に</b><small>会社のルールと税金</small></span></a></div>
-<svg class="tree" viewBox="0 0 600 480" role="img" aria-label="大きな木の枝と根が、8つの入口につながっている絵。入口は、タイプで選ぶ、資格で選ぶ、掘り出しサイト、始める前に、困り事レポート、だまされないために、このサイトについて、相談先とつながる">
+<div class="tree"><svg class="treesvg" viewBox="0 0 600 480" role="img" aria-label="大きな木の枝と根が、8つの入口につながっている絵。木の幹には「稼げる話のお金の流れ」の看板。入口は、タイプで選ぶ、資格で選ぶ、掘り出しサイト、始める前に、困り事レポート、だまされないために、このサイトについて、相談先とつながる">
 <ellipse cx="300" cy="462" rx="250" ry="22" fill="var(--grass)"/>
 <g fill="none" stroke="var(--bark)" stroke-linecap="round">
 <path d="M296 236C220 200 120 90 0 60" stroke-width="16"/>
@@ -394,13 +397,13 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 <g fill="var(--sun)"><circle cx="232" cy="150" r="11"/><circle cx="360" cy="140" r="11"/><circle cx="300" cy="96" r="11"/><circle cx="276" cy="220" r="11"/><circle cx="404" cy="214" r="11"/></g>
 <g fill="var(--red)"><circle cx="190" cy="210" r="9"/><circle cx="336" cy="188" r="9"/><circle cx="412" cy="110" r="9"/></g>
 <g fill="var(--leaf1)"><circle cx="70" cy="82" r="14"/><circle cx="530" cy="82" r="14"/><circle cx="64" cy="190" r="12"/><circle cx="536" cy="190" r="12"/></g>
-</svg>
+</svg><a class="sign" href="nagare.html"><svg class="ic" aria-hidden="true"><use href="#i-yen"/></svg><span>稼げる話の<br>お金の流れ</span></a></div>
 <div class="side r"><a class="door" href="komarigoto.html"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-trend"/></svg></span><span><b>困り事レポート</b><small>毎日集めて分析</small></span></a><a class="door warn" href="kiki.html"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg></span><span><b>だまされないために</b><small>詐欺とお金の危機管理</small></span></a><a class="door" href="#about"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg></span><span><b>このサイトについて</b><small>まじめな人のための約束</small></span></a><a class="door root" href="#connect"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></span><span><b>相談先とつながる</b><small>公的な窓口を紹介</small></span></a></div>
 </div>
 </div>
 </header>
 <nav aria-label="ページ内の目次"><div class="in">
-<a href="#now">今月の数字</a><a href="#real">副業のリアル</a><a href="shikaku.html">副業サイトの選び方</a><a href="komarigoto.html">困り事レポート</a><a href="kiki.html">お金と詐欺の危機管理</a><a href="horidashi.html">掘り出しサイト</a><a href="#scam">詐欺の見分け方</a><a href="#paid">払ってしまったら</a><a href="#start">始める前に</a><a href="#ai">AIの使い方</a><a href="#send">発信する側へ</a><a href="#connect">相談先</a><a href="#about">このサイトについて</a><a href="#faq">よくある質問</a><a href="#sources">出典</a>
+<a href="#now">今月の数字</a><a href="#real">副業のリアル</a><a href="shikaku.html">副業サイトの選び方</a><a href="komarigoto.html">困り事レポート</a><a href="kiki.html">お金と詐欺の危機管理</a><a href="horidashi.html">掘り出しサイト</a><a href="nagare.html">稼げる話のお金の流れ</a><a href="#scam">詐欺の見分け方</a><a href="#paid">払ってしまったら</a><a href="#start">始める前に</a><a href="#ai">AIの使い方</a><a href="#send">発信する側へ</a><a href="#connect">相談先</a><a href="#about">このサイトについて</a><a href="#faq">よくある質問</a><a href="#sources">出典</a>
 </div></nav>
 
 <main>
@@ -615,7 +618,7 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 <div class="wrap grid2">
 <div>
 <h2>更新のお知らせ</h2>
-<ul class="log" id="log-list"><li><b>2026年12月11日</b> 検索の上のほうに出にくい、信頼できるページを集めた「掘り出しサイト」を作りました。</li><li><b>2026年12月11日</b> 詐欺の手口やFXなどのリスクをまとめた「お金と詐欺の危機管理」のページと、「このサイトについて」を足しました。</li><li><b>2026年12月11日</b> 資格や得意なことから向いている副業サイトを選べる「副業サイトの選び方」のページを作りました。</li><li><b>2026年12月11日</b> サイト名を「はじめて副業ナビ」に変え、明るい見た目にしました。文字を読まなくても分かるよう、グラフ、流れの図、アイコンも足しました。中身の数字と出典は変えていません。</li><li><b>2026年12月11日</b> 毎日の困り事レポートのページを作りました。副業とAIまわりの困り事を毎日集めて、分析して載せます。</li><li><b>2026年12月11日</b> よくある質問を6つ足しました。AIや検索エンジンが内容を読み取りやすいよう、ページの作りも整えました。</li><li><b>2026年12月11日</b> サイトを公開しました。今月の数字、副業の困り事6つ、詐欺の手口5つ、始める前の注意、相談先をまとめています。</li><li><b>2026年12月1日</b> 国民生活センターが、被害回復をうたう業者とのトラブルについて注意を呼びかけました（「払ってしまったら」に反映）。</li></ul>
+<ul class="log" id="log-list"><li><b>2026年12月11日</b> 「稼げる」という発信の裏にあるお金の流れと、FX、デイトレード、ビットコイン、投資信託で損をした人の割合をまとめた「稼げる話のお金の流れ」のページを作りました。</li><li><b>2026年12月11日</b> 検索の上のほうに出にくい、信頼できるページを集めた「掘り出しサイト」を作りました。</li><li><b>2026年12月11日</b> 詐欺の手口やFXなどのリスクをまとめた「お金と詐欺の危機管理」のページと、「このサイトについて」を足しました。</li><li><b>2026年12月11日</b> 資格や得意なことから向いている副業サイトを選べる「副業サイトの選び方」のページを作りました。</li><li><b>2026年12月11日</b> サイト名を「はじめて副業ナビ」に変え、明るい見た目にしました。文字を読まなくても分かるよう、グラフ、流れの図、アイコンも足しました。中身の数字と出典は変えていません。</li><li><b>2026年12月11日</b> 毎日の困り事レポートのページを作りました。副業とAIまわりの困り事を毎日集めて、分析して載せます。</li><li><b>2026年12月11日</b> よくある質問を6つ足しました。AIや検索エンジンが内容を読み取りやすいよう、ページの作りも整えました。</li><li><b>2026年12月11日</b> サイトを公開しました。今月の数字、副業の困り事6つ、詐欺の手口5つ、始める前の注意、相談先をまとめています。</li><li><b>2026年12月1日</b> 国民生活センターが、被害回復をうたう業者とのトラブルについて注意を呼びかけました（「払ってしまったら」に反映）。</li></ul>
 </div>
 <div>
 <h2>このページについて</h2>
