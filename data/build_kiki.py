@@ -135,3 +135,6 @@ page = f'''<!DOCTYPE html>
 '''
 open(os.path.join(site, 'kiki.html'), 'w', encoding='utf-8').write(page)
 print('built kiki.html:', len(d['alerts']), 'alerts')
+# simple look (see data/simple.py)
+import runpy as _rp
+_rp.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'simple.py'))['apply'](os.path.join(site, 'kiki.html'))

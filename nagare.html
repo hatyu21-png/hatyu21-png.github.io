@@ -247,6 +247,49 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 @media(max-width:480px){.hub{grid-template-columns:minmax(0,1fr)}}
 
 
+/* MAP: the tree is the menu */
+.map{max-width:680px;margin:18px auto 0}
+.mapsvg{display:block;width:100%;height:auto}
+.mapsvg .pin rect{fill:var(--paper);stroke:var(--ink);stroke-width:2.5}
+.mapsvg .pin text{font-size:23px;font-weight:700;fill:var(--ink);text-anchor:middle;dominant-baseline:central}
+.mapsvg .pin.warn rect{stroke:var(--red);stroke-width:3}
+.mapsvg .pin.trunk rect{fill:var(--ink);stroke:var(--ink)}
+.mapsvg .pin.trunk text{fill:var(--paper)}
+.mapsvg .pin:hover rect,.mapsvg .pin:focus rect{fill:var(--panel)}
+.mapsvg .pin.trunk:hover rect,.mapsvg .pin.trunk:focus rect{fill:var(--slate)}
+.mapsvg a:focus{outline:none}.mapsvg a:focus-visible rect{stroke:var(--slate);stroke-width:5}
+.entries{max-width:680px;margin:18px auto 28px;font-size:15px;color:var(--sub)}
+.entries p{margin:0 0 6px;font-weight:700}
+.entries ul{list-style:none;margin:0;padding:0;columns:2;column-gap:20px}
+.entries li{margin:0 0 6px;break-inside:avoid}
+.entries a{color:var(--sub)}
+@media(max-width:560px){.entries ul{columns:1}}
+
+/* SIMPLE: fewer colors and decorations, more space */
+header.band{background:var(--bg)!important;color:var(--ink)!important}
+header.band h1,header.band .lede{color:var(--ink)!important}
+.band.sec{background:transparent!important;border-top:1px solid var(--rule)}
+.band{padding-top:36px;padding-bottom:36px}
+.item,.card,.pick,.mnode,.stop div,.type,.stat,.hero,.notice,.ck li,.alerts li,.lev,.marr,.teaser div,.check,.pair,.pct .box{background:var(--paper)!important;border:1px solid var(--rule)!important;box-shadow:none!important;border-radius:12px!important}
+.dot{background:transparent!important;color:var(--slate)!important}
+.dot.r,.door.warn .dot{color:var(--red)!important}
+.tag{background:transparent!important;border:1px solid var(--rule);color:var(--sub)!important}
+.sign{transform:translate(-50%,-50%)!important;box-shadow:none!important;border-width:2px!important}
+.door{border-width:2px!important}
+.door small{display:none}
+.ck .n{background:var(--panel)!important}
+p.point{font-size:18px;font-weight:700;line-height:1.6;margin:6px 0 0;max-width:40em}
+header .lede{font-size:20px;font-weight:700}
+details.more{margin-top:14px}
+details.more>summary{display:inline-flex;align-items:center;gap:6px;cursor:pointer;color:var(--slate);font-weight:700;padding:8px 14px;border:1px solid var(--rule);border-radius:999px;list-style:none}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary::after{content:"＋"}
+details.more[open]>summary::after{content:"－"}
+details.more[open]>summary{margin-bottom:14px}
+details.more .wrap.inner{padding:0;max-width:none}
+details.about-page{margin-top:10px}
+details.about-page>summary{cursor:pointer;color:var(--sub);font-size:15px}
+
 .mflow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:14px}
 .mnode{background:var(--paper);border:3px solid var(--panel);border-radius:20px;padding:14px;text-align:center}
 .mnode b{display:block;font-family:"M PLUS Rounded 1c",sans-serif;font-size:19px;margin:6px 0 2px}
@@ -285,13 +328,16 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 <header class="band"><div class="wrap">
 <a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>
 <h1>稼げる話のお金の流れ</h1>
-<p class="lede">「FXで稼げる」「この副業で稼げる」という話を見たら、誰にお金が入る仕組みなのかを一度確かめてみてください。紹介する人は、読者がもうかったかどうかに関係なく報酬を受け取れることがあります。FX、デイトレード、ビットコインなどで損をした人の割合も、確かめられた範囲で載せています。このページに広告や紹介リンクはありません。</p>
+<p class="lede">「稼げる」と発信する人は、読む人がもうからなくても報酬を得られることがあります。</p>
+<details class="about-page"><summary>このページについて</summary><p>「FXで稼げる」「この副業で稼げる」という話を見たら、誰にお金が入る仕組みなのかを一度確かめてみてください。紹介する人は、読者がもうかったかどうかに関係なく報酬を受け取れることがあります。FX、デイトレード、ビットコインなどで損をした人の割合も、確かめられた範囲で載せています。このページに広告や紹介リンクはありません。</p></details>
 <p class="meta">最終確認 2026年12月11日 ・ 特定の人やチャンネルを指すものではありません</p>
 </div></header>
 <nav aria-label="ページ内の目次"><div class="in"><a href="./">トップへ</a><a href="#flow">お金の流れ</a><a href="#loss">損をする口座の割合</a><a href="#product">商品別の数字</a><a href="#method">やり方で変わる</a><a href="#creator">発信する人の収入</a><a href="#stema">ステマ規制</a><a href="#check">見分け方</a><a href="#faq">よくある質問</a></div></nav>
 <main>
 <section class="band" id="flow"><div class="wrap">
 <h2>お金の流れ：FXの紹介の例</h2>
+<p class="point">紹介する人は、読む人がもうかったかどうかに関係なく報酬を受け取れることがあります。</p>
+<details class="more"><summary>くわしく見る</summary>
 <p class="intro">登場するのは3者です。</p>
 <div class="mflow">
 <div class="mnode you"><span class="dot r"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></span><b>読む人・見る人</b>口座を開き、自分のお金で取引します</div>
@@ -306,18 +352,24 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 <p style="margin-top:14px">FX会社の公式ページでは、掲載した広告から成果が出るとアフィリエイト会社を通して報酬を払うこと（みんなのFX）や、アフィリエイトを代理店が運用していること（外為どっとコム）が案内されています。1件あたりの報酬額は、登録した人に見せる形で、公開されているページでは確かめられませんでした。</p>
 <p class="src">出典：<a href="https://min-fx.jp/affiliate/" target="_blank" rel="noopener">みんなのFX（トレイダーズ証券）「アフィリエイトプログラムについて」</a>、<a href="https://www.gaitame.com/company/affiliate.html" target="_blank" rel="noopener">外為どっとコム「アフィリエイトプログラム」</a>。確認 2026年12月11日。動画サイトの広告収入は一般的な仕組みとして書いています。</p>
 <div class="notice" style="margin-top:14px"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><p style="margin:0">紹介で報酬を受け取ること自体は違法ではなく、報酬があることを正直に示して紹介している人もいます。大切なのは、仕組みを知ったうえで自分で判断することです。</p></div>
+</details>
 </div></section>
 <section class="band sec" id="loss"><div class="wrap">
 <h2>損をした口座の割合：欧州では表示が義務</h2>
+<p class="point">欧州では、CFD（FXを含む）で個人口座の74〜89%が損をしていました（2018年）。</p>
+<details class="more"><summary>くわしく見る</summary>
 <p class="intro">欧州では、個人向けにCFD（FXを含む差金決済取引）を扱う会社に、「個人の口座の何%が損をしたか」の表示が求められています。数字は直近12か月の取引で、3か月ごとに計算し直し、手数料も含めます。</p>
 <div class="lossbar"><span>ESMAが調べた範囲（2018年）</span><div class="t"><i style="width:74%"></i><u style="width:26%;opacity:.35"></u></div><span class="v">74〜89%</span></div>
 <div class="lossbar"><span>英国の大手の一例（表示を確認 2026年12月11日）</span><div class="t"><i style="width:73%"></i><u style="width:27%"></u></div><span class="v">73%</span></div>
 <p>ESMA（欧州証券市場監督機構）は2018年3月27日、各国の分析で、個人の口座の74〜89%がふつう損をしており、平均の損失は1口座あたり1,600〜29,000ユーロだったと発表しました。英国の会社のページにも「個人投資家の口座の73%が、この会社でCFDを取引して損をしています」という表示があります。</p>
 <p>これは欧州と英国の数字で、日本の数字ではありません。日本で同じような割合を公表する決まりは、このサイトでは見つけられませんでした。日本の金融庁は、FXを「証拠金以上の多額の損失が生じるおそれのある非常にリスクの高い商品」と説明しています。</p>
 <p class="src">出典：<a href="https://www.esma.europa.eu/node/84933" target="_blank" rel="noopener">ESMA、2018年3月27日</a>、<a href="https://www.esma.europa.eu/sites/default/files/library/esma35-43-1135_notice_of_pi_decisions_on_cfds_and_binary_options.pdf" target="_blank" rel="noopener">ESMA 表示の決まり（計算のしかた）</a>、<a href="https://oanda.com/uk-en/awards/" target="_blank" rel="noopener">OANDA Europe（英国FCAの監督）のページの表示</a>、<a href="https://www.fsa.go.jp/ordinary/iwagai/index.html" target="_blank" rel="noopener">金融庁「外国為替証拠金取引について」</a></p>
+</details>
 </div></section>
 <section class="band sec" id="product"><div class="wrap">
 <h2>商品別：損をした人の割合と、公表されていないもの</h2>
+<p class="point">損をした人が多い商品がある一方、日本では公表されていない数字も多くあります。</p>
+<details class="more"><summary>くわしく見る</summary>
 <p class="intro">売る側があまり大きく書かない数字を、確かめられた範囲で並べました。国や時期、数え方がそれぞれ違うので、数字どうしを直接くらべることはできません。</p>
 <div class="tw"><table class="ptab">
 <thead><tr><th>商品</th><th>数字</th><th>どこの、いつの数字か</th></tr></thead>
@@ -328,9 +380,12 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 <tr><td>投資信託</td><td>マイナスの人は<b>約14.5%</b></td><td>日本の販売会社244社の平均で、2026年3月末に運用損益がプラスの顧客は85.5%（金融庁「共通KPI」）。マイナスの割合はこのサイトの計算です。1年前の2025年3月末はプラスが71.5%で、相場によって大きく変わります。<a href="https://www.fsa.go.jp/news/r8/kokyakuhoni/20260918/kpi_toushin_20260918.pdf" target="_blank" rel="noopener">出典</a></td></tr>
 <tr><td>個別の株</td><td class="none">数字なし</td><td>日本の個人で、損をした人の割合を示す公的な数字は見つけられませんでした。日本取引所グループの研究（2025年）も、利益を得やすい傾向は分析していますが、損をした人の割合は出していません。<a href="https://www.jpx.co.jp/corporate/research-study/working-paper/JPXWP_Vol49.pdf" target="_blank" rel="noopener">出典</a></td></tr>
 </tbody></table></div>
+</details>
 </div></section>
 <section class="band sec" id="method"><div class="wrap">
 <h2>同じ「投資」でも、やり方で結果は大きく変わる</h2>
+<p class="point">短い期間の売り買いと、分散した長期の積立では、結果が大きく違います。</p>
+<details class="more"><summary>くわしく見る</summary>
 <p class="intro">上の表で損をした人が多いのは、借りたお金のように大きな額を動かす取引や、短い期間で売り買いをくり返すやり方です。投資のすべてが損をするわけではありません。</p>
 <div class="grid2">
 <div class="item"><div class="ih"><span class="dot r"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg></span><h3>短い期間でくり返す売り買い</h3></div><p>ブラジルの研究では、先物のデイトレードを300日以上続けた人の97%が損をしていました。欧州のCFDでも、個人口座の74〜89%が損をしていました。</p></div>
@@ -338,21 +393,28 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 </div>
 <p>これは過去の実績で、将来の結果を約束するものではありません。金融庁も、投資信託には元本割れのリスクがあり、途中で売ったり積立をやめたりすると効果が弱まると書いています。このページは特定の商品や投資をすすめるものではありません。</p>
 <p class="src">出典：<a href="https://www.fsa.go.jp/policy/nisa/20170614-2/14.pdf" target="_blank" rel="noopener">金融庁「ちょっとずつ、資産形成を始めてみませんか？」</a>、<a href="https://ideas.repec.org/p/fgv/eesptd/525.html" target="_blank" rel="noopener">Chague ほか（2020）</a>、<a href="https://www.esma.europa.eu/node/84933" target="_blank" rel="noopener">ESMA（2018）</a></p>
+</details>
 </div></section>
 <section class="band sec" id="creator"><div class="wrap">
 <h2>発信する人も、多くは少額</h2>
+<p class="point">アフィリエイトをしている人の30.3%は、収入がありません。</p>
+<details class="more"><summary>くわしく見る</summary>
 <p class="intro">紹介する側なら必ず稼げる、というわけでもありません。アフィリエイトをしている人への調査では、ひと月の収入は次のとおりでした。</p>
 <div class="inc"><div class="r"><span>収入はない</span><div class="t"><i style="width:30.3%"></i></div><b>30.3%</b></div><div class="r"><span>1,000円未満</span><div class="t"><i style="width:12.9%"></i></div><b>12.9%</b></div><div class="r"><span>1,000円〜1万円未満</span><div class="t"><i style="width:15.2%"></i></div><b>15.2%</b></div><div class="r"><span>1万円〜10万円未満</span><div class="t"><i style="width:17.3%"></i></div><b>17.3%</b></div><div class="r"><span>10万円〜100万円未満</span><div class="t"><i style="width:10.9%"></i></div><b>10.9%</b></div><div class="r"><span>100万円以上</span><div class="t"><i style="width:13.3%"></i></div><b>13.3%</b></div></div>
 <p style="margin-top:12px">「収入はない」人が30.3%で、1万円未満までを合わせると58.4%です。一方で、月100万円以上の人も13.3%います。一部の人に収入が集まる形です。</p>
 <p class="src">出典：<a href="https://affiliate-marketing.jp/release/202506.pdf" target="_blank" rel="noopener">アフィリエイトマーケティング協会「アフィリエイト・プログラムに関する意識調査2025」</a>（2025年4月、有効回答1,374件。アフィリエイトをしている人が自分で答えた調査です）。割合はこのサイトが件数から計算しました。</p>
+</details>
 </div></section>
 <section class="band sec" id="stema"><div class="wrap">
 <h2>広告なのに広告と分からない表示は、違反です</h2>
+<p class="point">広告を隠した表示は、2023年10月から景品表示法違反です。</p>
+<details class="more"><summary>くわしく見る</summary>
 <div class="grid2">
 <div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-doc"/></svg></span><h3>2023年10月1日から</h3></div><p>広告であることを隠した表示（ステルスマーケティング）は、景品表示法の違反になりました。会社が頼んだインフルエンサーなどの投稿も、SNS、レビュー、テレビ、雑誌などが対象です。</p></div>
 <div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg></span><h3>処分されるのは広告主</h3></div><p>規制の対象は、商品やサービスを売る会社（広告主）です。頼まれて投稿したインフルエンサーなどは、規制の対象にはなりません。</p></div>
 </div>
 <p class="src">出典：<a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing" target="_blank" rel="noopener">消費者庁「令和5年10月1日からステルスマーケティングは景品表示法違反となります。」</a></p>
+</details>
 </div></section>
 <section class="band sec" id="check"><div class="wrap">
 <h2>「稼げる」と言われたときの見分け方</h2>
@@ -367,9 +429,13 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 </div></section>
 <section class="band sec" id="faq"><div class="wrap">
 <h2>よくある質問</h2>
+<p class="point">よく聞かれる質問への答えです。</p>
+<details class="more"><summary>くわしく見る</summary>
 <div class="grid2"><div class="item faq"><h3>「FXで稼げる」と発信している人は、どうやって収入を得ているのですか？</h3><p>人によって違いますが、FX会社は口座開設などの成果に応じて、アフィリエイト会社を通じて紹介した人に報酬を払う仕組みを公式ページで案内しています。つまり、発信する人は読者や視聴者が取引でもうけたかどうかに関係なく、口座が開かれるなどの成果で収入を得られます。欧州の規制当局ESMAは2018年、CFD（FXを含む差金決済取引）で個人の口座の74〜89%が損をしていたと発表しています。</p></div><div class="item faq"><h3>投資で損をしている人の割合は、商品ごとに分かりますか？</h3><p>一部は分かります。欧州ではCFD（FXを含む）の個人口座の74〜89%が損をしていました（ESMA、2018年）。ブラジルで先物のデイトレードを300日以上続けた人の97%が損をしていました（2020年の研究）。BISは、ほぼすべての国で暗号資産アプリ利用者の過半数がビットコインで損をしたと推計しています（2023年）。日本の投資信託では、2026年3月末に運用損益がプラスの顧客が85.5%でした（金融庁 共通KPI）。日本のFX、株、暗号資産で損をした人の割合を示す公的な数字は、このサイトでは見つけられませんでした。</p></div><div class="item faq"><h3>アフィリエイトで稼いでいる人は多いのですか？</h3><p>アフィリエイトマーケティング協会の2025年の調査（回答1,374件）では、ひと月のアフィリエイト収入が「収入はない」人が30.3%、1万円未満の人を合わせると58.4%でした。月100万円以上の人は13.3%です。稼ぐ人もいますが、多くは少額です。</p></div></div>
+</details>
 </div></section>
 </main>
 <footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて副業ナビ</a> ・ 2026年12月11日更新</p></div></footer>
+<!-- simple -->
 </body>
 </html>

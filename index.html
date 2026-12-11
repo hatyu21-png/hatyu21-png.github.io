@@ -359,6 +359,49 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 @media(max-width:860px){.hub{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tree{grid-column:1/-1;grid-row:1;max-width:440px;margin:0 auto}.side{grid-template-rows:none;gap:12px;align-content:start}.side.l .door{flex-direction:row;text-align:left}}
 @media(max-width:480px){.hub{grid-template-columns:minmax(0,1fr)}}
 
+
+/* MAP: the tree is the menu */
+.map{max-width:680px;margin:18px auto 0}
+.mapsvg{display:block;width:100%;height:auto}
+.mapsvg .pin rect{fill:var(--paper);stroke:var(--ink);stroke-width:2.5}
+.mapsvg .pin text{font-size:23px;font-weight:700;fill:var(--ink);text-anchor:middle;dominant-baseline:central}
+.mapsvg .pin.warn rect{stroke:var(--red);stroke-width:3}
+.mapsvg .pin.trunk rect{fill:var(--ink);stroke:var(--ink)}
+.mapsvg .pin.trunk text{fill:var(--paper)}
+.mapsvg .pin:hover rect,.mapsvg .pin:focus rect{fill:var(--panel)}
+.mapsvg .pin.trunk:hover rect,.mapsvg .pin.trunk:focus rect{fill:var(--slate)}
+.mapsvg a:focus{outline:none}.mapsvg a:focus-visible rect{stroke:var(--slate);stroke-width:5}
+.entries{max-width:680px;margin:18px auto 28px;font-size:15px;color:var(--sub)}
+.entries p{margin:0 0 6px;font-weight:700}
+.entries ul{list-style:none;margin:0;padding:0;columns:2;column-gap:20px}
+.entries li{margin:0 0 6px;break-inside:avoid}
+.entries a{color:var(--sub)}
+@media(max-width:560px){.entries ul{columns:1}}
+
+/* SIMPLE: fewer colors and decorations, more space */
+header.band{background:var(--bg)!important;color:var(--ink)!important}
+header.band h1,header.band .lede{color:var(--ink)!important}
+.band.sec{background:transparent!important;border-top:1px solid var(--rule)}
+.band{padding-top:36px;padding-bottom:36px}
+.item,.card,.pick,.mnode,.stop div,.type,.stat,.hero,.notice,.ck li,.alerts li,.lev,.marr,.teaser div,.check,.pair,.pct .box{background:var(--paper)!important;border:1px solid var(--rule)!important;box-shadow:none!important;border-radius:12px!important}
+.dot{background:transparent!important;color:var(--slate)!important}
+.dot.r,.door.warn .dot{color:var(--red)!important}
+.tag{background:transparent!important;border:1px solid var(--rule);color:var(--sub)!important}
+.sign{transform:translate(-50%,-50%)!important;box-shadow:none!important;border-width:2px!important}
+.door{border-width:2px!important}
+.door small{display:none}
+.ck .n{background:var(--panel)!important}
+p.point{font-size:18px;font-weight:700;line-height:1.6;margin:6px 0 0;max-width:40em}
+header .lede{font-size:20px;font-weight:700}
+details.more{margin-top:14px}
+details.more>summary{display:inline-flex;align-items:center;gap:6px;cursor:pointer;color:var(--slate);font-weight:700;padding:8px 14px;border:1px solid var(--rule);border-radius:999px;list-style:none}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary::after{content:"＋"}
+details.more[open]>summary::after{content:"－"}
+details.more[open]>summary{margin-bottom:14px}
+details.more .wrap.inner{padding:0;max-width:none}
+details.about-page{margin-top:10px}
+details.about-page>summary{cursor:pointer;color:var(--sub);font-size:15px}
 </style>
 </head>
 <body>
@@ -366,11 +409,11 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 <header class="band" style="padding-bottom:0">
 <div class="wrap">
 <h1>はじめて副業ナビ</h1>
-<p class="lede">まじめにコツコツやりたい人が、だまされずに一歩ずつ進むための場所です。副業をはじめたい人、資格をいかしたい人と、合うサイトや公的な相談先をつなぎます。「何から始めればいいか分からない」「怪しい話ばかりに見える」という人のために、数字はすべて出典つきで載せています。</p>
+<p class="lede">まじめにコツコツやりたい人が、だまされずに一歩ずつ進むための場所です。</p>
+<details class="about-page"><summary>このページについて</summary><p>まじめにコツコツやりたい人が、だまされずに一歩ずつ進むための場所です。副業をはじめたい人、資格をいかしたい人と、合うサイトや公的な相談先をつなぎます。「何から始めればいいか分からない」「怪しい話ばかりに見える」という人のために、数字はすべて出典つきで載せています。</p></details>
 <p class="meta">最終更新 2026年12月11日 ・ 数字は各出典の発表どおりです</p>
-<div class="hub">
-<div class="side l"><a class="door" href="shikaku.html#type"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg></span><span><b>タイプで選ぶ</b><small>まず試したい人、得意がある人</small></span></a><a class="door" href="shikaku.html#qual"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg></span><span><b>資格で選ぶ</b><small>簿記、FP、語学など</small></span></a><a class="door" href="horidashi.html"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg></span><span><b>掘り出しサイト</b><small>検索の上に出にくい良いページ</small></span></a><a class="door root" href="#start"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg></span><span><b>始める前に</b><small>会社のルールと税金</small></span></a></div>
-<div class="tree"><svg class="treesvg" viewBox="0 0 600 480" role="img" aria-label="大きな木の枝と根が、8つの入口につながっている絵。木の幹には「稼げる話のお金の流れ」の看板。入口は、タイプで選ぶ、資格で選ぶ、掘り出しサイト、始める前に、困り事レポート、だまされないために、このサイトについて、相談先とつながる">
+<div class="map"><svg class="mapsvg" viewBox="0 0 600 480" aria-labelledby="maptitle">
+<title id="maptitle">大きな木の地図。枝と根と幹が、サイトの9つの入口につながっています。</title>
 <ellipse cx="300" cy="462" rx="250" ry="22" fill="var(--grass)"/>
 <g fill="none" stroke="var(--bark)" stroke-linecap="round">
 <path d="M296 236C220 200 120 90 0 60" stroke-width="16"/>
@@ -383,32 +426,26 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 <path d="M312 452C370 446 480 432 600 420" stroke-width="12"/>
 </g>
 <path d="M262 458C276 400 280 330 284 236h32c4 94 8 164 22 222z" fill="var(--bark)"/>
-<path d="M300 236h16c4 94 8 164 22 222h-22c-10-60-14-130-16-222z" fill="var(--barklight)"/>
-<g>
-<circle cx="300" cy="150" r="112" fill="var(--leaf2)"/>
-<circle cx="214" cy="186" r="74" fill="var(--leaf1)"/>
-<circle cx="388" cy="186" r="74" fill="var(--leaf1)"/>
-<circle cx="250" cy="100" r="70" fill="var(--leaf1)"/>
-<circle cx="354" cy="96" r="72" fill="var(--leaf3)"/>
-<circle cx="300" cy="200" r="66" fill="var(--leaf3)"/>
-<circle cx="236" cy="78" r="26" fill="var(--leaf3)" opacity=".7"/>
-<circle cx="322" cy="62" r="20" fill="#ffffff" opacity=".35"/>
-</g>
-<g fill="var(--sun)"><circle cx="232" cy="150" r="11"/><circle cx="360" cy="140" r="11"/><circle cx="300" cy="96" r="11"/><circle cx="276" cy="220" r="11"/><circle cx="404" cy="214" r="11"/></g>
-<g fill="var(--red)"><circle cx="190" cy="210" r="9"/><circle cx="336" cy="188" r="9"/><circle cx="412" cy="110" r="9"/></g>
-<g fill="var(--leaf1)"><circle cx="70" cy="82" r="14"/><circle cx="530" cy="82" r="14"/><circle cx="64" cy="190" r="12"/><circle cx="536" cy="190" r="12"/></g>
-</svg><a class="sign" href="nagare.html"><svg class="ic" aria-hidden="true"><use href="#i-yen"/></svg><span>稼げる話の<br>お金の流れ</span></a></div>
-<div class="side r"><a class="door" href="komarigoto.html"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-trend"/></svg></span><span><b>困り事レポート</b><small>毎日集めて分析</small></span></a><a class="door warn" href="kiki.html"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg></span><span><b>だまされないために</b><small>詐欺とお金の危機管理</small></span></a><a class="door" href="#about"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg></span><span><b>このサイトについて</b><small>まじめな人のための約束</small></span></a><a class="door root" href="#connect"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></span><span><b>相談先とつながる</b><small>公的な窓口を紹介</small></span></a></div>
-</div>
+<g fill="var(--leaf2)"><circle cx="300" cy="150" r="112"/><circle cx="214" cy="186" r="74"/><circle cx="388" cy="186" r="74"/><circle cx="250" cy="100" r="70"/><circle cx="354" cy="96" r="72"/><circle cx="300" cy="200" r="66"/></g>
+<a href="shikaku.html#type" class="pin "><rect x="6" y="32" width="180" height="56" rx="28"/><text x="96" y="60">タイプで選ぶ</text></a>
+<a href="shikaku.html#qual" class="pin "><rect x="6" y="152" width="180" height="56" rx="28"/><text x="96" y="180">資格で選ぶ</text></a>
+<a href="horidashi.html" class="pin "><rect x="6" y="272" width="180" height="56" rx="28"/><text x="96" y="300">掘り出しサイト</text></a>
+<a href="#start" class="pin root"><rect x="6" y="392" width="180" height="56" rx="28"/><text x="96" y="420">始める前に</text></a>
+<a href="komarigoto.html" class="pin "><rect x="414" y="32" width="180" height="56" rx="28"/><text x="504" y="60">困り事レポート</text></a>
+<a href="kiki.html" class="pin warn"><rect x="414" y="152" width="180" height="56" rx="28"/><text x="504" y="180">詐欺に注意</text></a>
+<a href="#about" class="pin "><rect x="414" y="272" width="180" height="56" rx="28"/><text x="504" y="300">サイトについて</text></a>
+<a href="#connect" class="pin root"><rect x="414" y="392" width="180" height="56" rx="28"/><text x="504" y="420">相談先</text></a>
+<a href="nagare.html" class="pin trunk"><rect x="225" y="344" width="150" height="56" rx="28"/><text x="300" y="372">お金の流れ</text></a>
+</svg></div>
+<nav class="entries" aria-label="このサイトの入口"><p>入口の一覧</p><ul><li><a href="shikaku.html#type">タイプで選ぶ（まず試したい人、得意がある人）</a></li><li><a href="shikaku.html#qual">資格で選ぶ（簿記、FP、語学など）</a></li><li><a href="horidashi.html">掘り出しサイト（検索の上に出にくい良いページ）</a></li><li><a href="#start">始める前に（会社のルールと税金）</a></li><li><a href="komarigoto.html">困り事レポート（毎日集めて分析）</a></li><li><a href="kiki.html">だまされないために（詐欺とお金の危機管理）</a></li><li><a href="#about">このサイトについて（まじめな人のための約束）</a></li><li><a href="#connect">相談先とつながる（公的な窓口を紹介）</a></li><li><a href="nagare.html">稼げる話のお金の流れ（損をした人の割合と、発信する人の収入）</a></li><li><a href="#faq">よくある質問</a></li><li><a href="#sources">出典</a></li></ul></nav>
 </div>
 </header>
-<nav aria-label="ページ内の目次"><div class="in">
-<a href="#now">今月の数字</a><a href="#real">副業のリアル</a><a href="shikaku.html">副業サイトの選び方</a><a href="komarigoto.html">困り事レポート</a><a href="kiki.html">お金と詐欺の危機管理</a><a href="horidashi.html">掘り出しサイト</a><a href="nagare.html">稼げる話のお金の流れ</a><a href="#scam">詐欺の見分け方</a><a href="#paid">払ってしまったら</a><a href="#start">始める前に</a><a href="#ai">AIの使い方</a><a href="#send">発信する側へ</a><a href="#connect">相談先</a><a href="#about">このサイトについて</a><a href="#faq">よくある質問</a><a href="#sources">出典</a>
-</div></nav>
 
 <main>
 <section class="band" id="now" style="padding-top:0">
-<div class="wrap">
+<div class="wrap"><h2>今月の数字</h2>
+<p class="point">AI講座を含むビジネス講座の相談は5年で約3倍になり、SNS型投資詐欺の被害額は2026年上半期で797.9億円（暫定値）です。</p>
+<details class="more"><summary>くわしく見る</summary><div class="wrap inner">
 <div class="hero">
 <div>
 <h2>AI講座を含む「ビジネス講座」の相談は、5年で約3倍に</h2>
@@ -429,18 +466,22 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 <div class="fig1 row1"><div class="ring" role="img" aria-label="49.3パーセント"></div><div><div class="n">49.3%</div><div class="l">副業に会社の申請が必要な人のうち、申請していない人の割合。約半分です。</div><p class="src">リスクワ調べ、339人、2026年1月（公募ガイドの記事）</p></div></div>
 </div>
 </div>
+</div></details>
 </div>
 </section>
 
 <section class="band sec" id="real">
 <div class="wrap">
 <h2>副業のリアル：多くの人がつまずく所</h2>
+<p class="point">始める前の不安は「安定して稼げるか」が1位で、やめた理由の1位は「本業が忙しい」です。</p>
+<details class="more"><summary>くわしく見る</summary>
 <p class="intro">2026年に出た調査や相談から、副業をしている人、始めたい人の困り事をまとめました。上の3つは、どの調査でも上位に出てきます。</p>
 <div class="pct">
 <div class="box"><h3>始める前の不安、上位3つ</h3><div class="hb hot"><span>安定して稼げるか</span><div class="t"><i style="width:80.2%"></i></div><span class="v">40.1%</span></div><div class="hb"><span>継続できるか</span><div class="t"><i style="width:78.4%"></i></div><span class="v">39.2%</span></div><div class="hb"><span>時間管理</span><div class="t"><i style="width:65.6%"></i></div><span class="v">32.8%</span></div><div class="axis"><span>0%</span><span>25%</span><span>50%</span></div><p class="src">フォーイット調べ 2,000人（livedoorニュース）</p></div>
 <div class="box"><h3>会社に申請していない理由</h3><div class="hb hot"><span>却下されそう</span><div class="t"><i style="width:76.8%"></i></div><span class="v">38.4%</span></div><div class="hb"><span>手続きが面倒</span><div class="t"><i style="width:54.8%"></i></div><span class="v">27.4%</span></div><div class="hb"><span>詳しく知られたくない</span><div class="t"><i style="width:52.0%"></i></div><span class="v">26.0%</span></div><div class="axis"><span>0%</span><span>25%</span><span>50%</span></div><p class="src">リスクワ調べ 339人 2026年1月（公募ガイド）</p></div>
 </div>
 <div class="grid2" id="real-list"><div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-yen"/></svg></span><div><span class="tag">稼げない</span><h3>手間のわりに収入が少ない</h3></div></div><p>副業で「心が折れた瞬間」の1位は「満足いく収入を得られない」。始める前の不安でも「安定して稼げるか」が40.1%で1位です。</p><p class="src">エムフロ調べ 497人 2026年6月（Forbes JAPAN）、フォーイット調べ 2,000人（livedoorニュース）</p></div><div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg></span><div><span class="tag">時間</span><h3>本業が忙しくて続かない</h3></div></div><p>副業をやめた理由の1位は、Z世代もY世代も「本業が忙しくて続ける時間がなかった」でした。</p><p class="src">僕と私と社調べ 7,000人 2026年4月（PR TIMES）</p></div><div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg></span><div><span class="tag">会社</span><h3>会社に言えない、バレるのが不安</h3></div></div><p>申請が必要な人の49.3%が未申請で、理由は「却下されそう」38.4%、「手続きが面倒」27.4%でした。住民税で会社に知られないかという質問も昔から多く見られます。</p><p class="src">リスクワ調べ 339人 2026年1月（公募ガイド）</p></div><div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg></span><div><span class="tag">仕事</span><h3>案件が取れない、応募が通らない</h3></div></div><p>「心が折れた瞬間」の4位が「案件をとれない」。人気の案件には募集の20倍以上の応募が来ることもあると紹介されています。</p><p class="src">Forbes JAPAN、GENAIブログ 2026年8月</p></div><div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-receipt"/></svg></span><div><span class="tag">税金</span><h3>確定申告や住民税がわからない</h3></div></div><p>「20万円以下でも申告は要るのか」「経費はどこまでか」という疑問への解説記事が数多くあります。2〜3月の確定申告の時期に向けて増える話題です。</p><p class="src">税理士ドットコム、freee</p></div><div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-chip"/></svg></span><div><span class="tag">AI</span><h3>AIで仕事が減る、単価が下がる</h3></div></div><p>Webライターの最初の文字単価は0.1〜0.5円ほどという体験談や、AIに置き換えられて取引が終わった例が出ています。</p><p class="src">GENAIブログ 2026年8月、@IT 2026年2月</p></div></div>
+</details>
 </div>
 </section>
 
@@ -448,28 +489,36 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 <section class="band sec" id="choose">
 <div class="wrap">
 <h2>資格・タイプ別 副業サイトの選び方</h2>
+<p class="point">資格や得意なことから、向いている副業サイトを選べます。</p>
+<details class="more"><summary>くわしく見る</summary>
 <p class="intro">副業のサイトは数が多く、どれが自分に合うのか迷いがちです。持っている資格や得意なことから、向いているサイトを選べるページを作りました。手数料は各サービスの公式ページで確かめています。</p>
 <div class="teaser">
 <div><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>まず小さく試したい</div><div><svg class="ic" aria-hidden="true"><use href="#i-pencil"/></svg>文章や事務が得意</div><div><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>相談や教えることができる</div><div><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg>これから資格を勉強する</div>
 </div>
 <a class="go" href="shikaku.html">副業サイトの選び方を見る<svg class="ic" aria-hidden="true"><use href="#i-trend"/></svg></a>
+</details>
 </div>
 </section>
 
 <section class="band sec" id="report">
 <div class="wrap">
 <h2>毎日の困り事レポート</h2>
+<p class="point">副業とAIまわりの困り事を毎日集めて、分析しています。</p>
+<details class="more"><summary>くわしく見る</summary>
 <p class="intro">副業とAIまわりで世の中の人が困っていることを毎日集めて、分析して載せています。次の8つに分けて、日ごとの変化をグラフで見られます。</p>
 <div class="teaser">
 <div><svg class="ic" aria-hidden="true"><use href="#i-yen"/></svg>稼げない</div><div><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>時間が足りない</div><div><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>案件が取れない</div><div><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg>会社のルール</div><div><svg class="ic" aria-hidden="true"><use href="#i-receipt"/></svg>税金・申告</div><div><svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg>詐欺・高額な講座</div><div><svg class="ic" aria-hidden="true"><use href="#i-chip"/></svg>AIで仕事が変わる</div><div><svg class="ic" aria-hidden="true"><use href="#i-cloud"/></svg>お金やキャリアの不安</div>
 </div>
 <a class="go" href="komarigoto.html">困り事レポートを読む<svg class="ic" aria-hidden="true"><use href="#i-trend"/></svg></a>
+</details>
 </div>
 </section>
 
 <section class="band sec" id="scam">
 <div class="wrap">
 <h2>AIで稼げるとうたう詐欺：よくある手口5つ</h2>
+<p class="point">「AIで簡単に稼げる」は、多くの場合、高額な契約や入金への入口です。</p>
+<details class="more"><summary>くわしく見る</summary>
 <p class="intro">「AIで簡単に稼げる」は、多くの場合入口の売り文句です。中身は、高額な講座を売る、少しお金を渡して信用させてから払わせる、投資に誘ってお金を返さない、のどれかが多いです。</p>
 <h3>よくある流れ</h3>
 <div class="flow" role="img" aria-label="よくある流れ。SNSの広告から、LINEなどの個別チャットへ、説明会やWeb会議を経て、高額な契約や入金へ。">
@@ -515,23 +564,29 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 <p class="src">消費者庁「特定商取引法ガイド」。ネットで申し込んだ場合でも、あきらめずにまず188へ相談するのがおすすめです。</p>
 </div>
 </div>
+</details>
 </div>
 </section>
 
 <section class="band sec" id="kiki">
 <div class="wrap">
 <h2>お金と詐欺の危機管理</h2>
+<p class="point">投資詐欺の見分け方と、合法な取引にもある損失のリスクをまとめています。</p>
+<details class="more"><summary>くわしく見る</summary>
 <p class="intro">SNSの投資詐欺の手口と見分け方、FXのように法律で認められた取引にもある損失のリスク、困ったときの相談先を、金融庁、警察庁、国民生活センターの発表をもとに別のページにまとめています。新しい注意情報は日付つきで足していきます。</p>
 <div class="teaser">
 <div><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg>登録のない業者</div><div><svg class="ic" aria-hidden="true"><use href="#i-card"/></svg>個人名義の口座</div><div><svg class="ic" aria-hidden="true"><use href="#i-ban"/></svg>まとまった額が出金できない</div><div><svg class="ic" aria-hidden="true"><use href="#i-trend"/></svg>預けた額以上の損</div>
 </div>
 <a class="go" href="kiki.html">危機管理のページを読む<svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg></a>
+</details>
 </div>
 </section>
 
 <section class="band sec" id="start">
 <div class="wrap">
 <h2>始める前に知っておくこと</h2>
+<p class="point">会社のルール、税金（年20万円）、働く時間の3つを先に確かめます。</p>
+<details class="more"><summary>くわしく見る</summary>
 <p class="intro">会社員が副業を始めるときに、あとで困りやすい3つです。</p>
 <div class="grid3">
 <div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg></span><div><span class="tag">会社のルール</span><h3>就業規則で申請が必要か確かめる</h3></div></div><p>会社は、働きすぎによる健康への影響、情報漏えい、本業との利益相反を理由に副業を認めないことがあります。</p><p class="src">労働政策研究・研修機構 資料シリーズNo.307、2026年9月9日</p></div>
@@ -540,12 +595,15 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 <p class="src">国税庁 タックスアンサーNo.1900、freeeの解説</p></div>
 <div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg></span><div><span class="tag">働く時間</span><h3>アルバイトの副業は労働時間が合算される</h3></div></div><p>スキマバイトなど雇われて働く副業は、本業と労働時間が合算されます。会社に伝えずに働くと、懲戒や働きすぎのリスクがあると解説されています。</p><p class="src">弁護士ドットコムニュース、2025年12月6日</p></div>
 </div>
+</details>
 </div>
 </section>
 
 <section class="band sec" id="ai">
 <div class="wrap">
 <h2>AIを副業に使うときの考え方</h2>
+<p class="point">AIは時間を少し生み出せますが、収入を約束するものではありません。</p>
+<details class="more"><summary>くわしく見る</summary>
 <p class="intro">ここはこのサイトの考えです。AIは「時間がない」という困り事を少し軽くできますが、収入を約束するものではありません。</p>
 <div class="grid2">
 <div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-pencil"/></svg></span><div><span class="tag ok">こう使う</span><h3>下書きと整理に使う</h3></div></div><p>文章の下書き、長い資料の要約、アイデア出しなど、時間のかかる最初の一歩をAIに任せると、限られた時間を仕上げに回せます。</p></div>
@@ -553,18 +611,22 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 <div class="item"><div class="ih"><span class="dot r"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg></span><div><span class="tag r">気をつける</span><h3>会社やお客さんの情報は入れない</h3></div></div><p>本業の資料や取引先の情報をAIに入力すると、情報漏えいになるおそれがあります。会社のルールも確かめておきます。</p></div>
 <div class="item"><div class="ih"><span class="dot r"><svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg></span><div><span class="tag r">気をつける</span><h3>AIで代わりがきく仕事だけに頼らない</h3></div></div><p>経験10年以上のライターが「AIで内製する」と取引を終えられた例が報じられています。自分の経験や確認の手間に価値がある仕事を選ぶと続けやすくなります。</p><p class="src">@IT、2026年2月5日</p></div>
 </div>
+</details>
 </div>
 </section>
 
 <section class="band sec" id="send">
 <div class="wrap">
 <h2>発信や講座で副業にするなら</h2>
+<p class="point">広告だと分かるように書き、根拠のない「稼げる」は書かないことです。</p>
+<details class="more"><summary>くわしく見る</summary>
 <p class="intro">AIや副業の知識を発信したり教えたりする側になるときの注意です。</p>
 <div class="grid3">
 <div class="item"><div class="ih"><span class="dot r"><svg class="ic" aria-hidden="true"><use href="#i-mega"/></svg></span><div><span class="tag r">広告の表示</span><h3>広告だと分かるように書く</h3></div></div><p>広告であることを隠して第三者のふりで紹介すると、ステルスマーケティングとして景品表示法違反になります（2023年10月から）。</p><p class="src">消費者庁</p></div>
 <div class="item"><div class="ih"><span class="dot r"><svg class="ic" aria-hidden="true"><use href="#i-yen"/></svg></span><div><span class="tag r">収入の表示</span><h3>根拠のない「稼げる」は書かない</h3></div></div><p>「月○万円」のような表示は、根拠がないと景品表示法の優良誤認に当たるおそれがあります。総額と解約条件をはっきり書くことが信頼につながります。</p><p class="src">消費者庁 景品表示法ガイドブック（2026年3月改訂）</p></div>
 <div class="item"><div class="ih"><span class="dot r"><svg class="ic" aria-hidden="true"><use href="#i-undo"/></svg></span><div><span class="tag r">避けたいもの</span><h3>「お金を取り戻します」系はやらない</h3></div></div><p>被害回復を期待させる業者について、契約を急がせる、高額な費用を求める、お金がほとんど戻らないといった相談が寄せられ、注意が呼びかけられています。</p><p class="src">国民生活センター、2026年12月1日</p></div>
 </div>
+</details>
 </div>
 </section>
 
@@ -572,6 +634,8 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 <section class="band sec" id="connect">
 <div class="wrap">
 <h2>相談できる人・場所とつながる</h2>
+<p class="point">相談先は、公的な窓口だけを紹介しています。</p>
+<details class="more"><summary>くわしく見る</summary>
 <p class="intro">副業の悩みは、ひとりで抱えずに相談できます。ここでは公的な窓口だけを紹介しています。このサイトが個人の連絡先を集めることはありません。</p>
 <div class="grid2">
 <div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg></span><div><span class="tag">仕事と資格の勉強</span><h3>ハローワーク</h3></div></div><p>仕事探しの相談のほか、資格の勉強費用の一部が戻る教育訓練給付の手続きも、住んでいる地域のハローワークで行います。</p><p class="src"><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000197028.html" target="_blank" rel="noopener">厚生労働省「Q&amp;A 一般教育訓練給付金」</a></p></div>
@@ -579,12 +643,15 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 <div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-receipt"/></svg></span><div><span class="tag">確定申告</span><h3>国税の電話相談センター</h3></div></div><p>所得税など、国税の一般的な相談ができます。0570-00-5901にかけて、音声案内で相談内容の番号を選びます。受付は平日の8時30分から17時です。住民税は市区町村の窓口です。</p><p class="src"><a href="https://www.nta.go.jp/taxes/shiraberu/sodan/denwa-sodan/index.htm" target="_blank" rel="noopener">国税庁「電話相談センター」</a></p></div>
 <div class="item"><div class="ih"><span class="dot r"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></span><div><span class="tag r">契約のトラブル</span><h3>消費者ホットライン 188</h3></div></div><p>講座や副業の契約で困ったときに、近くの消費生活センターにつながります。詐欺の疑いが強いときは警察相談専用電話「#9110」も使えます。</p><p class="src"><a href="https://www.kokusen.go.jp/news/data/n-20260519_1.html" target="_blank" rel="noopener">国民生活センター、2026年5月19日</a></p></div>
 </div>
+</details>
 </div>
 </section>
 
 <section class="band sec" id="about">
 <div class="wrap">
 <h2>このサイトについて</h2>
+<p class="point">「必ず稼げる」とは書かず、数字には出典と日付をつけています。</p>
+<details class="more"><summary>くわしく見る</summary>
 <p class="intro">世の中には、素直でまじめな人ほど損をしやすい場面があります。「必ず稼げる」とうたう講座や投資の勧誘は、まじめに頑張りたい人の気持ちにつけこみます。はじめて副業ナビは、そういう人がだまされずに、自分に合う現実的な道を一歩ずつ選べるように作っています。</p>
 <div class="grid2">
 <div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><h3>約束しないこと</h3></div><p>「必ず稼げる」「努力すれば必ず報われる」とは書きません。副業の収入は人によって大きく違い、お金が減ることもあります。</p></div>
@@ -593,14 +660,18 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 <div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-mega"/></svg></span><h3>広告について</h3></div><p>このサイトは今後、広告や紹介リンクの収入で続けていく予定です。広告には「広告」または「PR」と表示します。FXや投資をすすめる広告は載せません。</p></div>
 </div>
 <p class="src">関連する数字：副業をしたい人（追加就業希望者）は493万人で、5年前より93万人増えています（<a href="https://www.stat.go.jp/data/shugyou/2022/pdf/kall.pdf" target="_blank" rel="noopener">総務省「令和4年就業構造基本調査」</a>）。</p>
+</details>
 </div>
 </section>
 
 <section class="band sec" id="faq">
 <div class="wrap">
 <h2>よくある質問</h2>
+<p class="point">よく聞かれる質問に、出典つきで答えます。</p>
+<details class="more"><summary>くわしく見る</summary>
 <p class="intro">AIと副業について、よく聞かれることに出典つきで答えます。</p>
 <div class="grid2"><div class="item faq"><h3>はじめて副業ナビはどんなサイトですか？</h3><p>まじめにコツコツやりたい人が、だまされずに副業や資格の活かし方を選べるようにする日本語の情報サイトです。副業サイトの特徴と手数料、詐欺の手口と見分け方、公的な相談窓口を、出典と日付つきでまとめています。「必ず稼げる」とは書かず、個人を特定する情報は集めません（閲覧数はGoogleアナリティクスで数えています）。広告には「広告」または「PR」と表示し、FXや投資をすすめる広告は載せません。</p><p class="src">出典：<a href="https://hatyu21-png.github.io/#about">はじめて副業ナビ「このサイトについて」</a></p></div><div class="item faq"><h3>FXは法律で認められた取引なら、損をしにくいですか？</h3><p>いいえ。登録を受けた業者とのFX（外国為替証拠金取引）は合法ですが、金融庁はFXを「証拠金以上の多額の損失が生じるおそれのある非常にリスクの高い商品」と説明しています。個人は取引額の4%以上を証拠金として預ける決まりで、預けたお金の最大25倍の額を取引できます。FXで損をする人の割合について、公的機関の信頼できる数字はこのサイトでは見つけられていません。</p><p class="src">出典：<a href="https://www.fsa.go.jp/ordinary/iwagai/index.html" target="_blank" rel="noopener">金融庁「外国為替証拠金取引について」</a></p></div><div class="item faq"><h3>SNSで誘われた投資が本物か、どう確かめればいいですか？</h3><p>金融庁の「金融事業者一括検索機能」で、業者が登録を受けているか調べられます。金融庁によると、入金の際に証券会社が個人名義の銀行口座を指定することはありません。最初は出金できても、まとまった金額を出金しようとすると理由をつけて断られるのも、金融庁が挙げる詐欺の手口です。相談は金融庁 金融サービス利用者相談室（0570-050-588、平日10時から17時）か、警察相談専用電話 #9110 です。</p><p class="src">出典：<a href="https://www.fsa.go.jp/receipt/toushisagi_koukoku/shuhou.html" target="_blank" rel="noopener">金融庁「それ詐欺です！SNS上の投資勧誘にご注意ください！」</a></p></div><div class="item faq"><h3>AIで稼げるという副業講座の相談は増えていますか？</h3><p>増えています。国民生活センターによると、AI講座を含むビジネス講座の相談は2020年度の1,169件から2025年度は3,551件と、5年で約3倍になりました。Web会議を含む電話勧誘での平均契約額は2025年度で87万円です。</p><p class="src">出典：<a href="https://www.kokusen.go.jp/news/data/n-20260916_3.html" target="_blank" rel="noopener">国民生活センター、2026年9月16日</a></p></div><div class="item faq"><h3>「いいねを押すだけ」で稼げる副業は大丈夫ですか？</h3><p>注意が必要です。少額の報酬を払って信用させたあと、「失敗したので連帯責任」などと入金を求める手口があります。約2,500円の報酬の後に約50万円を入金した例があり、20〜30代に多いとされています。</p><p class="src">出典：<a href="https://www.kokusen.go.jp/news/data/n-20260519_1.html" target="_blank" rel="noopener">国民生活センター、2026年5月19日</a></p></div><div class="item faq"><h3>副業の講座を契約してしまいました。クーリング・オフはできますか？</h3><p>契約の形によります。電話勧誘販売は8日、「仕事を紹介するので稼げる」と誘われて講座や商品を買う業務提供誘引販売は20日です。自分でネットから申し込む通信販売にはクーリング・オフがありません。Web会議での勧誘は電話勧誘販売に当たる場合があるので、まず188に相談するのがおすすめです。</p><p class="src">出典：<a href="https://www.no-trouble.caa.go.jp/what/" target="_blank" rel="noopener">消費者庁 特定商取引法ガイド</a></p></div><div class="item faq"><h3>会社員の副業は、いくらから確定申告が必要ですか？</h3><p>給与を1か所から受け取り、その給与がすべて源泉徴収の対象になっている人は、給与以外の所得の合計が年20万円を超えると確定申告が必要です。所得は売上から経費を引いた額です。20万円以下でも、住民税の申告は別に必要とされています。</p><p class="src">出典：<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1900.htm" target="_blank" rel="noopener">国税庁 タックスアンサーNo.1900</a></p></div><div class="item faq"><h3>お金を払ってしまったら、どこに相談すればいいですか？</h3><p>消費者ホットライン「188」に電話すると、近くの消費生活センターにつながります。詐欺の疑いが強いときは、警察相談専用電話「#9110」も使えます。追加のお金は払わず、やりとりや明細を残しておきます。</p><p class="src">出典：<a href="https://www.kokusen.go.jp/news/data/n-20260519_1.html" target="_blank" rel="noopener">国民生活センター、2026年5月19日</a></p></div><div class="item faq"><h3>「被害金を取り戻します」という業者に頼んでも大丈夫ですか？</h3><p>慎重に考えてください。国民生活センターは、被害回復を期待させる広告や勧誘をする業者について、契約を急がせる、高額な費用を求める、お金がほとんど戻らないといった相談が寄せられているとして注意を呼びかけています。その場で契約せず、188に相談できます。</p><p class="src">出典：<a href="https://www.kokusen.go.jp/news/data/n-20261201_1.html" target="_blank" rel="noopener">国民生活センター、2026年12月1日</a></p></div></div>
+</details>
 </div>
 </section>
 
@@ -615,22 +686,28 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 </section>
 
 <section class="band sec" id="log">
-<div class="wrap grid2">
+<div class="wrap"><h2>更新のお知らせ</h2>
+<p class="point">サイトの更新の記録です。</p>
+<details class="more"><summary>くわしく見る</summary><div class="wrap grid2 inner">
 <div>
 <h2>更新のお知らせ</h2>
-<ul class="log" id="log-list"><li><b>2026年12月11日</b> 「稼げる」という発信の裏にあるお金の流れと、FX、デイトレード、ビットコイン、投資信託で損をした人の割合をまとめた「稼げる話のお金の流れ」のページを作りました。</li><li><b>2026年12月11日</b> 検索の上のほうに出にくい、信頼できるページを集めた「掘り出しサイト」を作りました。</li><li><b>2026年12月11日</b> 詐欺の手口やFXなどのリスクをまとめた「お金と詐欺の危機管理」のページと、「このサイトについて」を足しました。</li><li><b>2026年12月11日</b> 資格や得意なことから向いている副業サイトを選べる「副業サイトの選び方」のページを作りました。</li><li><b>2026年12月11日</b> サイト名を「はじめて副業ナビ」に変え、明るい見た目にしました。文字を読まなくても分かるよう、グラフ、流れの図、アイコンも足しました。中身の数字と出典は変えていません。</li><li><b>2026年12月11日</b> 毎日の困り事レポートのページを作りました。副業とAIまわりの困り事を毎日集めて、分析して載せます。</li><li><b>2026年12月11日</b> よくある質問を6つ足しました。AIや検索エンジンが内容を読み取りやすいよう、ページの作りも整えました。</li><li><b>2026年12月11日</b> サイトを公開しました。今月の数字、副業の困り事6つ、詐欺の手口5つ、始める前の注意、相談先をまとめています。</li><li><b>2026年12月1日</b> 国民生活センターが、被害回復をうたう業者とのトラブルについて注意を呼びかけました（「払ってしまったら」に反映）。</li></ul>
+<ul class="log" id="log-list"><li><b>2026年12月11日</b> 見た目をシンプルにしました。トップは木の絵から行きたいページを選べるようにし、各ページは一行の要点だけを先に見せて、くわしい数字と出典は「くわしく見る」に入れました。中身は変えていません。</li><li><b>2026年12月11日</b> 「稼げる」という発信の裏にあるお金の流れと、FX、デイトレード、ビットコイン、投資信託で損をした人の割合をまとめた「稼げる話のお金の流れ」のページを作りました。</li><li><b>2026年12月11日</b> 検索の上のほうに出にくい、信頼できるページを集めた「掘り出しサイト」を作りました。</li><li><b>2026年12月11日</b> 詐欺の手口やFXなどのリスクをまとめた「お金と詐欺の危機管理」のページと、「このサイトについて」を足しました。</li><li><b>2026年12月11日</b> 資格や得意なことから向いている副業サイトを選べる「副業サイトの選び方」のページを作りました。</li><li><b>2026年12月11日</b> サイト名を「はじめて副業ナビ」に変え、明るい見た目にしました。文字を読まなくても分かるよう、グラフ、流れの図、アイコンも足しました。中身の数字と出典は変えていません。</li><li><b>2026年12月11日</b> 毎日の困り事レポートのページを作りました。副業とAIまわりの困り事を毎日集めて、分析して載せます。</li><li><b>2026年12月11日</b> よくある質問を6つ足しました。AIや検索エンジンが内容を読み取りやすいよう、ページの作りも整えました。</li><li><b>2026年12月11日</b> サイトを公開しました。今月の数字、副業の困り事6つ、詐欺の手口5つ、始める前の注意、相談先をまとめています。</li><li><b>2026年12月1日</b> 国民生活センターが、被害回復をうたう業者とのトラブルについて注意を呼びかけました（「払ってしまったら」に反映）。</li></ul>
 </div>
 <div>
 <h2>このページについて</h2>
 <p class="note">数字は各出典の発表どおりで、調査ごとに対象や人数が違います。国民生活センターの数字は相談件数で、すべてが詐欺と決まったものではありません。警察庁の2026年上半期の数字は暫定値です。X、TikTok、Instagramの投稿は、ログインが必要なため見ていません。法律の話は一般的な説明で、個別の判断は188や専門家に相談してください。</p>
 </div>
+</div></details>
 </div>
 </section>
 
 <section class="band sec" id="sources">
 <div class="wrap">
 <h2>出典</h2>
+<p class="point">このページの数字の出典です。</p>
+<details class="more"><summary>くわしく見る</summary>
 <ol class="srcs" id="src-list"><li><a href="https://www.kokusen.go.jp/news/data/n-20260916_3.html" target="_blank" rel="noopener">国民生活センター「ビジネス講座のトラブルにご注意」2026年9月16日</a></li><li><a href="https://www.kokusen.go.jp/news/data/n-20260519_1.html" target="_blank" rel="noopener">国民生活センター「簡単なタスクで稼げるとうたう副業トラブルに注意！」2026年5月19日</a></li><li><a href="https://www.kokusen.go.jp/news/data/n-20261201_1.html" target="_blank" rel="noopener">国民生活センター「消費者被害の回復を期待させる広告や勧誘を行う事業者とのトラブルにご注意」2026年12月1日</a></li><li><a href="https://www.kokusen.go.jp/soudan_now/data/moukebanashi.html" target="_blank" rel="noopener">国民生活センター「儲け話に関するトラブルにご注意！」</a></li><li><a href="https://www.npa.go.jp/bureau/safetylife/sos47/new-topics/260731/01.html" target="_blank" rel="noopener">警察庁 令和8年上半期のSNS型投資・ロマンス詐欺（暫定値）2026年7月31日</a></li><li><a href="https://www.no-trouble.caa.go.jp/what/" target="_blank" rel="noopener">消費者庁 特定商取引法ガイド（クーリング・オフ）</a></li><li><a href="https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing" target="_blank" rel="noopener">消費者庁 ステルスマーケティングは景品表示法違反となります</a></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1900.htm" target="_blank" rel="noopener">国税庁 No.1900 給与所得者で確定申告が必要な人</a></li><li><a href="https://www.freee.co.jp/personal-business/guide/articles/8924/" target="_blank" rel="noopener">freee 副業所得20万円以下でも確定申告と住民税の申告は必要?</a></li><li><a href="https://www.jil.go.jp/institute/siryo/2026/307.html" target="_blank" rel="noopener">労働政策研究・研修機構 資料シリーズNo.307 2026年9月9日</a></li><li><a href="https://www.bengo4.com/c_5/n_19713/" target="_blank" rel="noopener">弁護士ドットコムニュース（スキマバイトと副業）2025年12月6日</a></li><li><a href="https://forbesjapan.com/articles/detail/101102" target="_blank" rel="noopener">Forbes JAPAN（エムフロ調査）2026年7月22日</a></li><li><a href="https://www.excite.co.jp/news/article/Prtimes_2026-05-15-71963-237/" target="_blank" rel="noopener">エキサイトニュース／PR TIMES（僕と私と社 調査）2026年5月15日</a></li><li><a href="https://news.livedoor.com/article/detail/31901516/" target="_blank" rel="noopener">livedoorニュース（フォーイット調査）</a></li><li><a href="https://koubo.jp/article/53273" target="_blank" rel="noopener">公募ガイド（リスクワ調査）2026年2月5日</a></li><li><a href="https://genai-ai.co.jp/ai-kanri/blog/web-writer-side-job/" target="_blank" rel="noopener">GENAIブログ（Webライターの副業）2026年8月</a></li><li><a href="https://atmarkit.itmedia.co.jp/ait/articles/2601/29/news011.html" target="_blank" rel="noopener">@IT（AI内製で取引終了の例）2026年2月5日</a></li><li><a href="https://www.smartwatchlife.jp/80738/" target="_blank" rel="noopener">スマートウォッチライフ（国民生活センター発表の要約）</a></li></ol>
+</details>
 </div>
 </section>
 
@@ -650,5 +727,6 @@ document.getElementById('reset').addEventListener('click',()=>{for(const i of ck
 upd();
 }
 </script>
+<!-- simple -->
 </body>
 </html>

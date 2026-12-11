@@ -242,6 +242,49 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 @media(max-width:480px){.hub{grid-template-columns:minmax(0,1fr)}}
 
 
+/* MAP: the tree is the menu */
+.map{max-width:680px;margin:18px auto 0}
+.mapsvg{display:block;width:100%;height:auto}
+.mapsvg .pin rect{fill:var(--paper);stroke:var(--ink);stroke-width:2.5}
+.mapsvg .pin text{font-size:23px;font-weight:700;fill:var(--ink);text-anchor:middle;dominant-baseline:central}
+.mapsvg .pin.warn rect{stroke:var(--red);stroke-width:3}
+.mapsvg .pin.trunk rect{fill:var(--ink);stroke:var(--ink)}
+.mapsvg .pin.trunk text{fill:var(--paper)}
+.mapsvg .pin:hover rect,.mapsvg .pin:focus rect{fill:var(--panel)}
+.mapsvg .pin.trunk:hover rect,.mapsvg .pin.trunk:focus rect{fill:var(--slate)}
+.mapsvg a:focus{outline:none}.mapsvg a:focus-visible rect{stroke:var(--slate);stroke-width:5}
+.entries{max-width:680px;margin:18px auto 28px;font-size:15px;color:var(--sub)}
+.entries p{margin:0 0 6px;font-weight:700}
+.entries ul{list-style:none;margin:0;padding:0;columns:2;column-gap:20px}
+.entries li{margin:0 0 6px;break-inside:avoid}
+.entries a{color:var(--sub)}
+@media(max-width:560px){.entries ul{columns:1}}
+
+/* SIMPLE: fewer colors and decorations, more space */
+header.band{background:var(--bg)!important;color:var(--ink)!important}
+header.band h1,header.band .lede{color:var(--ink)!important}
+.band.sec{background:transparent!important;border-top:1px solid var(--rule)}
+.band{padding-top:36px;padding-bottom:36px}
+.item,.card,.pick,.mnode,.stop div,.type,.stat,.hero,.notice,.ck li,.alerts li,.lev,.marr,.teaser div,.check,.pair,.pct .box{background:var(--paper)!important;border:1px solid var(--rule)!important;box-shadow:none!important;border-radius:12px!important}
+.dot{background:transparent!important;color:var(--slate)!important}
+.dot.r,.door.warn .dot{color:var(--red)!important}
+.tag{background:transparent!important;border:1px solid var(--rule);color:var(--sub)!important}
+.sign{transform:translate(-50%,-50%)!important;box-shadow:none!important;border-width:2px!important}
+.door{border-width:2px!important}
+.door small{display:none}
+.ck .n{background:var(--panel)!important}
+p.point{font-size:18px;font-weight:700;line-height:1.6;margin:6px 0 0;max-width:40em}
+header .lede{font-size:20px;font-weight:700}
+details.more{margin-top:14px}
+details.more>summary{display:inline-flex;align-items:center;gap:6px;cursor:pointer;color:var(--slate);font-weight:700;padding:8px 14px;border:1px solid var(--rule);border-radius:999px;list-style:none}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary::after{content:"＋"}
+details.more[open]>summary::after{content:"－"}
+details.more[open]>summary{margin-bottom:14px}
+details.more .wrap.inner{padding:0;max-width:none}
+details.about-page{margin-top:10px}
+details.about-page>summary{cursor:pointer;color:var(--sub);font-size:15px}
+
 .notice{display:flex;gap:10px;align-items:flex-start;background:var(--panel);padding:12px 14px;font-size:15px;margin-top:16px;max-width:46em}
 .notice .ic{color:var(--slate);margin-top:2px}
 .types{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:8px}
@@ -283,7 +326,8 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 <header class="band" style="padding-bottom:0"><div class="wrap">
 <a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>
 <h1>資格・タイプ別 副業サイトの選び方</h1>
-<p class="lede">副業のサイトは数が多く、どれが自分に合うのか迷いがちです。持っている資格や得意なことから、向いているサイトを選べるようにまとめました。手数料は2026年12月11日に各サービスの公式ページで確かめた内容です。</p>
+<p class="lede">資格や得意なことから、向いている副業サイトを選べます。</p>
+<details class="about-page"><summary>このページについて</summary><p>副業のサイトは数が多く、どれが自分に合うのか迷いがちです。持っている資格や得意なことから、向いているサイトを選べるようにまとめました。手数料は2026年12月11日に各サービスの公式ページで確かめた内容です。</p></details>
 <div class="notice"><svg class="ic" aria-hidden="true"><use href="#i-eye"/></svg><p style="margin:0">このページのリンクに広告はありません。将来、広告のリンクを入れるときは、そのリンクの横に「広告」と書きます。</p></div>
 </div></header>
 <nav aria-label="ページ内の目次"><div class="in"><a href="./">トップへ</a><a href="#type">タイプで選ぶ</a><a href="#keep">手元に残る額</a><a href="#qual">資格で選ぶ</a><a href="#svc">サイトごとの説明</a><a href="#how">このページについて</a></div></nav>
@@ -296,28 +340,41 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 <aside class="ad" aria-label="広告"><span class="adl">広告</span><div class="ad-in"><!-- AD:guide-1 --></div></aside>
 <section class="band sec" id="keep"><div class="wrap">
 <h2>1万円の売上で、手元に残る額の目安</h2>
+<p class="point">1万円の売上で手元に残る額は、サイトの手数料しだいで変わります。</p>
+<details class="more"><summary>くわしく見る</summary>
 <p class="intro">手数料の率がわかっているサイトで、1万円分の仕事や売上から手数料を引いた額です。振込手数料などは含めていません。クラウドワークスは10万円以下の部分の率（20%）に消費税を足して計算しました。</p>
 <div class="keep" role="img" aria-label="1万円の売上で手元に残る目安。ジモティーのオンライン決済は9,500円、クラウドワークスは7,800円、ココナラは7,800円。"><div class="kr"><span>ジモティー</span><div class="t"><i style="width:95%"></i><b style="width:5%"></b></div><span class="v">9,500円</span></div><div class="kr"><span>クラウドワークス</span><div class="t"><i style="width:78%"></i><b style="width:22%"></b></div><span class="v">7,800円</span></div><div class="kr"><span>ココナラ</span><div class="t"><i style="width:78%"></i><b style="width:22%"></b></div><span class="v">7,800円</span></div></div>
 <div class="legend"><span><i></i>手元に残る額</span><span><i class="r"></i>手数料</span></div>
 <p class="src">各サービスの公式ページ（2026年12月11日確認）。ジモティーは現金の手渡しなら手数料の記載はなく、5%はオンライン決済のときです。</p>
+</details>
 </div></section>
 <section class="band sec" id="qual"><div class="wrap">
 <h2>資格や得意なことで選ぶ</h2>
+<p class="point">資格ごとの使い方の例です。資格があれば必ず仕事が取れるわけではありません。</p>
+<details class="more"><summary>くわしく見る</summary>
 <p class="intro">資格ごとの使い方の例です。資格があれば必ず仕事が取れる、という意味ではありません。</p>
 <div class="scroll"><table class="qt"><thead><tr><th>資格・得意なこと</th><th>使い方の例</th><th>向くサイト</th></tr></thead><tbody><tr><td>簿記</td><td>記帳や経理の補助、データ整理の案件<br><span class="note">税金の申告書づくりや税務相談は、税理士でないとできない仕事です。</span></td><td><div class="chips"><a class="chip" href="#s-crowdworks"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>クラウドワークス</a><a class="chip" href="#s-lancers"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>ランサーズ</a></div></td></tr><tr><td>FP（ファイナンシャル・プランナー）</td><td>家計の見直しなど、お金の相談</td><td><div class="chips"><a class="chip" href="#s-coconala"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>ココナラ</a></div></td></tr><tr><td>TOEIC・英検など語学</td><td>翻訳の案件、会話や勉強のレッスン</td><td><div class="chips"><a class="chip" href="#s-crowdworks"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>クラウドワークス</a><a class="chip" href="#s-coconala"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>ココナラ</a></div></td></tr><tr><td>MOS・パソコン</td><td>データ入力、表や資料づくり</td><td><div class="chips"><a class="chip" href="#s-crowdworks"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>クラウドワークス</a><a class="chip" href="#s-lancers"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg>ランサーズ</a></div></td></tr><tr><td>介護・保育・調理などの資格</td><td>資格を使う単発の仕事<br><span class="note">扱う仕事の種類や場所は、アプリで確かめてください。</span></td><td><div class="chips"><a class="chip" href="#s-timee"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>タイミー</a></div></td></tr><tr><td>資格はまだない</td><td>単発の仕事、地元の不用品の売り買い</td><td><div class="chips"><a class="chip" href="#s-timee"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>タイミー</a><a class="chip" href="#s-jmty"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>ジモティー</a></div></td></tr><tr><td>資格の勉強中</td><td>講座費用の一部が戻る制度を使う<br><span class="note">雇用保険の加入期間などの条件があります。</span></td><td><div class="chips"><a class="chip" href="#s-kyufu"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg>教育訓練給付（国の制度）</a></div></td></tr></tbody></table></div>
+</details>
 </div></section>
 <section class="band sec" id="svc"><div class="wrap">
 <h2>サイトごとの説明</h2>
+<p class="point">サイトごとの手数料と、気をつけることです。</p>
+<details class="more"><summary>くわしく見る</summary>
 <p class="intro">何ができるか、手数料、気をつけることをまとめました。申し込む前に、必ず公式ページの最新の内容も見てください。</p>
 <div class="svc"><article class="sv" id="s-timee"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg></span><div><h3>タイミー</h3><div class="kind">単発のアルバイト</div></div></div><p>空いた時間に、1回だけの仕事に応募して働けるアプリです。説明では、面接、履歴書、シフト提出が不要で、最短でその日中に報酬を受け取れる日払い制、振込手数料は無料とされています。</p><dl><dt>手数料など</dt><dd>働く人の手数料：アプリの説明に記載なし。振込手数料は無料</dd><dt class="r">気をつけること</dt><dd>雇われて働くので、本業と労働時間が合算されます。会社の副業ルールも確かめておきます。</dd></dl><p><a class="go2" href="https://apps.apple.com/jp/app/timee/id1409383333" target="_blank" rel="noopener">App Storeのタイミー</a></p><p class="src">出典：<a href="https://apps.apple.com/jp/app/timee/id1409383333" target="_blank" rel="noopener">タイミー（App Storeの説明、Timee, inc.）</a>、<a href="https://www.bengo4.com/c_5/n_19713/" target="_blank" rel="noopener">弁護士ドットコムニュース 2025年12月6日</a></p></article><article class="sv" id="s-jmty"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg></span><div><h3>ジモティー</h3><div class="kind">地元の掲示板・フリマ</div></div></div><p>近くに住む人と直接やりとりして、物を売り買いするサービスです。公式の使い方ガイドでは、手数料も送料も無料と紹介されています。</p><dl><dt>手数料など</dt><dd>現金の手渡し：手数料の記載なし。オンライン決済：出品者が合計の5%、売上の振込に150円</dd><dt class="r">気をつけること</dt><dd>相手と直接会うことがあります。受け渡しの場所や時間は、自分が安心できる形にします。</dd></dl><p><a class="go2" href="https://jmty.jp/support/how_to_use/" target="_blank" rel="noopener">ジモティーの使い方</a></p><p class="src">出典：<a href="https://jmty.jp/support/?p=575" target="_blank" rel="noopener">ジモティー「ジモティーの使い方や便利な機能をまとめてご紹介」</a>、<a href="https://jmty.jp/info/guideline/payment" target="_blank" rel="noopener">ジモティー ご利用ガイド「お支払い方法」</a></p></article><article class="sv" id="s-crowdworks"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg></span><div><h3>クラウドワークス</h3><div class="kind">仕事を受けるクラウドソーシング</div></div></div><p>会社や個人が出した仕事に応募して、ネットで受けて納品するサービスです。文章、データ入力、デザインなどの仕事が集まります。</p><dl><dt>手数料など</dt><dd>報酬10万円以下の部分は20%、10万円を超え20万円以下の部分は10%、20万円を超える部分は5%（いずれも税抜で、別に消費税）。タスク形式は20%</dd><dt class="r">気をつけること</dt><dd>人気の案件には応募が集中します。応募や面接で先にお金を払うよう言われたら、その仕事はやめます。</dd></dl><p><a class="go2" href="https://crowdworks.jp/pages/guides/employee/fee" target="_blank" rel="noopener">クラウドワークスの利用料ガイド</a></p><p class="src">出典：<a href="https://crowdworks.jp/pages/guides/employee/fee" target="_blank" rel="noopener">クラウドワークス「ワーカーシステム利用料 カンタンご利用ガイド」</a>、<a href="https://www.kokusen.go.jp/news/data/n-20260916_3.html" target="_blank" rel="noopener">国民生活センター 2026年9月16日</a></p></article><article class="sv" id="s-lancers"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg></span><div><h3>ランサーズ</h3><div class="kind">仕事を受けるクラウドソーシング</div></div></div><p>クラウドワークスと同じく、ネットで仕事を受けて納品するサービスです。</p><dl><dt>手数料など</dt><dd>システム手数料あり。率は公式のよくある質問で確かめてください（このページを作った日は、公式ページを読み込めませんでした）</dd><dt class="r">気をつけること</dt><dd>応募や面接で先にお金を払うよう言われたら、その仕事はやめます。</dd></dl><p><a class="go2" href="https://www.lancers.jp/faq/A1034" target="_blank" rel="noopener">ランサーズの手数料のよくある質問</a></p><p class="src">出典：<a href="https://www.lancers.jp/faq/A1034" target="_blank" rel="noopener">ランサーズ よくある質問（システム手数料）</a></p></article><article class="sv" id="s-coconala"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg></span><div><h3>ココナラ</h3><div class="kind">スキルを売るサービス</div></div></div><p>「相談30分いくら」「イラスト1枚いくら」のように、自分のできることを値段をつけて出品するサービスです。</p><dl><dt>手数料など</dt><dd>販売手数料22%（税込）。ビデオチャットの販売は、2025年4月16日から27.5%（税込）</dd><dt class="r">気をつけること</dt><dd>資格が必要な仕事があります。たとえば税金の申告書づくりや税務相談は、税理士でないとできない仕事です。</dd></dl><p><a class="go2" href="https://coconala.com/news/1137" target="_blank" rel="noopener">ココナラの手数料のお知らせ</a></p><p class="src">出典：<a href="https://coconala.com/news/1137" target="_blank" rel="noopener">ココナラのお知らせ 2025年3月12日</a>、<a href="https://coconala.com/news/1155" target="_blank" rel="noopener">ココナラのお知らせ 2025年4月16日</a>、<a href="https://www.nta.go.jp/taxes/zeirishi/zeirishiseido/qa/index.htm" target="_blank" rel="noopener">国税庁 税理士法に関するQ&amp;A</a></p></article><article class="sv" id="s-kyufu"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg></span><div><h3>教育訓練給付（国の制度）</h3><div class="kind">資格の勉強の費用が一部戻る</div></div></div><p>国が指定した講座を受けて修了すると、費用の一部がハローワークから支給される制度です。一般教育訓練は20%（上限10万円）、特定一般教育訓練は40%（上限20万円）、専門実践教育訓練は50%（年間上限40万円）です。</p><dl><dt>手数料など</dt><dd>手数料ではなく、受け取れる額：一般は費用の20%（上限10万円）</dd><dt class="r">気をつけること</dt><dd>雇用保険の加入期間が、初めてなら1年以上必要などの条件があります。手続きは住んでいる地域のハローワークです。</dd></dl><p><a class="go2" href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/kyouiku.html" target="_blank" rel="noopener">厚生労働省の教育訓練給付のページ</a></p><p class="src">出典：<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/kyouiku.html" target="_blank" rel="noopener">厚生労働省「教育訓練給付金」</a>、<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000197028.html" target="_blank" rel="noopener">厚生労働省「Q&amp;A 一般教育訓練給付金」</a></p></article></div>
+</details>
 </div></section>
 <aside class="ad" aria-label="広告"><span class="adl">広告</span><div class="ad-in"><!-- AD:guide-2 --></div></aside>
 <section class="band sec" id="how"><div class="wrap">
 <h2>このページについて</h2>
+<p class="point">このページの作り方です。</p>
+<details class="more"><summary>くわしく見る</summary>
 <p class="note">紹介しているのは、運営会社や国がはっきりしているサービスだけです。「誰でも月○万円」のような、稼げる額を約束する話は載せていません。手数料や条件は変わることがあるので、使う前に公式ページで確かめてください。お金を先に払わせる副業の誘いは、トップページの「詐欺の見分け方」も見てください。</p>
 <p><a class="go" href="./#scam">詐欺の見分け方を見る</a></p>
+</details>
 </div></section>
 </main>
 <footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて副業ナビ</a> ・ 2026年12月11日更新</p></div></footer>
+<!-- simple -->
 </body>
 </html>

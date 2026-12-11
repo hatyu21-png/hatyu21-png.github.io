@@ -247,6 +247,49 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 @media(max-width:480px){.hub{grid-template-columns:minmax(0,1fr)}}
 
 
+/* MAP: the tree is the menu */
+.map{max-width:680px;margin:18px auto 0}
+.mapsvg{display:block;width:100%;height:auto}
+.mapsvg .pin rect{fill:var(--paper);stroke:var(--ink);stroke-width:2.5}
+.mapsvg .pin text{font-size:23px;font-weight:700;fill:var(--ink);text-anchor:middle;dominant-baseline:central}
+.mapsvg .pin.warn rect{stroke:var(--red);stroke-width:3}
+.mapsvg .pin.trunk rect{fill:var(--ink);stroke:var(--ink)}
+.mapsvg .pin.trunk text{fill:var(--paper)}
+.mapsvg .pin:hover rect,.mapsvg .pin:focus rect{fill:var(--panel)}
+.mapsvg .pin.trunk:hover rect,.mapsvg .pin.trunk:focus rect{fill:var(--slate)}
+.mapsvg a:focus{outline:none}.mapsvg a:focus-visible rect{stroke:var(--slate);stroke-width:5}
+.entries{max-width:680px;margin:18px auto 28px;font-size:15px;color:var(--sub)}
+.entries p{margin:0 0 6px;font-weight:700}
+.entries ul{list-style:none;margin:0;padding:0;columns:2;column-gap:20px}
+.entries li{margin:0 0 6px;break-inside:avoid}
+.entries a{color:var(--sub)}
+@media(max-width:560px){.entries ul{columns:1}}
+
+/* SIMPLE: fewer colors and decorations, more space */
+header.band{background:var(--bg)!important;color:var(--ink)!important}
+header.band h1,header.band .lede{color:var(--ink)!important}
+.band.sec{background:transparent!important;border-top:1px solid var(--rule)}
+.band{padding-top:36px;padding-bottom:36px}
+.item,.card,.pick,.mnode,.stop div,.type,.stat,.hero,.notice,.ck li,.alerts li,.lev,.marr,.teaser div,.check,.pair,.pct .box{background:var(--paper)!important;border:1px solid var(--rule)!important;box-shadow:none!important;border-radius:12px!important}
+.dot{background:transparent!important;color:var(--slate)!important}
+.dot.r,.door.warn .dot{color:var(--red)!important}
+.tag{background:transparent!important;border:1px solid var(--rule);color:var(--sub)!important}
+.sign{transform:translate(-50%,-50%)!important;box-shadow:none!important;border-width:2px!important}
+.door{border-width:2px!important}
+.door small{display:none}
+.ck .n{background:var(--panel)!important}
+p.point{font-size:18px;font-weight:700;line-height:1.6;margin:6px 0 0;max-width:40em}
+header .lede{font-size:20px;font-weight:700}
+details.more{margin-top:14px}
+details.more>summary{display:inline-flex;align-items:center;gap:6px;cursor:pointer;color:var(--slate);font-weight:700;padding:8px 14px;border:1px solid var(--rule);border-radius:999px;list-style:none}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary::after{content:"＋"}
+details.more[open]>summary::after{content:"－"}
+details.more[open]>summary{margin-bottom:14px}
+details.more .wrap.inner{padding:0;max-width:none}
+details.about-page{margin-top:10px}
+details.about-page>summary{cursor:pointer;color:var(--sub);font-size:15px}
+
 .picks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:12px}
 .pick{background:var(--paper);border:2px solid var(--panel);border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:6px}
 .pick .tag{align-self:flex-start}
@@ -264,7 +307,8 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 <header class="band"><div class="wrap">
 <a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>
 <h1>掘り出しサイト</h1>
-<p class="lede">検索結果の上のほうには、広告や売り込みのためのページが多く並びがちです。ここでは、目立たなくても信頼できるページを、選んだ理由と確かめた日つきで紹介します。</p>
+<p class="lede">検索の上に出にくい、信頼できるページを紹介します。</p>
+<details class="about-page"><summary>このページについて</summary><p>検索結果の上のほうには、広告や売り込みのためのページが多く並びがちです。ここでは、目立たなくても信頼できるページを、選んだ理由と確かめた日つきで紹介します。</p></details>
 <p class="meta">最終確認 2026年12月11日 ・ 8件</p>
 </div></header>
 <nav aria-label="ページ内の目次"><div class="in"><a href="./">トップへ</a><a href="#list">一覧</a><a href="#policy">選び方のきまり</a></div></nav>
@@ -276,12 +320,16 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 </div></section>
 <section class="band sec" id="policy"><div class="wrap">
 <h2>選び方のきまり</h2>
+<p class="point">お金をもらって載せることはせず、広告や紹介リンクも入れません。</p>
+<details class="more"><summary>くわしく見る</summary>
 <div class="pol">
 <div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><h3>載せる基準</h3></div><ul><li>運営している人や団体が分かる</li><li>自分で調べた数字や、制度を運用している本人による説明など、元の情報に近い</li><li>日付が書いてあり、古くなっていない</li><li>商品やサービスを売り込んでいない</li><li>このサイトが実際に開いて中身を確かめた</li></ul></div>
 <div class="item"><div class="ih"><span class="dot r"><svg class="ic" aria-hidden="true"><use href="#i-ban"/></svg></span><h3>しないこと</h3></div><ul><li>お金をもらって一覧に載せることはしません。</li><li>この一覧には広告や紹介リンクを入れません。</li><li>確かめた日を書き、古くなったり読めなくなったりしたら外します。</li></ul></div>
 </div>
+</details>
 </div></section>
 </main>
 <footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて副業ナビ</a> ・ 2026年12月11日更新</p></div></footer>
+<!-- simple -->
 </body>
 </html>
