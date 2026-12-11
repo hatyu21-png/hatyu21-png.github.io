@@ -245,14 +245,19 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 /* MAP: the tree is the menu */
 .map{max-width:680px;margin:18px auto 0}
 .mapsvg{display:block;width:100%;height:auto}
-.mapsvg .pin rect{fill:var(--paper);stroke:var(--ink);stroke-width:2.5}
+.mapsvg .pin .sh{fill:#000;opacity:.16}
+.mapsvg .pin .face{transition:transform .15s ease}
+.mapsvg .pin:hover .face,.mapsvg .pin:focus-visible .face{transform:translateY(-3px)}
+.mapsvg .pin:active .face{transform:translateY(2px)}
+@media(prefers-reduced-motion:reduce){.mapsvg .pin .face{transition:none}}
+.mapsvg .pin .face rect{fill:var(--paper);stroke:var(--ink);stroke-width:2.5}
 .mapsvg .pin text{font-size:23px;font-weight:700;fill:var(--ink);text-anchor:middle;dominant-baseline:central}
-.mapsvg .pin.warn rect{stroke:var(--red);stroke-width:3}
-.mapsvg .pin.trunk rect{fill:var(--ink);stroke:var(--ink)}
+.mapsvg .pin.warn .face rect{stroke:var(--red);stroke-width:3}
+.mapsvg .pin.trunk .face rect{fill:var(--ink);stroke:var(--ink)}
 .mapsvg .pin.trunk text{fill:var(--paper)}
-.mapsvg .pin:hover rect,.mapsvg .pin:focus rect{fill:var(--panel)}
-.mapsvg .pin.trunk:hover rect,.mapsvg .pin.trunk:focus rect{fill:var(--slate)}
-.mapsvg a:focus{outline:none}.mapsvg a:focus-visible rect{stroke:var(--slate);stroke-width:5}
+.mapsvg .pin:hover .face rect,.mapsvg .pin:focus .face rect{fill:var(--panel)}
+.mapsvg .pin.trunk:hover .face rect,.mapsvg .pin.trunk:focus .face rect{fill:var(--slate)}
+.mapsvg a:focus{outline:none}.mapsvg a:focus-visible .face rect{stroke:var(--slate);stroke-width:5}
 .entries{max-width:680px;margin:18px auto 28px;font-size:15px;color:var(--sub)}
 .entries p{margin:0 0 6px;font-weight:700}
 .entries ul{list-style:none;margin:0;padding:0;columns:2;column-gap:20px}

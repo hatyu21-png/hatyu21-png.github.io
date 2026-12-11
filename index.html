@@ -363,14 +363,19 @@ footer{background:linear-gradient(0deg,var(--sky1),var(--bg))}
 /* MAP: the tree is the menu */
 .map{max-width:680px;margin:18px auto 0}
 .mapsvg{display:block;width:100%;height:auto}
-.mapsvg .pin rect{fill:var(--paper);stroke:var(--ink);stroke-width:2.5}
+.mapsvg .pin .sh{fill:#000;opacity:.16}
+.mapsvg .pin .face{transition:transform .15s ease}
+.mapsvg .pin:hover .face,.mapsvg .pin:focus-visible .face{transform:translateY(-3px)}
+.mapsvg .pin:active .face{transform:translateY(2px)}
+@media(prefers-reduced-motion:reduce){.mapsvg .pin .face{transition:none}}
+.mapsvg .pin .face rect{fill:var(--paper);stroke:var(--ink);stroke-width:2.5}
 .mapsvg .pin text{font-size:23px;font-weight:700;fill:var(--ink);text-anchor:middle;dominant-baseline:central}
-.mapsvg .pin.warn rect{stroke:var(--red);stroke-width:3}
-.mapsvg .pin.trunk rect{fill:var(--ink);stroke:var(--ink)}
+.mapsvg .pin.warn .face rect{stroke:var(--red);stroke-width:3}
+.mapsvg .pin.trunk .face rect{fill:var(--ink);stroke:var(--ink)}
 .mapsvg .pin.trunk text{fill:var(--paper)}
-.mapsvg .pin:hover rect,.mapsvg .pin:focus rect{fill:var(--panel)}
-.mapsvg .pin.trunk:hover rect,.mapsvg .pin.trunk:focus rect{fill:var(--slate)}
-.mapsvg a:focus{outline:none}.mapsvg a:focus-visible rect{stroke:var(--slate);stroke-width:5}
+.mapsvg .pin:hover .face rect,.mapsvg .pin:focus .face rect{fill:var(--panel)}
+.mapsvg .pin.trunk:hover .face rect,.mapsvg .pin.trunk:focus .face rect{fill:var(--slate)}
+.mapsvg a:focus{outline:none}.mapsvg a:focus-visible .face rect{stroke:var(--slate);stroke-width:5}
 .entries{max-width:680px;margin:18px auto 28px;font-size:15px;color:var(--sub)}
 .entries p{margin:0 0 6px;font-weight:700}
 .entries ul{list-style:none;margin:0;padding:0;columns:2;column-gap:20px}
@@ -414,28 +419,32 @@ details.about-page>summary{cursor:pointer;color:var(--sub);font-size:15px}
 <p class="meta">最終更新 2026年12月11日 ・ 数字は各出典の発表どおりです</p>
 <div class="map"><svg class="mapsvg" viewBox="0 0 600 480" aria-labelledby="maptitle">
 <title id="maptitle">大きな木の地図。枝と根と幹が、サイトの9つの入口につながっています。</title>
-<ellipse cx="300" cy="462" rx="250" ry="22" fill="var(--grass)"/>
-<g fill="none" stroke="var(--bark)" stroke-linecap="round">
-<path d="M296 236C220 200 120 90 0 60" stroke-width="16"/>
-<path d="M298 262C200 240 110 200 0 180" stroke-width="14"/>
-<path d="M300 292C200 292 110 298 0 300" stroke-width="12"/>
-<path d="M304 236C380 200 480 90 600 60" stroke-width="16"/>
-<path d="M302 262C400 240 490 200 600 180" stroke-width="14"/>
-<path d="M300 292C400 292 490 298 600 300" stroke-width="12"/>
-<path d="M288 452C230 446 120 432 0 420" stroke-width="12"/>
-<path d="M312 452C370 446 480 432 600 420" stroke-width="12"/>
-</g>
-<path d="M262 458C276 400 280 330 284 236h32c4 94 8 164 22 222z" fill="var(--bark)"/>
-<g fill="var(--leaf2)"><circle cx="300" cy="150" r="112"/><circle cx="214" cy="186" r="74"/><circle cx="388" cy="186" r="74"/><circle cx="250" cy="100" r="70"/><circle cx="354" cy="96" r="72"/><circle cx="300" cy="200" r="66"/></g>
-<a href="shikaku.html#type" class="pin "><rect x="6" y="32" width="180" height="56" rx="28"/><text x="96" y="60">タイプで選ぶ</text></a>
-<a href="shikaku.html#qual" class="pin "><rect x="6" y="152" width="180" height="56" rx="28"/><text x="96" y="180">資格で選ぶ</text></a>
-<a href="horidashi.html" class="pin "><rect x="6" y="272" width="180" height="56" rx="28"/><text x="96" y="300">掘り出しサイト</text></a>
-<a href="#start" class="pin root"><rect x="6" y="392" width="180" height="56" rx="28"/><text x="96" y="420">始める前に</text></a>
-<a href="komarigoto.html" class="pin "><rect x="414" y="32" width="180" height="56" rx="28"/><text x="504" y="60">困り事レポート</text></a>
-<a href="kiki.html" class="pin warn"><rect x="414" y="152" width="180" height="56" rx="28"/><text x="504" y="180">詐欺に注意</text></a>
-<a href="#about" class="pin "><rect x="414" y="272" width="180" height="56" rx="28"/><text x="504" y="300">サイトについて</text></a>
-<a href="#connect" class="pin root"><rect x="414" y="392" width="180" height="56" rx="28"/><text x="504" y="420">相談先</text></a>
-<a href="nagare.html" class="pin trunk"><rect x="225" y="344" width="150" height="56" rx="28"/><text x="300" y="372">お金の流れ</text></a>
+<defs>
+<linearGradient id="gBark" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#3e2513"/><stop offset=".35" stop-color="#7a4d2b"/><stop offset=".6" stop-color="#a7774c"/><stop offset=".85" stop-color="#6a4224"/><stop offset="1" stop-color="#3a2211"/></linearGradient>
+<radialGradient id="gBack" cx=".38" cy=".3" r=".75"><stop offset="0" stop-color="#4f9a3f"/><stop offset="1" stop-color="#1f5326"/></radialGradient>
+<radialGradient id="gMid" cx=".36" cy=".3" r=".75"><stop offset="0" stop-color="#86cb5f"/><stop offset="1" stop-color="#2e7a34"/></radialGradient>
+<radialGradient id="gFront" cx=".35" cy=".28" r=".7"><stop offset="0" stop-color="#c9ee9c"/><stop offset=".6" stop-color="#6db650"/><stop offset="1" stop-color="#3f9241" stop-opacity="0"/></radialGradient>
+<radialGradient id="gShadow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#000" stop-opacity=".32"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="gGrass" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9bd774"/><stop offset="1" stop-color="#4f9a42"/></linearGradient>
+</defs>
+<ellipse cx="300" cy="466" rx="262" ry="20" fill="url(#gGrass)"/>
+<ellipse cx="300" cy="458" rx="120" ry="16" fill="url(#gShadow)"/>
+<g fill="none" stroke-linecap="round"><path d="M296 236C220 200 120 90 0 60" stroke="#5e3a20" stroke-width="16"/><path d="M298 262C200 240 110 200 0 180" stroke="#5e3a20" stroke-width="14"/><path d="M300 292C200 292 110 298 0 300" stroke="#5e3a20" stroke-width="12"/><path d="M304 236C380 200 480 90 600 60" stroke="#5e3a20" stroke-width="16"/><path d="M302 262C400 240 490 200 600 180" stroke="#5e3a20" stroke-width="14"/><path d="M300 292C400 292 490 298 600 300" stroke="#5e3a20" stroke-width="12"/><path d="M288 452C230 446 120 432 0 420" stroke="#5e3a20" stroke-width="12"/><path d="M312 452C370 446 480 432 600 420" stroke="#5e3a20" stroke-width="12"/><path d="M296 236C220 200 120 90 0 60" stroke="#b07c4f" stroke-width="4" transform="translate(0 -4)" opacity=".8"/><path d="M298 262C200 240 110 200 0 180" stroke="#b07c4f" stroke-width="3" transform="translate(0 -3)" opacity=".8"/><path d="M300 292C200 292 110 298 0 300" stroke="#b07c4f" stroke-width="3" transform="translate(0 -3)" opacity=".8"/><path d="M304 236C380 200 480 90 600 60" stroke="#b07c4f" stroke-width="4" transform="translate(0 -4)" opacity=".8"/><path d="M302 262C400 240 490 200 600 180" stroke="#b07c4f" stroke-width="3" transform="translate(0 -3)" opacity=".8"/><path d="M300 292C400 292 490 298 600 300" stroke="#b07c4f" stroke-width="3" transform="translate(0 -3)" opacity=".8"/></g>
+<path d="M262 458C276 400 280 330 284 236h32c4 94 8 164 22 222z" fill="url(#gBark)"/>
+<path d="M300 300c-2 30-2 70 4 110M292 340c0 20 1 40 4 60" fill="none" stroke="#3a2211" stroke-width="2" opacity=".35"/>
+<ellipse cx="300" cy="248" rx="44" ry="14" fill="#000" opacity=".22"/>
+<g><circle cx="300" cy="150" r="118" fill="url(#gBack)"/><circle cx="206" cy="192" r="78" fill="url(#gBack)"/><circle cx="394" cy="192" r="78" fill="url(#gBack)"/><circle cx="246" cy="98" r="74" fill="url(#gBack)"/><circle cx="356" cy="94" r="76" fill="url(#gBack)"/></g>
+<g><circle cx="300" cy="140" r="96" fill="url(#gMid)"/><circle cx="224" cy="176" r="62" fill="url(#gMid)"/><circle cx="378" cy="176" r="62" fill="url(#gMid)"/><circle cx="262" cy="96" r="56" fill="url(#gMid)"/><circle cx="342" cy="92" r="58" fill="url(#gMid)"/><circle cx="300" cy="206" r="56" fill="url(#gMid)"/></g>
+<g opacity=".9"><circle cx="272" cy="92" r="38" fill="url(#gFront)"/><circle cx="340" cy="84" r="34" fill="url(#gFront)"/><circle cx="236" cy="162" r="34" fill="url(#gFront)"/><circle cx="368" cy="158" r="32" fill="url(#gFront)"/><circle cx="300" cy="124" r="42" fill="url(#gFront)"/><circle cx="300" cy="196" r="30" fill="url(#gFront)"/></g>
+<a href="shikaku.html#type" class="pin "><rect class="sh" x="6" y="37" width="180" height="56" rx="28"/><g class="face"><rect x="6" y="32" width="180" height="56" rx="28"/><text x="96" y="60">タイプで選ぶ</text></g></a>
+<a href="shikaku.html#qual" class="pin "><rect class="sh" x="6" y="157" width="180" height="56" rx="28"/><g class="face"><rect x="6" y="152" width="180" height="56" rx="28"/><text x="96" y="180">資格で選ぶ</text></g></a>
+<a href="horidashi.html" class="pin "><rect class="sh" x="6" y="277" width="180" height="56" rx="28"/><g class="face"><rect x="6" y="272" width="180" height="56" rx="28"/><text x="96" y="300">掘り出しサイト</text></g></a>
+<a href="#start" class="pin root"><rect class="sh" x="6" y="397" width="180" height="56" rx="28"/><g class="face"><rect x="6" y="392" width="180" height="56" rx="28"/><text x="96" y="420">始める前に</text></g></a>
+<a href="komarigoto.html" class="pin "><rect class="sh" x="414" y="37" width="180" height="56" rx="28"/><g class="face"><rect x="414" y="32" width="180" height="56" rx="28"/><text x="504" y="60">困り事レポート</text></g></a>
+<a href="kiki.html" class="pin warn"><rect class="sh" x="414" y="157" width="180" height="56" rx="28"/><g class="face"><rect x="414" y="152" width="180" height="56" rx="28"/><text x="504" y="180">詐欺に注意</text></g></a>
+<a href="#about" class="pin "><rect class="sh" x="414" y="277" width="180" height="56" rx="28"/><g class="face"><rect x="414" y="272" width="180" height="56" rx="28"/><text x="504" y="300">サイトについて</text></g></a>
+<a href="#connect" class="pin root"><rect class="sh" x="414" y="397" width="180" height="56" rx="28"/><g class="face"><rect x="414" y="392" width="180" height="56" rx="28"/><text x="504" y="420">相談先</text></g></a>
+<a href="nagare.html" class="pin trunk"><rect class="sh" x="225" y="349" width="150" height="56" rx="28"/><g class="face"><rect x="225" y="344" width="150" height="56" rx="28"/><text x="300" y="372">お金の流れ</text></g></a>
 </svg></div>
 <nav class="entries" aria-label="このサイトの入口"><p>入口の一覧</p><ul><li><a href="shikaku.html#type">タイプで選ぶ（まず試したい人、得意がある人）</a></li><li><a href="shikaku.html#qual">資格で選ぶ（簿記、FP、語学など）</a></li><li><a href="horidashi.html">掘り出しサイト（検索の上に出にくい良いページ）</a></li><li><a href="#start">始める前に（会社のルールと税金）</a></li><li><a href="komarigoto.html">困り事レポート（毎日集めて分析）</a></li><li><a href="kiki.html">だまされないために（詐欺とお金の危機管理）</a></li><li><a href="#about">このサイトについて（まじめな人のための約束）</a></li><li><a href="#connect">相談先とつながる（公的な窓口を紹介）</a></li><li><a href="nagare.html">稼げる話のお金の流れ（損をした人の割合と、発信する人の収入）</a></li><li><a href="#faq">よくある質問</a></li><li><a href="#sources">出典</a></li></ul></nav>
 </div>
