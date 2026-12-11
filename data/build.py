@@ -91,7 +91,7 @@ arts = ''.join(
 day_links = ''.join(f'<a href="#d-{e(r["date"])}">{e(jdate(r["date"]))}</a>' for r in reports)
 ld = json.dumps({"@context":"https://schema.org","@type":"WebPage","name":"副業とAIの困り事レポート",
     "url":"https://hatyu21-png.github.io/komarigoto.html","inLanguage":"ja","dateModified":latest['date'],
-    "isPartOf":{"@type":"WebSite","name":"AIと副業のあつまるば","url":"https://hatyu21-png.github.io/"},
+    "isPartOf":{"@type":"WebSite","name":"はじめて副業ナビ","url":"https://hatyu21-png.github.io/"},
     "description":"副業とAIまわりの世の中の困り事を、公開されている調査や公的機関の発表から毎日集め、分析して日付ごとに載せるページ。"},
     ensure_ascii=False).replace('</','<\\/')
 page = f'''<!DOCTYPE html>
@@ -99,25 +99,25 @@ page = f'''<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>副業とAIの困り事レポート｜AIと副業のあつまるば</title>
+<title>副業とAIの困り事レポート｜はじめて副業ナビ</title>
 <meta name="description" content="副業とAIまわりの困り事を、公開されている調査や公的機関の発表から毎日集め、分析して日付ごとに載せています。最新は{e(jdate(latest['date']))}。すべて出典つきです。">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://hatyu21-png.github.io/komarigoto.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:site_name" content="AIと副業のあつまるば">
+<meta property="og:site_name" content="はじめて副業ナビ">
 <meta property="og:title" content="副業とAIの困り事レポート">
 <meta property="og:url" content="https://hatyu21-png.github.io/komarigoto.html">
-<meta name="theme-color" content="#e3120b">
+<meta name="theme-color" content="#2369f0">
 <script type="application/ld+json">{ld}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <style>{style}</style>
 </head>
 <body>
 {sprite}
 <header class="band" style="padding-bottom:0"><div class="wrap">
-<a class="tab" href="./" style="text-decoration:none">AIと副業のあつまるば</a>
+<a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>
 <h1>副業とAIの困り事レポート</h1>
 <p class="lede">副業とAIまわりで、世の中の人が困っていることを毎日集めて、分析して載せています。集めるのは公開されている調査、公的機関の発表、相談サイトで、どれも出典つきです。</p>
 <p class="meta">最終更新 {e(jdate(latest['date']))}</p>
@@ -142,7 +142,7 @@ page = f'''<!DOCTYPE html>
 <p class="note">毎日、公的機関の発表、調査会社の発表、Q&amp;Aや相談のサイトなど公開されているページから、副業とAIまわりの困り事を探します。前の日までに載せたページは数えず、新しく見つけたものだけを足します。数字は各調査元の発表どおりで、調査ごとに対象や人数が違います。X、TikTok、Instagramの投稿は、ログインが必要なため見ていません。分析はこのサイトの読み方で、断定ではありません。</p>
 </div></section>
 </main>
-<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">AIと副業のあつまるば</a> ・ {e(jdate(latest['date']))}更新</p></div></footer>
+<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて副業ナビ</a> ・ {e(jdate(latest['date']))}更新</p></div></footer>
 </body>
 </html>
 '''
