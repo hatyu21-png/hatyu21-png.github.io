@@ -109,7 +109,7 @@ page = f'''<!DOCTYPE html>
 <meta property="og:site_name" content="はじめて副業ナビ">
 <meta property="og:title" content="資格・タイプ別 副業サイトの選び方">
 <meta property="og:url" content="https://hatyu21-png.github.io/shikaku.html">
-<meta name="theme-color" content="#2369f0">
+<meta name="theme-color" content="#ffffff">
 <script type="application/ld+json">{ld}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
