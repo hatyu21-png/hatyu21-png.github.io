@@ -72,10 +72,46 @@ details.more .wrap.inner{padding:0;max-width:none}
 details.about-page{margin-top:10px}
 details.about-page>summary{cursor:pointer;color:var(--sub);font-size:15px}
 '''
+VISITS = '<p class="visits" data-visits hidden>今日 <b class="vt">―</b>人 ・ 12月12日からの合計 <b class="va">―</b>人</p>'
+# Counts once per browser per day (Japan time) with the free Abacus counter (abacus.jasoncameron.dev).
+# Only the page's request reaches it; no name, address or cookie. Shows nothing if the counter can't be reached.
+VISITS_JS = '''<script>
+(function(){
+var els=document.querySelectorAll('[data-visits]');if(!els.length||!window.fetch)return;
+var B='https://abacus.jasoncameron.dev/',NS='hatyu21-png-github-io';
+var d=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Tokyo'}).format(new Date()).replace(/-/g,'');
+var seen=false;try{seen=localStorage.getItem('hfn-visit')===d}catch(e){}
+var how=seen?'get':'hit';
+function one(k){return fetch(B+how+'/'+NS+'/'+k).then(function(r){return r.ok?r.json():null}).then(function(j){return j&&typeof j.value==='number'?j.value:null}).catch(function(){return null})}
+Promise.all([one('d'+d),one('total')]).then(function(v){
+if(!seen&&v[0]!==null){try{localStorage.setItem('hfn-visit',d)}catch(e){}}
+if(v[0]===null||v[1]===null)return;
+els.forEach(function(x){x.querySelector('.vt').textContent=v[0].toLocaleString('ja-JP');x.querySelector('.va').textContent=v[1].toLocaleString('ja-JP');x.hidden=false});
+});
+})();
+</script>'''
+VISITS_CSS = '''
+/* VISITS */
+.visits{margin:8px 0 0;font-size:15px;color:var(--sub)}
+.visits b{color:var(--ink);font-size:17px}
+.map+.visits{text-align:center;margin:10px auto 0}
+'''
+def add_visits(s, name):
+    if 'data-visits' in s:
+        return s
+    if '/* VISITS */' not in s:
+        s = s.replace('</style>', VISITS_CSS + '</style>', 1)
+    s = re.sub(r'(<footer class="band"><div class="wrap"><p class="meta" style="margin:0">[\s\S]*?</p>)', lambda m: m.group(1) + VISITS, s, count=1)
+    if name == 'index.html':
+        s = s.replace('</svg></div>\n<nav class="entries"', '</svg></div>\n' + VISITS + '\n<nav class="entries"', 1)
+    return s.replace('</body>', VISITS_JS + '\n</body>', 1)
 def apply(path):
     name = os.path.basename(path)
     s = open(path, encoding='utf-8').read()
     if '<!-- simple -->' in s:
+        t = add_visits(s, name)
+        if t != s:
+            open(path, 'w', encoding='utf-8').write(t)
         return False
     if '/* SIMPLE:' not in s:
         s = s.replace('</style>', CSS + '</style>', 1)
@@ -110,6 +146,7 @@ def apply(path):
         for a, b in DOORS:
             s = s.replace(a, b)
     s = s.replace('</body>', '<!-- simple -->\n</body>', 1)
+    s = add_visits(s, name)
     open(path, 'w', encoding='utf-8').write(s)
     return True
 if __name__ == '__main__':

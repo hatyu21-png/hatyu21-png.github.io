@@ -407,6 +407,11 @@ details.more[open]>summary{margin-bottom:14px}
 details.more .wrap.inner{padding:0;max-width:none}
 details.about-page{margin-top:10px}
 details.about-page>summary{cursor:pointer;color:var(--sub);font-size:15px}
+
+/* VISITS */
+.visits{margin:8px 0 0;font-size:15px;color:var(--sub)}
+.visits b{color:var(--ink);font-size:17px}
+.map+.visits{text-align:center;margin:10px auto 0}
 </style>
 </head>
 <body>
@@ -446,6 +451,7 @@ details.about-page>summary{cursor:pointer;color:var(--sub);font-size:15px}
 <a href="#connect" class="pin root"><rect class="sh" x="414" y="397" width="180" height="56" rx="28"/><g class="face"><rect x="414" y="392" width="180" height="56" rx="28"/><text x="504" y="420">相談先</text></g></a>
 <a href="nagare.html" class="pin trunk"><rect class="sh" x="225" y="349" width="150" height="56" rx="28"/><g class="face"><rect x="225" y="344" width="150" height="56" rx="28"/><text x="300" y="372">お金の流れ</text></g></a>
 </svg></div>
+<p class="visits" data-visits hidden>今日 <b class="vt">―</b>人 ・ 12月12日からの合計 <b class="va">―</b>人</p>
 <nav class="entries" aria-label="このサイトの入口"><p>入口の一覧</p><ul><li><a href="shikaku.html#type">タイプで選ぶ（まず試したい人、得意がある人）</a></li><li><a href="shikaku.html#qual">資格で選ぶ（簿記、FP、語学など）</a></li><li><a href="horidashi.html">掘り出しサイト（検索の上に出にくい良いページ）</a></li><li><a href="#start">始める前に（会社のルールと税金）</a></li><li><a href="komarigoto.html">困り事レポート（毎日集めて分析）</a></li><li><a href="kiki.html">だまされないために（詐欺とお金の危機管理）</a></li><li><a href="#about">このサイトについて（まじめな人のための約束）</a></li><li><a href="#connect">相談先とつながる（公的な窓口を紹介）</a></li><li><a href="nagare.html">稼げる話のお金の流れ（損をした人の割合と、発信する人の収入）</a></li><li><a href="#faq">よくある質問</a></li><li><a href="#sources">出典</a></li></ul></nav>
 </div>
 </header>
@@ -665,7 +671,7 @@ details.about-page>summary{cursor:pointer;color:var(--sub);font-size:15px}
 <div class="grid2">
 <div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><h3>約束しないこと</h3></div><p>「必ず稼げる」「努力すれば必ず報われる」とは書きません。副業の収入は人によって大きく違い、お金が減ることもあります。</p></div>
 <div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg></span><h3>書き方のきまり</h3></div><p>数字には出典と日付をつけ、出典の発表どおりに書きます。分からないことは分からないと書きます。</p></div>
-<div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg></span><h3>閲覧数の数え方</h3></div><p>会員登録や問い合わせフォームはなく、このサイトが名前や連絡先など個人を特定する情報を集めることはありません。ページの閲覧数を数えるために、Googleアナリティクス（Cookieを使います）を使っています。Googleがサイトから受け取った情報をどう使うかは、<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Googleの説明</a>で確かめられます。人とつながる先として紹介するのは、公的な相談窓口だけです。</p></div>
+<div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg></span><h3>閲覧数の数え方</h3></div><p>会員登録や問い合わせフォームはなく、このサイトが名前や連絡先など個人を特定する情報を集めることはありません。ページの閲覧数を数えるために、Googleアナリティクス（Cookieを使います）を使っています。ページの下に出す「今日」と「合計」の人数は、無料のカウンター（Abacus）で、同じブラウザを1日1回だけ数えています。カウンターに送るのは「ページが開かれた」ことだけで、名前やメールアドレスは送りません。ただし、どのWebサービスとも同じく、通信元のIPアドレスは相手のサーバーに届きます。Googleがサイトから受け取った情報をどう使うかは、<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Googleの説明</a>で確かめられます。人とつながる先として紹介するのは、公的な相談窓口だけです。</p></div>
 <div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-mega"/></svg></span><h3>広告について</h3></div><p>このサイトは今後、広告や紹介リンクの収入で続けていく予定です。広告には「広告」または「PR」と表示します。FXや投資をすすめる広告は載せません。</p></div>
 </div>
 <p class="src">関連する数字：副業をしたい人（追加就業希望者）は493万人で、5年前より93万人増えています（<a href="https://www.stat.go.jp/data/shugyou/2022/pdf/kall.pdf" target="_blank" rel="noopener">総務省「令和4年就業構造基本調査」</a>）。</p>
@@ -721,7 +727,7 @@ details.about-page>summary{cursor:pointer;color:var(--sub);font-size:15px}
 </section>
 
 </main>
-<footer class="band"><div class="wrap"><p class="meta" style="margin:0">はじめて副業ナビ ・ 2026年12月11日更新</p></div></footer>
+<footer class="band"><div class="wrap"><p class="meta" style="margin:0">はじめて副業ナビ ・ 2026年12月11日更新</p><p class="visits" data-visits hidden>今日 <b class="vt">―</b>人 ・ 12月12日からの合計 <b class="va">―</b>人</p></div></footer>
 
 <script>
 {
@@ -737,5 +743,20 @@ upd();
 }
 </script>
 <!-- simple -->
+<script>
+(function(){
+var els=document.querySelectorAll('[data-visits]');if(!els.length||!window.fetch)return;
+var B='https://abacus.jasoncameron.dev/',NS='hatyu21-png-github-io';
+var d=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Tokyo'}).format(new Date()).replace(/-/g,'');
+var seen=false;try{seen=localStorage.getItem('hfn-visit')===d}catch(e){}
+var how=seen?'get':'hit';
+function one(k){return fetch(B+how+'/'+NS+'/'+k).then(function(r){return r.ok?r.json():null}).then(function(j){return j&&typeof j.value==='number'?j.value:null}).catch(function(){return null})}
+Promise.all([one('d'+d),one('total')]).then(function(v){
+if(!seen&&v[0]!==null){try{localStorage.setItem('hfn-visit',d)}catch(e){}}
+if(v[0]===null||v[1]===null)return;
+els.forEach(function(x){x.querySelector('.vt').textContent=v[0].toLocaleString('ja-JP');x.querySelector('.va').textContent=v[1].toLocaleString('ja-JP');x.hidden=false});
+});
+})();
+</script>
 </body>
 </html>

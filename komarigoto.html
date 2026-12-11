@@ -290,6 +290,11 @@ details.more .wrap.inner{padding:0;max-width:none}
 details.about-page{margin-top:10px}
 details.about-page>summary{cursor:pointer;color:var(--sub);font-size:15px}
 
+/* VISITS */
+.visits{margin:8px 0 0;font-size:15px;color:var(--sub)}
+.visits b{color:var(--ink);font-size:17px}
+.map+.visits{text-align:center;margin:10px auto 0}
+
 .rows{display:grid;gap:10px;margin-top:12px}
 .row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 3.5em;gap:12px;align-items:center}
 .row .nm{display:flex;gap:8px;align-items:center}
@@ -356,7 +361,22 @@ article{border-top:2px solid var(--ink);padding-top:16px;margin-top:28px}
 </details>
 </div></section>
 </main>
-<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて副業ナビ</a> ・ 2026年12月11日更新</p></div></footer>
+<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて副業ナビ</a> ・ 2026年12月11日更新</p><p class="visits" data-visits hidden>今日 <b class="vt">―</b>人 ・ 12月12日からの合計 <b class="va">―</b>人</p></div></footer>
 <!-- simple -->
+<script>
+(function(){
+var els=document.querySelectorAll('[data-visits]');if(!els.length||!window.fetch)return;
+var B='https://abacus.jasoncameron.dev/',NS='hatyu21-png-github-io';
+var d=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Tokyo'}).format(new Date()).replace(/-/g,'');
+var seen=false;try{seen=localStorage.getItem('hfn-visit')===d}catch(e){}
+var how=seen?'get':'hit';
+function one(k){return fetch(B+how+'/'+NS+'/'+k).then(function(r){return r.ok?r.json():null}).then(function(j){return j&&typeof j.value==='number'?j.value:null}).catch(function(){return null})}
+Promise.all([one('d'+d),one('total')]).then(function(v){
+if(!seen&&v[0]!==null){try{localStorage.setItem('hfn-visit',d)}catch(e){}}
+if(v[0]===null||v[1]===null)return;
+els.forEach(function(x){x.querySelector('.vt').textContent=v[0].toLocaleString('ja-JP');x.querySelector('.va').textContent=v[1].toLocaleString('ja-JP');x.hidden=false});
+});
+})();
+</script>
 </body>
 </html>
