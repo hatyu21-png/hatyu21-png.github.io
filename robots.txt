@@ -1,0 +1,6 @@
+# AIと副業のあつまるば
+# 検索エンジンとAIのクローラーを含め、すべてのクローラーに公開しています。
+User-agent: *
+Allow: /
+
+Sitemap: https://hatyu21-png.github.io/sitemap.xml
