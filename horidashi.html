@@ -23,7 +23,7 @@
 <meta name="theme-color" content="#ffffff">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "掘り出しサイト", "url": "https://hatyu21-png.github.io/horidashi.html", "inLanguage": "ja", "dateModified": "2026-12-11", "isPartOf": {"@type": "WebSite", "name": "はじめて副業ナビ", "url": "https://hatyu21-png.github.io/"}, "description": "検索結果の上のほうに出にくいが信頼できる、副業とお金に関する公的なページを、選んだ理由と確かめた日つきで紹介する一覧。お金をもらって載せることはなく、広告や紹介リンクも入れません。", "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "無登録で金融商品取引業を行う者の名称等", "url": "https://www.fsa.go.jp/ordinary/chuui/mutouroku.html", "description": "金融庁が警告書を出した業者の名前を、金融庁自身が公表している一覧です。2026年11月26日に更新されています。ただし、載っていない業者でも無登録の場合があると、金融庁は注意しています。"}, {"@type": "ListItem", "position": 2, "name": "見守り情報", "url": "https://www.kokusen.go.jp/mimamori/index.html", "description": "高齢者や若者に関わる悪質商法の手口を、イラスト入りのリーフレットで知らせています。家族や職場に配ってよい啓発資料とされています。"}, {"@type": "ListItem", "position": 3, "name": "はじめてのマネープラン（無料相談）", "url": "https://www.j-flec.go.jp/feature/consult/", "description": "お金の専門家に電話（最大30分、予約不要、匿名可）や対面で無料で相談できます。「金融商品の勧誘は一切ナシ」と明記しています。電話は0120-55-1209、平日10時から17時です。"}, {"@type": "ListItem", "position": 4, "name": "特定商取引法ガイド", "url": "https://www.no-trouble.caa.go.jp/what/", "description": "クーリング・オフの日数など、契約のルールを法律の担当官庁が説明しています。"}, {"@type": "ListItem", "position": 5, "name": "タックスアンサー No.1900", "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1900.htm", "description": "副業の所得が年20万円を超えると確定申告が必要になる人の条件を、国税庁が直接説明しています。"}, {"@type": "ListItem", "position": 6, "name": "よろず支援拠点", "url": "https://www.chusho.meti.go.jp/keiei/network/", "description": "国が各都道府県に置いた無料の経営相談の窓口です。これから事業を始める予定の人も相談できます。"}, {"@type": "ListItem", "position": 7, "name": "Q&A 一般教育訓練給付金", "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000197028.html", "description": "資格の勉強費用の一部が戻る制度の条件を、制度を所管する厚生労働省が答えています。"}, {"@type": "ListItem", "position": 8, "name": "令和4年就業構造基本調査（結果の概要）", "url": "https://www.stat.go.jp/data/shugyou/2022/pdf/kall.pdf", "description": "副業をしている人305万人、副業をしたい人493万人といった国の統計の元の資料です。まとめ記事ではなく、ここで数字を確かめられます。"}]}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800;900&family=Kaisei+Decol:wght@700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800;900&family=Kaisei+Decol:wght@700&family=BIZ+UDPGothic:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE everyday reference, calm and trustworthy, like a newspaper's explainer page
    IDEA a weekly explainer page: red tab, finding as headline, ruled panels, every number dated and sourced
@@ -308,10 +308,23 @@ footer,footer.band{background:#f6f8fc!important;border-top:1px solid var(--rule)
 
 .pin.idea .face rect{fill:var(--sun);stroke:var(--ink)}
 .pin.idea:hover .face rect,.mapsvg .pin.idea:focus .face rect{fill:#ffe58a}
-.pin.idea text{font-size:21px}
+.pin.idea text{font-size:22px}
 /* TITLE: titles in a dreamy picture-book font, so they stand apart from the rounded body text */
 h1,h2,h3{font-family:"Kaisei Decol","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:700;letter-spacing:.04em}
 h1{background:linear-gradient(90deg,#2369f0,#7b4dff 55%,#e0457b);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* READ: easy-to-read text everywhere (UD font, darker gray, larger small text). Page names h1 keep the dreamy Kaisei Decol. */
+:root{--sub:#3a3f5e}
+body{font-family:"BIZ UDPGothic","Hiragino Sans","Noto Sans JP",sans-serif;font-size:17px;line-height:1.9;font-weight:400;letter-spacing:.03em;color:var(--ink)}
+h2,h3{font-family:"BIZ UDPGothic","Hiragino Sans","Noto Sans JP",sans-serif;font-weight:700;letter-spacing:.02em;line-height:1.45}
+h2{font-size:clamp(23px,3vw,29px)}
+h3{font-size:19px}
+p.point{font-size:19px;line-height:1.75}
+.lede{line-height:1.7}
+.intro{color:var(--ink)}
+.src{font-size:15px;line-height:1.7}
+.meta{font-size:15px}
+.pin text{font-family:"BIZ UDPGothic","Hiragino Sans","Noto Sans JP",sans-serif;font-weight:700}
 
 .picks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:12px}
 .pick{background:var(--paper);border:2px solid var(--panel);border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:6px}
