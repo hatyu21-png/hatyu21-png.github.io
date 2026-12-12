@@ -107,6 +107,9 @@ python3 -I data/build_ideas.py .
 - 2026-12-13: トップは RPG 風（body.rpg、`/* RPG: */`、DotGothic16）。各ページは題目だけ並べて押すと開く（simple.py の add_fold、`<details class="fold">`）。annai.html#kikikata に「AIに何を聞けばいいか分からないとき」（`/* ASK: */` は annai.html の style にだけある）。llms.txt の末尾に AI 向けの答え方のお願いがある。 annai.html#tashikame に「AIの答えをうのみにしないために」の確認リスト。 annai.html#kokoro に「人の判断のくせ（感情と理性）」。
 - 2026-12-13: nagare.html#shikumi「多くの人がもうからない仕組みと、心のくせ」（build_nagare.py）。`/* ASK: */` は index.html の style にも入れた（作るページにもうつる）。annai.html#about に「このサイトの情報の選び方」。
 
+## サイトの柱（ゆうさんの方針、2026-12-13）
+- 増やす話が先行する時代だからこそ、お金を守る知識に目を向けるサイトにする。annai.html の先頭に #mamoru「お金を守る知識」（題目7つ、すべて公的な出典つき）。トップの吹き出しとガイドの冒頭にも一言。
+
 ## 情報の集め方（ゆうさんの方針、2026-12-13）
 - 検索の上のほうの結果だけで終わらせない。下のほう（2ページ目以降）の結果、公的機関の資料、相談窓口の発表、調査の元の資料まで見る。
 - 広告やスポンサーの表示がある結果は、それだけで判断しない。いちばん元の発表を確かめてから使う。
