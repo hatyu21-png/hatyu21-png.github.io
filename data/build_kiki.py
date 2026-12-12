@@ -41,7 +41,7 @@ FSA_MU = 'https://www.fsa.go.jp/ordinary/chuui/mutouroku.html'
 ld = json.dumps({"@context":"https://schema.org","@type":"WebPage","name":"お金と詐欺の危機管理",
     "url":"https://hatyu21-png.github.io/kiki.html","inLanguage":"ja","dateModified":d['checked'],
     "isPartOf":{"@type":"WebSite","name":"はじめて副業ナビ","url":"https://hatyu21-png.github.io/"},
-    "description":"金融庁、警察庁、国民生活センターの発表をもとに、SNS型投資詐欺の手口と見分け方、FXなど合法な取引にもある損失のリスク、相談先をまとめたページ。最近の注意情報を日付つきで載せています。"},
+    "description":"金融庁、警察庁、国民生活センターの発表をもとに、SNS型投資詐欺の手口と見分け方、レバレッジ取引など合法な取引にもある損失のリスク、相談先をまとめたページ。最近の注意情報を日付つきで載せています。"},
     ensure_ascii=False).replace('</','<\\/')
 page = f'''<!DOCTYPE html>
 <html lang="ja">
@@ -57,7 +57,7 @@ page = f'''<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>お金と詐欺の危機管理｜はじめて副業ナビ</title>
-<meta name="description" content="SNS型投資詐欺の手口と見分け方、FXなど合法な取引にもある損失のリスク、困ったときの相談先を、金融庁、警察庁、国民生活センターの発表をもとにまとめました。最近の注意情報も日付つきで載せています。">
+<meta name="description" content="SNS型投資詐欺の手口と見分け方、レバレッジ取引など合法な取引にもある損失のリスク、困ったときの相談先を、金融庁、警察庁、国民生活センターの発表をもとにまとめました。最近の注意情報も日付つきで載せています。">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://hatyu21-png.github.io/kiki.html">
 <meta property="og:type" content="article">
@@ -79,7 +79,7 @@ page = f'''<!DOCTYPE html>
 <p class="lede">「必ずもうかる」「AIが自動で増やす」という話の多くは、お金をだまし取る入口です。法律で認められた取引でも、お金が減ることはあります。公的な発表をもとに、守り方をまとめました。このページに広告は置いていません。</p>
 <p class="meta">最終確認 {e(checked)}</p>
 </div></header>
-<nav aria-label="ページ内の目次"><div class="in"><a href="./">トップへ</a><a href="#news">最近の注意情報</a><a href="#stop">ここで止まる3つ</a><a href="#sns">SNSの投資詐欺</a><a href="#fx">FXのリスク</a><a href="#ask">相談先</a></div></nav>
+<nav aria-label="ページ内の目次"><div class="in"><a href="./">トップへ</a><a href="#news">最近の注意情報</a><a href="#stop">ここで止まる3つ</a><a href="#sns">SNSの投資詐欺</a><a href="#fx">レバレッジ取引のリスク</a><a href="#ask">相談先</a></div></nav>
 <main>
 <section class="band" id="news"><div class="wrap">
 <h2>最近の注意情報</h2>
@@ -107,16 +107,16 @@ page = f'''<!DOCTYPE html>
 <p class="src">出典：<a href="{FSA_SNS}" target="_blank" rel="noopener">金融庁「それ詐欺です！SNS上の投資勧誘にご注意ください！」</a>。金融庁は、ここに挙げた手口がすべてではないとしています。無登録で営業しているとして警告を受けた業者の名前は<a href="{FSA_MU}" target="_blank" rel="noopener">金融庁の一覧</a>で確かめられます。</p>
 </div></section>
 <section class="band sec" id="fx"><div class="wrap">
-<h2>合法な取引でも、お金は減ることがある：FXの例</h2>
-<p class="intro">FX（外国為替証拠金取引）は、登録を受けた業者となら法律で認められた取引です。それでも金融庁は、FXを「証拠金以上の多額の損失が生じるおそれのある非常にリスクの高い商品」と説明しています。</p>
+<h2>合法な取引でも、お金は減ることがある：為替の証拠金取引の例</h2>
+<p class="intro">外国為替証拠金取引は、登録を受けた業者となら法律で認められた取引です。それでも金融庁は、外国為替証拠金取引を「証拠金以上の多額の損失が生じるおそれのある非常にリスクの高い商品」と説明しています。</p>
 <div class="lev">
 <h3>預けたお金の最大25倍の額を取引できる</h3>
-<p>個人のFXでは、取引額の4%以上を証拠金として預ける決まりです。レバレッジにすると25倍までです。下は、10万円を預けて上限まで取引したときの計算例です。</p>
+<p>個人の為替の証拠金取引では、取引額の4%以上を証拠金として預ける決まりです。レバレッジにすると25倍までです。下は、10万円を預けて上限まで取引したときの計算例です。</p>
 <div class="lr"><span>預けたお金</span><div class="t"><i style="width:4%"></i></div><span class="v">10万円</span></div>
 <div class="lr hot"><span>取引できる額</span><div class="t"><i style="width:100%"></i></div><span class="v">250万円</span></div>
 <p style="margin:8px 0 0">この場合、相場が4%不利に動くだけで、損は10万円になり、預けたお金と同じ額です。相場が急に動くと、預けた額を上回る損が出ることもあると金融庁は説明しています。</p>
 </div>
-<div class="notice" style="margin-top:16px">{ic("eye")}<p style="margin:0">FXで損をする人の割合について、国や公的機関が出した信頼できる数字は、このページを作った時点では見つけられませんでした。数字がない分、「損をすることがある」「預けた額以上に損することもある」という公式の説明だけを載せています。</p></div>
+<div class="notice" style="margin-top:16px">{ic("eye")}<p style="margin:0">為替の証拠金取引で損をする人の割合について、国や公的機関が出した信頼できる数字は、このページを作った時点では見つけられませんでした。数字がない分、「損をすることがある」「預けた額以上に損することもある」という公式の説明だけを載せています。</p></div>
 <p class="src">商品ごとの損をした人の割合は<a href="nagare.html">稼げる話のお金の流れ</a>にまとめています。出典：<a href="{FSA_FX}" target="_blank" rel="noopener">金融庁「外国為替証拠金取引について」</a>。計算例はこのサイトによるものです。このページは投資を勧めるものでも、避けるよう指示するものでもありません。</p>
 </div></section>
 <section class="band sec" id="ask"><div class="wrap">

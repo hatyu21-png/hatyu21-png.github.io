@@ -338,6 +338,46 @@ p.point{font-size:19px;line-height:1.75}
 .mapsvg.pixel .pin .sh{opacity:.28}
 .mapsvg.pixel .pin .face rect{stroke-width:3}
 .home-empty{display:none}
+/* RPG: top page only (body.rpg) - sky and grass background, pixel font, RPG windows (2026-12-13) */
+body.rpg{background:#d6f0c2}
+body.rpg header.band{background:linear-gradient(180deg,#9fd8ff 0%,#d4efff 38%,#e9f8d8 72%,#c3e79f 100%)!important;padding-bottom:36px!important}
+body.rpg .title-row{justify-content:center;text-align:center}
+body.rpg .title-art{display:none}
+body.rpg h1{display:inline-block;font-family:"DotGothic16",monospace;font-weight:400;font-size:clamp(36px,8vw,64px);line-height:1.15;letter-spacing:.06em;color:#1b2a4a!important;text-shadow:4px 4px 0 #ffd23f;padding-bottom:16px;background:linear-gradient(#1f5326,#1f5326) left bottom/100% 3px no-repeat,repeating-linear-gradient(90deg,#2e7a34 0 12px,#86cb5f 12px 24px) left calc(100% - 3px)/100% 9px no-repeat;padding-bottom:20px}
+body.rpg header .lede{font-family:"DotGothic16",monospace;font-weight:400;font-size:clamp(16px,2.6vw,20px);line-height:1.8;color:#fff!important;background:#1b2a4a;border:4px solid #fff;box-shadow:0 0 0 4px #1b2a4a,6px 6px 0 4px rgba(0,0,0,.18);max-width:32em;margin:26px auto 0;padding:14px 20px 14px;position:relative}
+body.rpg header .lede b{display:block;color:#ffd23f;font-weight:400}
+body.rpg header .lede::after{content:"▼";position:absolute;right:14px;bottom:6px;font-size:13px;color:#fff;animation:rpgblink 1s steps(1) infinite}
+@keyframes rpgblink{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){body.rpg header .lede::after{animation:none}}
+body.rpg .mapsvg .pin .face rect{fill:#1b2a4a;stroke:#fff;stroke-width:4}
+body.rpg .mapsvg .pin .sh{fill:#1b2a4a;opacity:.35}
+body.rpg .mapsvg .pin text{font-family:"DotGothic16",monospace;font-weight:400;fill:#fff;letter-spacing:.04em}
+body.rpg .mapsvg .pin.warn .face rect{stroke:#ff8a8f}
+body.rpg .mapsvg .pin.warn text{fill:#ffb3b6}
+body.rpg .mapsvg .pin.idea text{fill:#ffd23f}
+body.rpg .mapsvg .pin:hover .face rect,body.rpg .mapsvg .pin:focus .face rect{fill:#2f4f86}
+body.rpg footer,body.rpg footer.band{background:#c3e79f!important;border-top:4px solid #4f9a42}
+/* ASK: question examples on annai.html#kikikata, RPG message windows (2026-12-13) */
+.askhead{margin:26px 0 10px;font-size:18px}
+.asks{display:grid;gap:10px}
+details.ask{border:3px solid #1b2a4a;background:var(--paper)}
+details.ask>summary{list-style:none;cursor:pointer;padding:12px 14px;font-weight:700;display:flex;gap:10px;align-items:center}
+details.ask>summary::-webkit-details-marker{display:none}
+details.ask>summary::before{content:"▶";font-family:"DotGothic16",monospace;color:#1b2a4a;transition:transform .15s}
+details.ask[open]>summary::before{transform:rotate(90deg)}
+@media(prefers-reduced-motion:reduce){details.ask>summary::before{transition:none}}
+.askwin{margin:0 12px;background:#1b2a4a;color:#fff;border:4px solid #fff;box-shadow:0 0 0 3px #1b2a4a;padding:12px 16px}
+.askwin p{margin:0}
+.asklabel{font-family:"DotGothic16",monospace;color:#ffd23f;font-size:15px}
+.askq{font-family:"DotGothic16",monospace;font-size:17px;line-height:1.8;margin-top:4px!important}
+.asknote{margin:10px 14px 14px;font-size:15px;color:var(--sub)}
+.loop{margin:4px 12px 10px;border:4px solid #1b2a4a;background:#eef8e4;padding:10px 14px;font-family:"DotGothic16",monospace}
+.loopt{margin:0 0 6px;color:#1b2a4a}
+.loop ol{margin:0;padding:0;list-style:none;counter-reset:lp}
+.loop li{counter-increment:lp;position:relative;padding:6px 0 6px 34px;line-height:1.6}
+.loop li::before{content:counter(lp);position:absolute;left:0;top:6px;width:24px;height:24px;background:#1b2a4a;color:#ffd23f;text-align:center;line-height:24px}
+.loop li:not(:last-child)::after{content:"▼";display:block;color:#2e7a34;font-size:12px;margin-top:4px}
+.loop li:last-child::after{content:" ↺";color:#2e7a34}
 
 .picks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:12px}
 .pick{background:var(--paper);border:2px solid var(--panel);border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:6px}
@@ -349,6 +389,19 @@ p.point{font-size:19px;line-height:1.75}
 .pol{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
 .pol ul{margin:8px 0 0;padding-left:1.2em}
 @media(max-width:720px){.picks,.pol{grid-template-columns:minmax(0,1fr)}}
+
+/* FOLD: titles only, tap to open */
+nav[aria-label="ページ内の目次"]{display:none}
+main>section.band{padding-top:0;padding-bottom:0;border-top:1px solid var(--rule)}
+main>section.band:first-child{border-top:0}
+details.fold>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 0;min-height:44px}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary h2{margin:0;font-size:clamp(20px,2.6vw,24px)}
+details.fold>summary::after{content:"＋";flex:none;font-size:26px;line-height:1;color:var(--slate);font-weight:700}
+details.fold[open]>summary::after{content:"－"}
+details.fold>summary:hover h2{color:var(--slate)}
+.fold-body{padding:0 0 28px}
+.fold-body>p.point{margin-top:0}
 </style>
 </head>
 <body>
@@ -363,19 +416,21 @@ p.point{font-size:19px;line-height:1.75}
 <nav aria-label="ページ内の目次"><div class="in"><a href="./">トップへ</a><a href="#list">一覧</a><a href="#policy">選び方のきまり</a></div></nav>
 <main>
 <section class="band" id="list"><div class="wrap">
-<h2>いま紹介しているページ</h2>
+<details class="fold"><summary><h2>いま紹介しているページ</h2></summary><div class="fold-body">
 <p class="intro">今は国や公的機関のページだけです。実際に副業をしている人の記録や、NPOや地域の団体のページも、確かめられたものから足していきます。</p>
 <div class="picks"><article class="pick"><span class="tag">だまされないために</span><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg></span><div><h3>無登録で金融商品取引業を行う者の名称等</h3><span class="w">金融庁</span></div></div><div class="y"><b>なぜ信頼できるか</b>金融庁が警告書を出した業者の名前を、金融庁自身が公表している一覧です。2026年11月26日に更新されています。ただし、載っていない業者でも無登録の場合があると、金融庁は注意しています。</div><p class="src" style="margin:0"><a href="https://www.fsa.go.jp/ordinary/chuui/mutouroku.html" target="_blank" rel="noopener">ページを開く</a> ・ 確認 2026年12月11日</p></article><article class="pick"><span class="tag">だまされないために</span><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-eye"/></svg></span><div><h3>見守り情報</h3><span class="w">国民生活センター</span></div></div><div class="y"><b>なぜ信頼できるか</b>高齢者や若者に関わる悪質商法の手口を、イラスト入りのリーフレットで知らせています。家族や職場に配ってよい啓発資料とされています。</div><p class="src" style="margin:0"><a href="https://www.kokusen.go.jp/mimamori/index.html" target="_blank" rel="noopener">ページを開く</a> ・ 確認 2026年12月11日</p></article><article class="pick"><span class="tag">お金の相談</span><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></span><div><h3>はじめてのマネープラン（無料相談）</h3><span class="w">金融経済教育推進機構（J-FLEC）</span></div></div><div class="y"><b>なぜ信頼できるか</b>お金の専門家に電話（最大30分、予約不要、匿名可）や対面で無料で相談できます。「金融商品の勧誘は一切ナシ」と明記しています。電話は0120-55-1209、平日10時から17時です。</div><p class="src" style="margin:0"><a href="https://www.j-flec.go.jp/feature/consult/" target="_blank" rel="noopener">ページを開く</a> ・ 確認 2026年12月11日</p></article><article class="pick"><span class="tag">契約とお金</span><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-doc"/></svg></span><div><h3>特定商取引法ガイド</h3><span class="w">消費者庁</span></div></div><div class="y"><b>なぜ信頼できるか</b>クーリング・オフの日数など、契約のルールを法律の担当官庁が説明しています。</div><p class="src" style="margin:0"><a href="https://www.no-trouble.caa.go.jp/what/" target="_blank" rel="noopener">ページを開く</a> ・ 確認 2026年12月11日</p></article><article class="pick"><span class="tag">契約とお金</span><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-receipt"/></svg></span><div><h3>タックスアンサー No.1900</h3><span class="w">国税庁</span></div></div><div class="y"><b>なぜ信頼できるか</b>副業の所得が年20万円を超えると確定申告が必要になる人の条件を、国税庁が直接説明しています。</div><p class="src" style="margin:0"><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1900.htm" target="_blank" rel="noopener">ページを開く</a> ・ 確認 2026年12月11日</p></article><article class="pick"><span class="tag">仕事と学び</span><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg></span><div><h3>よろず支援拠点</h3><span class="w">中小企業庁</span></div></div><div class="y"><b>なぜ信頼できるか</b>国が各都道府県に置いた無料の経営相談の窓口です。これから事業を始める予定の人も相談できます。</div><p class="src" style="margin:0"><a href="https://www.chusho.meti.go.jp/keiei/network/" target="_blank" rel="noopener">ページを開く</a> ・ 確認 2026年12月11日</p></article><article class="pick"><span class="tag">仕事と学び</span><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg></span><div><h3>Q&amp;A 一般教育訓練給付金</h3><span class="w">厚生労働省</span></div></div><div class="y"><b>なぜ信頼できるか</b>資格の勉強費用の一部が戻る制度の条件を、制度を所管する厚生労働省が答えています。</div><p class="src" style="margin:0"><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000197028.html" target="_blank" rel="noopener">ページを開く</a> ・ 確認 2026年12月11日</p></article><article class="pick"><span class="tag">世の中の数字</span><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-trend"/></svg></span><div><h3>令和4年就業構造基本調査（結果の概要）</h3><span class="w">総務省統計局</span></div></div><div class="y"><b>なぜ信頼できるか</b>副業をしている人305万人、副業をしたい人493万人といった国の統計の元の資料です。まとめ記事ではなく、ここで数字を確かめられます。</div><p class="src" style="margin:0"><a href="https://www.stat.go.jp/data/shugyou/2022/pdf/kall.pdf" target="_blank" rel="noopener">ページを開く</a> ・ 確認 2026年12月11日</p></article></div>
+</div></details>
 </div></section>
 <section class="band sec" id="policy"><div class="wrap">
-<h2>選び方のきまり</h2>
+<details class="fold"><summary><h2>選び方のきまり</h2></summary><div class="fold-body">
 <p class="point">お金をもらって載せることはせず、広告や紹介リンクも入れません。</p>
-<details class="more"><summary>くわしく見る</summary>
+
 <div class="pol">
 <div class="item"><div class="ih"><span class="dot"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><h3>載せる基準</h3></div><ul><li>運営している人や団体が分かる</li><li>自分で調べた数字や、制度を運用している本人による説明など、元の情報に近い</li><li>日付が書いてあり、古くなっていない</li><li>商品やサービスを売り込んでいない</li><li>このサイトが実際に開いて中身を確かめた</li></ul></div>
 <div class="item"><div class="ih"><span class="dot r"><svg class="ic" aria-hidden="true"><use href="#i-ban"/></svg></span><h3>しないこと</h3></div><ul><li>お金をもらって一覧に載せることはしません。</li><li>この一覧には広告や紹介リンクを入れません。</li><li>確かめた日を書き、古くなったり読めなくなったりしたら外します。</li></ul></div>
 </div>
-</details>
+
+</div></details>
 </div></section>
 </main>
 <footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて副業ナビ</a> ・ 2026年12月11日更新</p><p class="visits" data-visits hidden>今日 <b class="vt">―</b>人 ・ 12月12日からの合計 <b class="va">―</b>人</p></div></footer>
@@ -394,6 +449,9 @@ if(v[0]===null||v[1]===null)return;
 els.forEach(function(x){x.querySelector('.vt').textContent=v[0].toLocaleString('ja-JP');x.querySelector('.va').textContent=v[1].toLocaleString('ja-JP');x.hidden=false});
 });
 })();
+</script>
+<script>
+(function(){function o(){var h=decodeURIComponent(location.hash.slice(1));if(!h)return;var e=document.getElementById(h);if(!e)return;var d=e.matches&&e.matches('details.fold')?e:e.querySelector&&e.querySelector('details.fold');if(d)d.open=true;var p=e.parentElement;while(p){if(p.tagName==='DETAILS')p.open=true;p=p.parentElement}e.scrollIntoView()}window.addEventListener('hashchange',o);o()})();
 </script>
 </body>
 </html>

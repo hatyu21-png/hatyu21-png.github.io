@@ -36,12 +36,12 @@ POINT = {
  },
  'komarigoto.html': {'latest': KEEP, 'trend': '分類ごとの件数の移り変わりです。', 'log': 'これまでの日ごとの記録です。', 'how': '集め方の説明です。'},
  'shikaku.html': {'type': KEEP, 'keep': '1万円の売上で手元に残る額は、サイトの手数料しだいで変わります。', 'qual': '資格ごとの使い方の例です。資格があれば必ず仕事が取れるわけではありません。', 'svc': 'サイトごとの手数料と、気をつけることです。', 'how': 'このページの作り方です。'},
- 'kiki.html': {'news': '国や公的機関が出した最近の注意です。', 'stop': KEEP, 'sns': '金融庁は、非公開のチャットや偽のアプリに誘う手口を挙げています。', 'fx': 'FXは合法な取引でも、預けた額以上の損が出ることがあります。', 'ask': KEEP},
+ 'kiki.html': {'news': '国や公的機関が出した最近の注意です。', 'stop': KEEP, 'sns': '金融庁は、非公開のチャットや偽のアプリに誘う手口を挙げています。', 'fx': 'レバレッジ取引は合法な取引でも、預けた額以上の損が出ることがあります。', 'ask': KEEP},
  'horidashi.html': {'list': KEEP, 'policy': 'お金をもらって載せることはせず、広告や紹介リンクも入れません。'},
  'ideas.html': {'list': KEEP, 'before': KEEP, 'how': 'だれでも読めるページから集め、投稿した人の名前は載せていません。', 'faq': 'よく聞かれる質問への答えです。'},
  'nagare.html': {
   'flow': '紹介する人は、読む人がもうかったかどうかに関係なく報酬を受け取れることがあります。',
-  'loss': '欧州では、CFD（FXを含む）で個人口座の74〜89%が損をしていました（2018年）。',
+  'loss': '欧州では、CFD（為替の証拠金取引を含む）で個人口座の74〜89%が損をしていました（2018年）。',
   'product': '損をした人が多い商品がある一方、日本では公表されていない数字も多くあります。',
   'method': '短い期間の売り買いと、分散した長期の積立では、結果が大きく違います。',
   'creator': 'アフィリエイトをしている人の30.3%は、収入がありません。',
@@ -139,11 +139,59 @@ def add_visits(s, name):
     if name == 'index.html':
         s = s.replace('</svg></div>\n<nav class="entries"', '</svg></div>\n' + VISITS + '\n<nav class="entries"', 1)
     return s.replace('</body>', VISITS_JS + '\n</body>', 1)
+
+# FOLD: every section shows only its title; tap the title to open it (2026-12-13 「題目だけ押して、詳細がわかる」)
+FOLD_CSS = """
+/* FOLD: titles only, tap to open */
+nav[aria-label="ページ内の目次"]{display:none}
+main>section.band{padding-top:0;padding-bottom:0;border-top:1px solid var(--rule)}
+main>section.band:first-child{border-top:0}
+details.fold>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 0;min-height:44px}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary h2{margin:0;font-size:clamp(20px,2.6vw,24px)}
+details.fold>summary::after{content:"＋";flex:none;font-size:26px;line-height:1;color:var(--slate);font-weight:700}
+details.fold[open]>summary::after{content:"－"}
+details.fold>summary:hover h2{color:var(--slate)}
+.fold-body{padding:0 0 28px}
+.fold-body>p.point{margin-top:0}
+"""
+FOLD_JS = """<script>
+(function(){function o(){var h=decodeURIComponent(location.hash.slice(1));if(!h)return;var e=document.getElementById(h);if(!e)return;var d=e.matches&&e.matches('details.fold')?e:e.querySelector&&e.querySelector('details.fold');if(d)d.open=true;var p=e.parentElement;while(p){if(p.tagName==='DETAILS')p.open=true;p=p.parentElement}e.scrollIntoView()}window.addEventListener('hashchange',o);o()})();
+</script>"""
+def add_fold(s):
+    if 'class="fold"' in s:
+        return s
+    out = []; pos = 0; changed = False
+    for m in re.finditer(r'(<section class="[^"]*" id="[^"]+"[^>]*>)([\s\S]*?)(</section>)', s):
+        inner = m.group(2)
+        w = re.match(r'\s*<div class="wrap[^"]*">', inner)
+        h = re.search(r'<h2[^>]*>[\s\S]*?</h2>', inner)
+        close = inner.rfind('</div>')
+        if not w or not h or close < h.end():
+            continue
+        if inner[w.end():h.start()].strip() == '':
+            body = inner[h.end():close]
+            head = h.group(0)
+        else:
+            body = inner[w.end():h.start()] + inner[h.end():close]
+            head = '<h2>' + re.sub(r'<[^>]+>', '', re.search(r'<h2[^>]*>([\s\S]*?)</h2>', h.group(0)).group(1)) + '</h2>'
+        more = '<details class="more"><summary>くわしく見る</summary>'
+        if more in body:
+            i = body.index(more); j = body.rindex('</details>')
+            body = body[:i] + body[i + len(more):j] + body[j + len('</details>'):]
+        new_inner = inner[:w.end()] + f'\n<details class="fold"><summary>{head}</summary><div class="fold-body">' + body + '</div></details>\n' + inner[close:]
+        out.append(s[pos:m.start(2)]); out.append(new_inner); pos = m.end(2); changed = True
+    if not changed:
+        return s
+    out.append(s[pos:]); s = ''.join(out)
+    if '/* FOLD:' not in s:
+        s = s.replace('</style>', FOLD_CSS + '</style>', 1)
+    return s.replace('</body>', FOLD_JS + '\n</body>', 1)
 def apply(path):
     name = os.path.basename(path)
     s = open(path, encoding='utf-8').read()
     if '<!-- simple -->' in s:
-        t = add_title_art(add_visits(s, name), name)
+        t = add_fold(add_title_art(add_visits(s, name), name))
         if t != s:
             open(path, 'w', encoding='utf-8').write(t)
         return False
@@ -180,7 +228,7 @@ def apply(path):
         for a, b in DOORS:
             s = s.replace(a, b)
     s = s.replace('</body>', '<!-- simple -->\n</body>', 1)
-    s = add_title_art(add_visits(s, name), name)
+    s = add_fold(add_title_art(add_visits(s, name), name))
     open(path, 'w', encoding='utf-8').write(s)
     return True
 if __name__ == '__main__':
