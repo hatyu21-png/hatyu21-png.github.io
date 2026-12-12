@@ -98,6 +98,36 @@ VISITS_CSS = '''
 .visits b{color:var(--ink);font-size:17px}
 .map+.visits{text-align:center;margin:10px auto 0}
 '''
+
+# TITLE ART: a small hand-drawn picture beside each page's h1 (2026-12-12 「見本を作って」)
+_K = 'stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"'
+TITLE_ART = {
+ 'index.html': f'<circle cx="32" cy="32" r="31" fill="var(--sky1)"/><rect x="28" y="34" width="8" height="18" rx="2" fill="var(--bark)" {_K}/><circle cx="32" cy="24" r="13" fill="var(--leaf1)" {_K}/><circle cx="21" cy="32" r="8" fill="var(--leaf2)" {_K}/><circle cx="43" cy="32" r="8" fill="var(--leaf2)" {_K}/><circle cx="36" cy="20" r="2.5" fill="var(--sun)"/>',
+ 'kiki.html': f'<circle cx="32" cy="32" r="31" fill="var(--coralsoft)"/><path d="M32 11 L49 17 V31 C49 42 41 50 32 54 C23 50 15 42 15 31 V17 Z" fill="var(--paper)" {_K}/><path d="M32 22 V35" stroke="var(--red)" stroke-width="5" stroke-linecap="round"/><circle cx="32" cy="43" r="3" fill="var(--red)"/>',
+ 'horidashi.html': f'<circle cx="32" cy="32" r="31" fill="var(--sunsoft)"/><path d="M20 26 L26 18 H38 L44 26 L32 48 Z" fill="var(--sky1)" {_K}/><path d="M20 26 H44 M26 18 L32 26 L38 18 M32 26 V48" fill="none" {_K}/><path d="M50 12 V20 M46 16 H54" stroke="var(--sun)" stroke-width="3" stroke-linecap="round"/><path d="M13 40 V46 M10 43 H16" stroke="var(--slate)" stroke-width="2.5" stroke-linecap="round"/>',
+ 'nagare.html': f'<circle cx="32" cy="32" r="31" fill="var(--panel)"/><circle cx="21" cy="40" r="9" fill="var(--sun)" {_K}/><circle cx="43" cy="24" r="9" fill="var(--sun)" {_K}/><path d="M24 22 C27 15 33 13 36 15" fill="none" {_K}/><path d="M33 12 L36 15 L32 18" fill="none" {_K}/><path d="M40 42 C37 49 31 51 28 49" fill="none" {_K}/><path d="M31 52 L28 49 L32 46" fill="none" {_K}/>',
+ 'komarigoto.html': f'<circle cx="32" cy="32" r="31" fill="var(--sky1)"/><path d="M12 16 H44 a4 4 0 0 1 4 4 V36 a4 4 0 0 1 -4 4 H26 L18 47 V40 H12 a4 4 0 0 1 -4 -4 V20 a4 4 0 0 1 4 -4 Z" fill="var(--paper)" {_K}/><text x="28" y="35" text-anchor="middle" font-size="20" font-weight="700" fill="var(--slate)">?</text><circle cx="46" cy="42" r="7" fill="var(--sunsoft)" {_K}/><path d="M51 47 L56 52" {_K}/>',
+ 'shikaku.html': f'<circle cx="32" cy="32" r="31" fill="var(--grass)"/><rect x="12" y="14" width="34" height="28" rx="3" fill="var(--paper)" {_K}/><path d="M18 22 H40 M18 28 H34 M18 34 H30" {_K}/><path d="M40 40 L37 53 L43 50 L49 53 L46 40" fill="var(--red)" {_K}/><circle cx="43" cy="38" r="7" fill="var(--sun)" {_K}/>',
+ 'ideas.html': f'<circle cx="32" cy="32" r="31" fill="var(--sunsoft)"/><path d="M32 13 C22 13 17 21 17 28 C17 34 21 37 24 41 V45 H40 V41 C43 37 47 34 47 28 C47 21 42 13 32 13 Z" fill="var(--sun)" {_K}/><rect x="25" y="45" width="14" height="7" rx="2" fill="var(--paper)" {_K}/><path d="M28 30 L32 35 L36 30" fill="none" {_K}/><path d="M8 26 H12 M52 26 H56 M13 10 L16 13 M51 10 L48 13" stroke="var(--slate)" stroke-width="2.5" stroke-linecap="round"/>',
+}
+TITLE_ART_CSS = """
+/* TITLEART */
+.title-row{display:flex;align-items:center;gap:16px}
+.title-row h1{margin:0}
+.title-art{flex:none;width:72px;height:72px}
+@media(max-width:600px){.title-row{gap:12px}.title-art{width:52px;height:52px}}
+"""
+def add_title_art(s, name):
+    if name not in TITLE_ART or 'class="title-art"' in s:
+        return s
+    m = re.search(r'<h1>[\s\S]*?</h1>', s)
+    if not m:
+        return s
+    if '/* TITLEART */' not in s:
+        s = s.replace('</style>', TITLE_ART_CSS + '</style>', 1)
+        m = re.search(r'<h1>[\s\S]*?</h1>', s)
+    svg = f'<svg class="title-art" viewBox="0 0 64 64" aria-hidden="true" focusable="false">{TITLE_ART[name]}</svg>'
+    return s[:m.start()] + f'<div class="title-row">{svg}{m.group(0)}</div>' + s[m.end():]
 def add_visits(s, name):
     if 'data-visits' in s:
         return s
@@ -111,7 +141,7 @@ def apply(path):
     name = os.path.basename(path)
     s = open(path, encoding='utf-8').read()
     if '<!-- simple -->' in s:
-        t = add_visits(s, name)
+        t = add_title_art(add_visits(s, name), name)
         if t != s:
             open(path, 'w', encoding='utf-8').write(t)
         return False
@@ -148,7 +178,7 @@ def apply(path):
         for a, b in DOORS:
             s = s.replace(a, b)
     s = s.replace('</body>', '<!-- simple -->\n</body>', 1)
-    s = add_visits(s, name)
+    s = add_title_art(add_visits(s, name), name)
     open(path, 'w', encoding='utf-8').write(s)
     return True
 if __name__ == '__main__':
