@@ -20,6 +20,7 @@
 | `kiki.html` | お金と詐欺の危機管理 | `data/build_kiki.py` が `data/alerts.json` から作る |
 | `horidashi.html` | 掘り出しサイト（信頼できるページ集） | `data/build_horidashi.py` が `data/picks.json` から作る |
 | `nagare.html` | 稼げる話のお金の流れ | `data/build_nagare.py`（数字はスクリプトの中） |
+| `ideas.html` | 「こんなアプリが欲しい」アイデア帳 | `data/build_ideas.py`（声と出典はスクリプトの中。投稿の文章はまねせず、投稿した人の名前は載せない） |
 | `data/simple.py` | 全ページ共通の「シンプルな見せ方」の後処理 | 各ビルドスクリプトが最後に自動で呼ぶ |
 | `llms.txt` | AI 向けのサイト要約 | 手で直す |
 | `sitemap.xml`, `robots.txt` | 検索エンジン向け | 手で直す（ページを足したら sitemap に追加） |
@@ -36,6 +37,7 @@ python3 -I data/build_sites.py .
 python3 -I data/build_kiki.py .
 python3 -I data/build_horidashi.py .
 python3 -I data/build_nagare.py .
+python3 -I data/build_ideas.py .
 ```
 
 - Python 3 の標準ライブラリだけで動きます。
@@ -64,7 +66,7 @@ python3 -I data/build_nagare.py .
 **見た目**
 - シンプルが一番。色と飾りは少なく、余白をとる。
 - 背景は白で明るく。スマホがダークモードでも明るい色のまま（`index.html` の `/* BRIGHT */` ブロック、`color-scheme:light`）。
-- 本文は丸い字（M PLUS Rounded 1c）。見出し h1〜h3 は夢のある字（Kaisei Decol 700）で本文と見分ける。ページ名 h1 は青から紫、ピンクへのグラデーション（`index.html` の `/* TITLE: */` ブロック）。
+- 本文は丸い字（M PLUS Rounded 1c）。見出し h1〜h3 は夢のある字（Kaisei Decol 700）で本文と見分ける。ページ名 h1 は紺色のまま（`/* TITLE: */` のグラデーション指定は、前からある `header.band h1` の紺色に負けて出ない。グラデーションは 2026-12-12 に「まだ」と言われた）。
 - トップは木の絵が入口の地図（枝・根・幹の 9 か所を押すとそのページへ）。押しやすい大きさのボタンにする。
 - 各ページ・各節は、見出しと一行の要点だけを先に見せる。数字、出典、長い一覧は `<details>`（「くわしく見る」）の中へ。
 - たたんだ中身も HTML に残す（検索エンジンや AI が読めるように）。
