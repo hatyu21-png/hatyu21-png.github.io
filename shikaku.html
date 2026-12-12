@@ -327,6 +327,13 @@ p.point{font-size:19px;line-height:1.75}
 .title-art{flex:none;width:72px;height:72px}
 @media(max-width:600px){.title-row{gap:12px}.title-art{width:52px;height:52px}}
 
+/* PIXEL: the top page is the tree alone, drawn as pixel art (2026-12-13) */
+.mapsvg.pixel .px{shape-rendering:crispEdges}
+.mapsvg.pixel .pin rect{shape-rendering:crispEdges}
+.mapsvg.pixel .pin .sh{opacity:.28}
+.mapsvg.pixel .pin .face rect{stroke-width:3}
+.home-empty{display:none}
+
 .notice{display:flex;gap:10px;align-items:flex-start;background:var(--panel);padding:12px 14px;font-size:15px;margin-top:16px;max-width:46em}
 .notice .ic{color:var(--slate);margin-top:2px}
 .types{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:8px}
@@ -412,7 +419,7 @@ p.point{font-size:19px;line-height:1.75}
 <p class="point">このページの作り方です。</p>
 <details class="more"><summary>くわしく見る</summary>
 <p class="note">紹介しているのは、運営会社や国がはっきりしているサービスだけです。「誰でも月○万円」のような、稼げる額を約束する話は載せていません。手数料や条件は変わることがあるので、使う前に公式ページで確かめてください。お金を先に払わせる副業の誘いは、トップページの「詐欺の見分け方」も見てください。</p>
-<p><a class="go" href="./#scam">詐欺の見分け方を見る</a></p>
+<p><a class="go" href="annai.html#scam">詐欺の見分け方を見る</a></p>
 </details>
 </div></section>
 </main>

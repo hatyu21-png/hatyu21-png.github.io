@@ -332,6 +332,13 @@ p.point{font-size:19px;line-height:1.75}
 .title-art{flex:none;width:72px;height:72px}
 @media(max-width:600px){.title-row{gap:12px}.title-art{width:52px;height:52px}}
 
+/* PIXEL: the top page is the tree alone, drawn as pixel art (2026-12-13) */
+.mapsvg.pixel .px{shape-rendering:crispEdges}
+.mapsvg.pixel .pin rect{shape-rendering:crispEdges}
+.mapsvg.pixel .pin .sh{opacity:.28}
+.mapsvg.pixel .pin .face rect{stroke-width:3}
+.home-empty{display:none}
+
 .mflow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:14px}
 .mnode{background:var(--paper);border:3px solid var(--panel);border-radius:20px;padding:14px;text-align:center}
 .mnode b{display:block;font-family:"M PLUS Rounded 1c",sans-serif;font-size:19px;margin:6px 0 2px}

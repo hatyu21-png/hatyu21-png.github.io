@@ -332,6 +332,13 @@ p.point{font-size:19px;line-height:1.75}
 .title-art{flex:none;width:72px;height:72px}
 @media(max-width:600px){.title-row{gap:12px}.title-art{width:52px;height:52px}}
 
+/* PIXEL: the top page is the tree alone, drawn as pixel art (2026-12-13) */
+.mapsvg.pixel .px{shape-rendering:crispEdges}
+.mapsvg.pixel .pin rect{shape-rendering:crispEdges}
+.mapsvg.pixel .pin .sh{opacity:.28}
+.mapsvg.pixel .pin .face rect{stroke-width:3}
+.home-empty{display:none}
+
 /* IDEAS: wish cards */
 .wishes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}
 .wish{background:var(--paper);border:2px solid var(--panel);border-radius:20px;padding:14px 16px}

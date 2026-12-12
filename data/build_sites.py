@@ -152,7 +152,7 @@ page = f'''<!DOCTYPE html>
 <section class="band sec" id="how"><div class="wrap">
 <h2>このページについて</h2>
 <p class="note">紹介しているのは、運営会社や国がはっきりしているサービスだけです。「誰でも月○万円」のような、稼げる額を約束する話は載せていません。手数料や条件は変わることがあるので、使う前に公式ページで確かめてください。お金を先に払わせる副業の誘いは、トップページの「詐欺の見分け方」も見てください。</p>
-<p><a class="go" href="./#scam">詐欺の見分け方を見る</a></p>
+<p><a class="go" href="annai.html#scam">詐欺の見分け方を見る</a></p>
 </div></section>
 </main>
 <footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて副業ナビ</a> ・ {e(checked)}更新</p></div></footer>

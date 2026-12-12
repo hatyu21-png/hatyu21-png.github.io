@@ -12,6 +12,7 @@ LEDE = {
  'horidashi.html': '検索の上に出にくい、信頼できるページを紹介します。',
  'nagare.html': '「稼げる」と発信する人は、読む人がもうからなくても報酬を得られることがあります。',
  'ideas.html': 'アプリを作れるけれど、何を作るか思いつかない人のためのアイデア帳です。',
+ 'annai.html': '副業を始める前に知っておきたいことと、困ったときの相談先をまとめました。',
 }
 OUTER_TITLE = {('index.html', 'now'): '今月の数字'}
 KEEP = object()  # section stays open
@@ -109,6 +110,7 @@ TITLE_ART = {
  'komarigoto.html': f'<circle cx="32" cy="32" r="31" fill="var(--sky1)"/><path d="M12 16 H44 a4 4 0 0 1 4 4 V36 a4 4 0 0 1 -4 4 H26 L18 47 V40 H12 a4 4 0 0 1 -4 -4 V20 a4 4 0 0 1 4 -4 Z" fill="var(--paper)" {_K}/><text x="28" y="35" text-anchor="middle" font-size="20" font-weight="700" fill="var(--slate)">?</text><circle cx="46" cy="42" r="7" fill="var(--sunsoft)" {_K}/><path d="M51 47 L56 52" {_K}/>',
  'shikaku.html': f'<circle cx="32" cy="32" r="31" fill="var(--grass)"/><rect x="12" y="14" width="34" height="28" rx="3" fill="var(--paper)" {_K}/><path d="M18 22 H40 M18 28 H34 M18 34 H30" {_K}/><path d="M40 40 L37 53 L43 50 L49 53 L46 40" fill="var(--red)" {_K}/><circle cx="43" cy="38" r="7" fill="var(--sun)" {_K}/>',
  'ideas.html': f'<circle cx="32" cy="32" r="31" fill="var(--sunsoft)"/><path d="M32 13 C22 13 17 21 17 28 C17 34 21 37 24 41 V45 H40 V41 C43 37 47 34 47 28 C47 21 42 13 32 13 Z" fill="var(--sun)" {_K}/><rect x="25" y="45" width="14" height="7" rx="2" fill="var(--paper)" {_K}/><path d="M28 30 L32 35 L36 30" fill="none" {_K}/><path d="M8 26 H12 M52 26 H56 M13 10 L16 13 M51 10 L48 13" stroke="var(--slate)" stroke-width="2.5" stroke-linecap="round"/>',
+ 'annai.html': f'<circle cx="32" cy="32" r="31" fill="var(--sky1)"/><rect x="29" y="12" width="6" height="42" rx="2" fill="var(--bark)" {_K}/><path d="M14 17 H44 L51 23 L44 29 H14 Z" fill="var(--sun)" {_K}/><path d="M50 33 H20 L13 39 L20 45 H50 Z" fill="var(--paper)" {_K}/>',
 }
 TITLE_ART_CSS = """
 /* TITLEART */
