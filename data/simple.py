@@ -193,11 +193,45 @@ def add_phrase(s):
         return s
     return s.replace('</style>', PHRASE + '</style>', 1)
 
+# SEO/AI: breadcrumb and page data for search engines and AI answer engines (no personal info)
+SITE_URL = 'https://hatyu21-png.github.io/'
+def page_date(s):
+    ds = []
+    f = re.search(r'<footer[\s\S]*?</footer>', s)
+    for y, m, d in re.findall(r'(\d{4})年(\d{1,2})月(\d{1,2})日更新', f.group(0) if f else ''):
+        ds.append('%s-%02d-%02d' % (y, int(m), int(d)))
+    ds += re.findall(r'"dateModified":\s*"(\d{4}-\d{2}-\d{2})"', s)
+    return max(ds) if ds else None
+def add_seo(s, name):
+    import json
+    if 'name="twitter:card"' not in s:
+        s = s.replace('</head>', '<meta name="twitter:card" content="summary">\n</head>', 1)
+    if name == 'index.html' or 'data-seo' in s:
+        return s
+    h1 = re.search(r'<h1[^>]*>([\s\S]*?)</h1>', s)
+    title = re.sub(r'<[^>]+>', '', h1.group(1)).strip() if h1 else name
+    url = SITE_URL + name
+    blocks = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "はじめて副業ナビ", "item": SITE_URL},
+        {"@type": "ListItem", "position": 2, "name": title, "item": url}]}]
+    if not re.search(r'"@type":\s*"(WebPage|CollectionPage|Article)"', s):
+        t = re.search(r'<title>([\s\S]*?)</title>', s)
+        d = re.search(r'<meta name="description" content="([^"]*)"', s)
+        wp = {"@context": "https://schema.org", "@type": "WebPage", "name": t.group(1) if t else title,
+              "url": url, "inLanguage": "ja",
+              "isPartOf": {"@type": "WebSite", "name": "はじめて副業ナビ", "url": SITE_URL}}
+        if d: wp["description"] = d.group(1)
+        dm = page_date(s)
+        if dm: wp["dateModified"] = dm
+        blocks.append(wp)
+    j = json.dumps(blocks, ensure_ascii=False).replace('</', '<\\/')
+    return s.replace('</head>', f'<script type="application/ld+json" data-seo>{j}</script>\n</head>', 1)
+
 def apply(path):
     name = os.path.basename(path)
     s = open(path, encoding='utf-8').read()
     if '<!-- simple -->' in s:
-        t = add_phrase(add_fold(add_title_art(add_visits(s, name), name)))
+        t = add_seo(add_phrase(add_fold(add_title_art(add_visits(s, name), name))), name)
         if t != s:
             open(path, 'w', encoding='utf-8').write(t)
         return False
@@ -235,7 +269,7 @@ def apply(path):
             s = s.replace(a, b)
     s = add_phrase(s)
     s = s.replace('</body>', '<!-- simple -->\n</body>', 1)
-    s = add_fold(add_title_art(add_visits(s, name), name))
+    s = add_seo(add_fold(add_title_art(add_visits(s, name), name)), name)
     open(path, 'w', encoding='utf-8').write(s)
     return True
 if __name__ == '__main__':

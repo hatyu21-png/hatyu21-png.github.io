@@ -134,3 +134,8 @@ python3 -I data/build_pet.py .
 - 検索の順位や広告の有無で、載せる内容や順番を決めない。下位でも出どころが確かなら載せる。
 - 2026-12-13: annai.html#ippo「話しただけで終わらせない：今日の一歩」。
 - 2026-12-13: komarigoto.html#age「40代・50代の困りごと」（data/build.py の中に直接。元は /mnt/project-files/50dai-komarigoto の調査。ひとりの体験・名前・健康の詳細はのせず、調査の傾向だけ）。
+
+## 検索とAIに見つけてもらう仕組み（2026-12-13）
+- data/simple.py の add_seo が、各ページにパンくず（BreadcrumbList）と twitter:card を足し、WebPage の情報がないページには WebPage（dateModified つき）を足す。ビルダーが apply を呼べば自動で入る。
+- ページを足したり日付が変わったりしたら `python3 -I data/build_sitemap.py .` で sitemap.xml を作り直す（lastmod はページの更新日）。llms.txt にも1行足す。
+- robots.txt は検索とAIのクローラーを全部許可。名前や個人情報はメタ情報にも入れない。

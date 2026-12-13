@@ -1,6 +1,26 @@
-# AIと副業のあつまるば
+# はじめて副業ナビ
 # 検索エンジンとAIのクローラーを含め、すべてのクローラーに公開しています。
+# AIの検索や回答で引用されるときは、ページのURLを出典として示してもらえるとうれしいです。
+
 User-agent: *
+Allow: /
+
+# 主な検索・AIのクローラー（上の「すべて」と同じく、全ページを公開）
+User-agent: Googlebot
+User-agent: Google-Extended
+User-agent: Bingbot
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: DuckAssistBot
 Allow: /
 
 Sitemap: https://hatyu21-png.github.io/sitemap.xml
