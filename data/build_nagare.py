@@ -115,14 +115,16 @@ CALC = r'''<section class="band sec" id="keisan"><div class="wrap">
 .calc .out{margin-top:12px;background:#1b2a4a;color:#fff;padding:14px;border:3px solid #fff;outline:3px solid #1b2a4a}
 .calc .out p{margin:6px 0}
 .calc .out b{color:#ffd23f}
-.calc .head{font-size:1.15em}
-.calc .bars{margin:12px 0}
-.calc .bar{margin:10px 0}
-.calc .bar .lab{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.95em}
-.calc .bar .track{height:22px;background:#3a4a6b;border:2px solid #fff;margin-top:4px;position:relative}
-.calc .bar .fill{height:100%;background:#7fd36b}
-.calc .bar .fill.low{background:#ffb347}
-.calc .bar .fill.zero{background:#ff8a8f}
+.calc .kc-head{font-size:1.15em}
+.calc .kc-bars{margin:12px 0}
+.calc .kc-lab b{white-space:normal}
+.calc .kc-lab span{min-width:0}
+.calc .kc-bar{margin:10px 0}
+.calc .kc-bar .kc-lab{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.95em}
+.calc .kc-bar .kc-track{height:22px;background:#3a4a6b;border:2px solid #fff;margin-top:4px;position:relative}
+.calc .kc-bar .kc-fill{height:100%;background:#7fd36b}
+.calc .kc-bar .kc-fill.low{background:#ffb347}
+.calc .kc-bar .kc-fill.zero{background:#ff8a8f}
 .calc .note{font-size:.9em;color:#445;margin-top:10px}
 @media (max-width:520px){.calc .row{grid-template-columns:1fr 120px}}
 </style>
@@ -152,11 +154,11 @@ function run(){
  for(var t=0;t<T;t++){var m=cap,gone=-1;for(var k=1;k<=maxN;k++){m+=(Math.random()<p?w:-l)-c;if(m<l){gone=k;break;}}
   if(gone>0)for(var j=0;j<4;j++)if(gone<=per*P[j][0])hits[j]++;}
  var y=ev*per*12;
- var h='<p class="head">'+(ev<0?'1年で、平均 <b>'+yen0(Math.min(cap,-y))+'</b> 減る計算です'+(cap+y<0?'（元手をすべて失う計算）':''):'1年の平均の増減は <b>'+yen(y)+'</b> です')+'</p>';
- h+='<p>1回あたりの平均の増減：<b>'+yen(ev)+'</b>　1か月の取引：<b>'+per.toLocaleString('ja-JP')+'回</b></p><div class="bars">';
+ var h='<p class="kc-head">'+(ev<0?'1年で、平均 <b>'+yen0(Math.min(cap,-y))+'</b> 減る計算です'+(cap+y<0?'（元手をすべて失う計算）':''):'1年の平均の増減は <b>'+yen(y)+'</b> です')+'</p>';
+ h+='<p>1回あたりの平均の増減：<b>'+yen(ev)+'</b>　1か月の取引：<b>'+per.toLocaleString('ja-JP')+'回</b></p><div class="kc-bars">';
  for(var j=0;j<4;j++){var n=per*P[j][0],ch=ev*n,rem=Math.max(0,cap+ch),pct=cap>0?Math.min(100,rem/cap*100):0,cls=pct<=0?'zero':pct<50?'low':'';
-  h+='<div class="bar"><div class="lab"><span>'+P[j][1]+'後（'+n.toLocaleString('ja-JP')+'回）：平均 <b>'+yen0(rem)+'</b>（'+yen(Math.max(ch,-cap))+'）</span><span>資金がなくなる確率 約'+(Math.round(hits[j]/T*1000)/10)+'%</span></div>'
-   +'<div class="track" role="img" aria-label="'+P[j][1]+'後に残るお金は元手の'+Math.round(pct)+'%"><div class="fill '+cls+'" style="width:'+pct+'%"></div></div></div>';}
+  h+='<div class="kc-bar"><div class="kc-lab"><span>'+P[j][1]+'後（'+n.toLocaleString('ja-JP')+'回）：平均 <b>'+yen0(rem)+'</b>（'+yen(Math.max(ch,-cap))+'）</span><span>資金がなくなる確率 約'+(Math.round(hits[j]/T*1000)/10)+'%</span></div>'
+   +'<div class="kc-track" role="img" aria-label="'+P[j][1]+'後に残るお金は元手の'+Math.round(pct)+'%"><div class="kc-fill '+cls+'" style="width:'+pct+'%"></div></div></div>';}
  h+='</div><p>手数料・スプレッドの合計（1年）：<b>'+yen0(c*per*12)+'</b></p>';
  h+='<p>損をしないために必要な勝率：<b>'+(need>1?'100%を超える（勝てない）':(Math.round(need*1000)/10)+'%')+'</b>（入れた勝率は '+Math.round(p*1000)/10+'%）</p>';
  $('c-out').innerHTML=h;
