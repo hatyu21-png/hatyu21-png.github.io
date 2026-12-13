@@ -30,6 +30,7 @@
 | `sekai.html` | 世界のいま（日本で報道が少ない紛争、世界とアメリカ・ヨーロッパの市場、国ごとの文化と国民性、訪日客、副業のヒント。紛争は「時点」を目立たせる。国民性は調査の傾向として、一人ひとりはちがうと書く。投資の助言なし） | `data/build_sekai.py`（中身はスクリプトの中。mawaru.html の「守る目で見ると」からリンク） |
 | `shigarami.html` | 人間関係のしがらみの心理学（返報性、同調、多元的無知、世間と空気、仲間はずれ、サンクコスト、人の目、職場の数字、相互尊重の伝え方、相談先。すべて出典と年つき。運営者の考えは kangae.html へのリンクだけ。yokkyu.html#tsunagari からリンク） | `data/build_shigarami.py`（中身はスクリプトの中） |
 | `pet.html` | ペットは家族（飼い主の気持ちと困りごと、飼えない理由、高齢のペット、災害、ペットロス、市場、マイクロチップ、アメリカ。すべて出典と年つき。商売のヒントは困りごとの分野だけで約束ではない。獣医の助言はしない。運営者の考えは kangae.html の9へリンク） | `data/build_pet.py` |
+| `shindan.html` | 向いている副業の診断（10問をタップ、方向7つから2〜3つ。結果ごとに理由、このサイトのページへのボタン、最初の一歩。答えは送らず保存せず、アドレスにも残さない。収入の約束や数字なし、外のサービス・商品へのリンクなし。トップの木の上の黄色いボタン `.sd-entry` が入口） | `data/build_shindan.py`（質問と点数と方向はスクリプトの中） |
 | `data/simple.py` | 全ページ共通の「シンプルな見せ方」の後処理 | 各ビルドスクリプトが最後に自動で呼ぶ |
 | `llms.txt` | AI 向けのサイト要約 | 手で直す |
 | `sitemap.xml`, `robots.txt` | 検索エンジン向け | 手で直す（ページを足したら sitemap に追加） |
@@ -54,6 +55,7 @@ python3 -I data/build_yokkyu.py .
 python3 -I data/build_zeikin.py .
 python3 -I data/build_sekai.py .
 python3 -I data/build_shigarami.py .
+python3 -I data/build_shindan.py .
 python3 -I data/build_pet.py .
 ```
 
