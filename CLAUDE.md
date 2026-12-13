@@ -26,6 +26,7 @@
 | `katayori.html` | 情報のかたより（お金の情報と画面の作りのかたよりを、出典つきのCSSグラフで。ゆうの考えは別の箱） | `data/build_katayori.py`（数字と出典はスクリプトの中） |
 | `mawaru.html` | お金と世の中が回るしくみ（家計・会社・銀行・国、税、社会保険、金利、物価を理由と公的な出典つきで。図はインラインSVG） | `data/build_mawaru.py`（中身はスクリプトの中） |
 | `yokkyu.html` | 人の欲求のまとめ（欲求ごとに出典と「商売のヒント」。ゆうの考えはページ内の別の箱。ideas.html の「作る前に」からリンク） | `data/build_yokkyu.py`（中身はスクリプトの中） |
+| `zeikin.html` | 副業の税金のしくみと、メリット・デメリット（確定申告と住民税、雑所得と事業所得、経費、インボイス、社会保険、よく出回っている話と実際。すべて出典と年つき。ゆうの考えは kangae.html へのリンクだけ） | `data/build_zeikin.py`（中身はスクリプトの中） |
 | `data/simple.py` | 全ページ共通の「シンプルな見せ方」の後処理 | 各ビルドスクリプトが最後に自動で呼ぶ |
 | `llms.txt` | AI 向けのサイト要約 | 手で直す |
 | `sitemap.xml`, `robots.txt` | 検索エンジン向け | 手で直す（ページを足したら sitemap に追加） |
@@ -47,6 +48,7 @@ python3 -I data/build_kangae.py .
 python3 -I data/build_katayori.py .
 python3 -I data/build_mawaru.py .
 python3 -I data/build_yokkyu.py .
+python3 -I data/build_zeikin.py .
 ```
 
 - Python 3 の標準ライブラリだけで動きます。
