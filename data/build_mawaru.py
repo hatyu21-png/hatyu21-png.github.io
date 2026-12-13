@@ -67,13 +67,13 @@ FIG = '''<figure class="flowfig"><svg viewBox="0 0 340 400" role="img" aria-labe
 <path class="ar" d="M114 182 H224"/><text class="lb" x="170" y="176">買い物の代金</text>
 <path class="ar" d="M226 206 H116"/><text class="lb" x="170" y="224">給料</text>
 <path class="ar" d="M40 164 L112 60"/><path class="ar" d="M126 58 L62 162"/>
-<text class="lb" x="46" y="112">税金・保険料</text><text class="lb" x="118" y="124">サービス・年金など</text>
+<text class="lb" x="38" y="104">税金・保険料</text><text class="lb" x="96" y="130" style="text-anchor:start">年金・サービス</text>
 <path class="ar" d="M300 164 L228 60"/><path class="ar" d="M214 58 L278 162"/>
-<text class="lb" x="296" y="112">税金・保険料</text><text class="lb" x="222" y="124">補助金など</text>
+<text class="lb" x="302" y="104">税金・保険料</text><text class="lb" x="244" y="152" style="text-anchor:end">補助金など</text>
 <path class="ar" d="M56 222 L128 336"/><text class="lb" x="70" y="292">預金</text>
 <path class="ar" d="M214 336 L276 222"/><text class="lb" x="282" y="300">貸し出し</text>
 <path class="ar" d="M296 222 L230 340"/><text class="lb" x="304" y="330">返済と利子</text>
-<rect class="bx boj" x="114" y="246" width="112" height="56" rx="6"/><text class="sm" x="170" y="266">日本銀行</text><text class="sm" x="170" y="282">お札を出す</text><text class="sm" x="170" y="297">金利で物価を見守る</text>
+<rect class="bx boj" x="110" y="246" width="120" height="54" rx="6"/><text class="sm" x="170" y="264">日本銀行</text><text class="sm" x="170" y="279">お札を出す</text><text class="sm" x="170" y="294">金利で物価を見守る</text>
 </svg></figure>'''
 
 def sec(sid, title, body):
