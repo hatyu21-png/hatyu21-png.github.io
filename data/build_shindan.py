@@ -165,7 +165,7 @@ function link(h,x,c){var a=el('a',c,x);a.href=h;return a}
 function focusTop(){if(document.activeElement&&document.activeElement.blur)document.activeElement.blur();var h=box.querySelector('h2,.sd-q');if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})}box.scrollIntoView({block:'start'})}
 function start(){box.innerHTML='';var p=el('p','sd-q','10の質問に、いちばん近いものを押して答えてください。1分ほどで終わります。');box.appendChild(p);
  var b=el('button','sd-start','診断をはじめる');b.type='button';b.onclick=function(){ans=[];cur=0;ask()};box.appendChild(b);
- box.appendChild(el('p','sd-safe','答えはこのページの中だけで使います。どこにも送らず、保存もしません。どの方向が出たかの数だけ、アクセス解析（Googleアナリティクス）で数えます。'))}
+ box.appendChild(el('p','sd-safe','答えはこのページの中だけで使います。どこにも送らず、保存もしません。数えるのは、どの方向が出たかと、結果のリンクが押された数だけです（アクセス解析）。'))}
 function ask(){var q=DATA.q[cur];box.innerHTML='';
  var bar=el('div','sd-bar');var i=el('i');i.style.width=(cur/DATA.q.length*100)+'%';bar.appendChild(i);box.appendChild(bar);
  box.appendChild(el('p','sd-count','質問 '+(cur+1)+' / '+DATA.q.length));
@@ -223,7 +223,7 @@ page = f'''<!DOCTYPE html>
 <a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>
 <div class="title-row">{ART}<h1>向いている副業の診断</h1></div>
 <p class="lede">10の質問にタップで答えると、向いていそうな副業の方向と、最初の小さな一歩がわかります。無料で、登録もいりません。</p>
-<p class="meta">{CHECKED}作成 ・ 答えは送らず、保存もしません</p>
+<p class="meta">{CHECKED}作成 ・ 答えは送らず、保存もしません（数えるのは、どの方向が出たかと結果のリンクが押された数だけ）</p>
 </div></header>
 <nav aria-label="ページ内の目次"><div class="in"><a href="./">トップへ</a><a href="#list">方向の一覧</a><a href="#about">この診断について</a></div></nav>
 <main>
@@ -237,7 +237,7 @@ page = f'''<!DOCTYPE html>
 <p class="point">好きなことや苦手なことから、このサイトで紹介している方向に近いものを選ぶ、かんたんな目安です。</p>
 <ul>
 <li>答えは、このページの中だけで点数にします。どこにも送らず、保存もせず、アドレスにも残しません。ページを閉じると消えます。</li>
-<li>このサイト全体の閲覧数は数えています（くわしくは<a href="annai.html#about">このサイトについて</a>）。診断の答えは数えていません。</li>
+<li>このサイト全体の閲覧数は数えています（くわしくは<a href="annai.html#about">このサイトについて</a>）。診断の答えそのものは送りません。数えるのは、どの方向が出たかと、結果のリンクが押された数だけです（アクセス解析）。</li>
 <li>結果のボタンは、このサイトの中のページにだけつながります。外のサービスや商品はすすめません。</li>
 <li>向いているかどうかも、収入も約束しません。数字は出していません。</li>
 <li>質問：<ol>{QLIST}</ol></li>

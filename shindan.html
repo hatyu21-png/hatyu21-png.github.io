@@ -440,7 +440,7 @@ details.fold>summary:hover h2{color:var(--slate)}
 <a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>
 <div class="title-row"><svg class="title-art" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="31" fill="var(--sunsoft)"/><path d="M32 52 V32" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M32 38 C24 38 18 33 18 25 C26 25 32 30 32 38 Z" fill="var(--leaf2)" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M32 33 C32 25 38 20 46 20 C46 28 40 33 32 33 Z" fill="var(--leaf1)" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M22 52 H42" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><text x="47" y="16" text-anchor="middle" font-size="15" font-weight="700" fill="var(--slate)">?</text></svg><h1>向いている副業の診断</h1></div>
 <p class="lede">10の質問にタップで答えると、向いていそうな副業の方向と、最初の小さな一歩がわかります。無料で、登録もいりません。</p>
-<p class="meta">2026年12月13日作成 ・ 答えは送らず、保存もしません</p>
+<p class="meta">2026年12月13日作成 ・ 答えは送らず、保存もしません（数えるのは、どの方向が出たかと結果のリンクが押された数だけ）</p>
 </div></header>
 <nav aria-label="ページ内の目次"><div class="in"><a href="./">トップへ</a><a href="#list">方向の一覧</a><a href="#about">この診断について</a></div></nav>
 <main>
@@ -457,7 +457,7 @@ details.fold>summary:hover h2{color:var(--slate)}
 <p class="point">好きなことや苦手なことから、このサイトで紹介している方向に近いものを選ぶ、かんたんな目安です。</p>
 <ul>
 <li>答えは、このページの中だけで点数にします。どこにも送らず、保存もせず、アドレスにも残しません。ページを閉じると消えます。</li>
-<li>このサイト全体の閲覧数は数えています（くわしくは<a href="annai.html#about">このサイトについて</a>）。診断の答えは数えていません。</li>
+<li>このサイト全体の閲覧数は数えています（くわしくは<a href="annai.html#about">このサイトについて</a>）。診断の答えそのものは送りません。数えるのは、どの方向が出たかと、結果のリンクが押された数だけです（アクセス解析）。</li>
 <li>結果のボタンは、このサイトの中のページにだけつながります。外のサービスや商品はすすめません。</li>
 <li>向いているかどうかも、収入も約束しません。数字は出していません。</li>
 <li>質問：<ol><li>人と会って話すのと、ひとりで作業するのと、どちらが好きですか？（人と会って話すのが好き／ひとりで作業するのが好き／どちらも同じくらい）</li><li>手や体を動かすのと、画面に向かうのと、どちらが好きですか？（手や体を動かすほう／画面に向かうほう／どちらも同じくらい）</li><li>動物は好きですか？（大好き／ふつう／苦手）</li><li>料理や食べ物、畑や野菜に興味はありますか？（とてもある／少しある／あまりない）</li><li>文章を書いたり、調べてまとめたりするのは好きですか？（好き／ふつう／苦手）</li><li>人に何かを教えるのは好きですか？（好き／ふつう／苦手）</li><li>人の困りごとや話を聞くのは、苦になりませんか？（苦にならない／ときどきなら／疲れてしまう）</li><li>スマホやAIを使うのは得意ですか？（得意／ふつうに使える／まだ苦手）</li><li>家の外に出て動くのと、家の中で過ごすのと、どちらが合いますか？（外に出るほう／家の中のほう／どちらも同じくらい）</li><li>1週間に、副業に使えそうな時間はどれくらいですか？（2時間くらいまで／3〜5時間くらい／6時間より多い）</li></ol></li>
@@ -478,7 +478,7 @@ function link(h,x,c){var a=el('a',c,x);a.href=h;return a}
 function focusTop(){if(document.activeElement&&document.activeElement.blur)document.activeElement.blur();var h=box.querySelector('h2,.sd-q');if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})}box.scrollIntoView({block:'start'})}
 function start(){box.innerHTML='';var p=el('p','sd-q','10の質問に、いちばん近いものを押して答えてください。1分ほどで終わります。');box.appendChild(p);
  var b=el('button','sd-start','診断をはじめる');b.type='button';b.onclick=function(){ans=[];cur=0;ask()};box.appendChild(b);
- box.appendChild(el('p','sd-safe','答えはこのページの中だけで使います。どこにも送らず、保存もしません。どの方向が出たかの数だけ、アクセス解析（Googleアナリティクス）で数えます。'))}
+ box.appendChild(el('p','sd-safe','答えはこのページの中だけで使います。どこにも送らず、保存もしません。数えるのは、どの方向が出たかと、結果のリンクが押された数だけです（アクセス解析）。'))}
 function ask(){var q=DATA.q[cur];box.innerHTML='';
  var bar=el('div','sd-bar');var i=el('i');i.style.width=(cur/DATA.q.length*100)+'%';bar.appendChild(i);box.appendChild(bar);
  box.appendChild(el('p','sd-count','質問 '+(cur+1)+' / '+DATA.q.length));
