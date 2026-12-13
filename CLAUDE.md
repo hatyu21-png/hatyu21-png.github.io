@@ -22,6 +22,7 @@
 | `horidashi.html` | 掘り出しサイト（信頼できるページ集） | `data/build_horidashi.py` が `data/picks.json` から作る |
 | `nagare.html` | 稼げる話のお金の流れ | `data/build_nagare.py`（数字はスクリプトの中） |
 | `ideas.html` | 「こんなアプリが欲しい」アイデア帳 | `data/build_ideas.py`（声と出典はスクリプトの中。投稿の文章はまねせず、投稿した人の名前は載せない） |
+| `kangae.html` | ゆうの考え（作り手の意見と体験。事実とは分けて、ひとりの意見だと書く） | `data/build_kangae.py`（中身はスクリプトの中） |
 | `data/simple.py` | 全ページ共通の「シンプルな見せ方」の後処理 | 各ビルドスクリプトが最後に自動で呼ぶ |
 | `llms.txt` | AI 向けのサイト要約 | 手で直す |
 | `sitemap.xml`, `robots.txt` | 検索エンジン向け | 手で直す（ページを足したら sitemap に追加） |
@@ -39,6 +40,7 @@ python3 -I data/build_kiki.py .
 python3 -I data/build_horidashi.py .
 python3 -I data/build_nagare.py .
 python3 -I data/build_ideas.py .
+python3 -I data/build_kangae.py .
 ```
 
 - Python 3 の標準ライブラリだけで動きます。
