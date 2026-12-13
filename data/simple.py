@@ -187,11 +187,17 @@ def add_fold(s):
     if '/* FOLD:' not in s:
         s = s.replace('</style>', FOLD_CSS + '</style>', 1)
     return s.replace('</body>', FOLD_JS + '\n</body>', 1)
+PHRASE = '/* PHRASE: break Japanese headings between phrases */h1,h2,h3,summary{word-break:auto-phrase}'
+def add_phrase(s):
+    if '/* PHRASE:' in s:
+        return s
+    return s.replace('</style>', PHRASE + '</style>', 1)
+
 def apply(path):
     name = os.path.basename(path)
     s = open(path, encoding='utf-8').read()
     if '<!-- simple -->' in s:
-        t = add_fold(add_title_art(add_visits(s, name), name))
+        t = add_phrase(add_fold(add_title_art(add_visits(s, name), name)))
         if t != s:
             open(path, 'w', encoding='utf-8').write(t)
         return False
@@ -227,6 +233,7 @@ def apply(path):
     if name == 'index.html':
         for a, b in DOORS:
             s = s.replace(a, b)
+    s = add_phrase(s)
     s = s.replace('</body>', '<!-- simple -->\n</body>', 1)
     s = add_fold(add_title_art(add_visits(s, name), name))
     open(path, 'w', encoding='utf-8').write(s)

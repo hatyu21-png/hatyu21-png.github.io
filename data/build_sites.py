@@ -140,7 +140,6 @@ page = f'''<!DOCTYPE html>
 </div></section>
 <section class="band sec" id="qual"><div class="wrap">
 <h2>資格や得意なことで選ぶ</h2>
-<p class="intro">資格ごとの使い方の例です。資格があれば必ず仕事が取れる、という意味ではありません。</p>
 <div class="scroll"><table class="qt"><thead><tr><th>資格・得意なこと</th><th>使い方の例</th><th>向くサイト</th></tr></thead><tbody>{quals}</tbody></table></div>
 </div></section>
 <section class="band sec" id="svc"><div class="wrap">
