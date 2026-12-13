@@ -27,6 +27,7 @@
 | `mawaru.html` | お金と世の中が回るしくみ（家計・会社・銀行・国、税、社会保険、金利、物価を理由と公的な出典つきで。図はインラインSVG） | `data/build_mawaru.py`（中身はスクリプトの中） |
 | `yokkyu.html` | 人の欲求のまとめ（欲求ごとに出典と「商売のヒント」。運営者の考えはページ内の別の箱。ideas.html の「作る前に」からリンク） | `data/build_yokkyu.py`（中身はスクリプトの中） |
 | `zeikin.html` | 副業の税金のしくみと、メリット・デメリット（確定申告と住民税、雑所得と事業所得、経費、インボイス、社会保険、よく出回っている話と実際。すべて出典と年つき。運営者の考えは kangae.html へのリンクだけ） | `data/build_zeikin.py`（中身はスクリプトの中） |
+| `sekai.html` | 世界のいま（日本で報道が少ない紛争、世界とアメリカ・ヨーロッパの市場、国ごとの文化と国民性、訪日客、副業のヒント。紛争は「時点」を目立たせる。国民性は調査の傾向として、一人ひとりはちがうと書く。投資の助言なし） | `data/build_sekai.py`（中身はスクリプトの中。mawaru.html の「守る目で見ると」からリンク） |
 | `shigarami.html` | 人間関係のしがらみの心理学（返報性、同調、多元的無知、世間と空気、仲間はずれ、サンクコスト、人の目、職場の数字、相互尊重の伝え方、相談先。すべて出典と年つき。運営者の考えは kangae.html へのリンクだけ。yokkyu.html#tsunagari からリンク） | `data/build_shigarami.py`（中身はスクリプトの中） |
 | `data/simple.py` | 全ページ共通の「シンプルな見せ方」の後処理 | 各ビルドスクリプトが最後に自動で呼ぶ |
 | `llms.txt` | AI 向けのサイト要約 | 手で直す |
@@ -50,6 +51,7 @@ python3 -I data/build_katayori.py .
 python3 -I data/build_mawaru.py .
 python3 -I data/build_yokkyu.py .
 python3 -I data/build_zeikin.py .
+python3 -I data/build_sekai.py .
 python3 -I data/build_shigarami.py .
 ```
 
