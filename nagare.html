@@ -563,6 +563,7 @@ details.fold>summary:hover h2{color:var(--slate)}
 .kc-video figcaption{margin:8px 0 4px;font-weight:600}
 .kc-points{margin:4px 0 0;padding-left:1.4em}
 .kc-points li{margin:4px 0}
+.kc-note{margin:10px 0 0;padding:10px 12px;border-left:4px solid #e0a800;background:#fff8e1;font-size:.95em}
 .calc{border:3px solid var(--ink);background:#fff;padding:16px;margin:12px 0}
 .calc .row{display:grid;grid-template-columns:1fr 150px;gap:8px;align-items:center;margin:8px 0}
 .calc label{font-weight:600}
@@ -591,6 +592,14 @@ details.fold>summary:hover h2{color:var(--slate)}
 </style>
 <figure class="kc-video"><video controls playsinline preload="none" poster="shikumi-poster.png"><source src="shikumi.mp4" type="video/mp4">動画を再生できないときは、下の計算機で確かめてください。</video><figcaption>動画で見る（45秒・音声つき）：勝ち負けも額も自分では決められないと、なぜ減っていくのか。ポイントは3つです。</figcaption>
 <ol class="kc-points"><li>勝つか負けるか、勝ち額と負け額は、自分では決められません。</li><li>そうなると勝ち負けは五分五分ですが、1回ごとに手数料がかかります。</li><li>回数が増えるほど、手数料の分だけ平均で減っていきます。1日5回、月20日で、1年に1,200回です。</li></ol></figure>
+<p class="kc-note">平均では勝ちにくい仕組みなのに、ゲームのような作りやスマホへのお知らせで、つい続けたくなるように作られていることがあります。イギリスの金融行動監視機構（FCA）の実験では、お知らせで取引の回数が11%、ポイントや抽選で12%増えました（くわしくは<a href="#shikumi">「多くの人がもうからない仕組みと、心のくせ」</a>の9）。</p>
+<details class="ask"><summary>一度あの気持ちよさを知ると、やめにくくなるわけ</summary><p class="asknote" style="margin-top:0">気持ちの側は「まだやめたくない」と言い、考える側は「お金が減っている、やめよう」と言います。この二つが引っぱり合うと、気持ちの側が勝ってしまうことがあります。</p>
+<ul>
+<li>厚生労働省の依存症の資料は、ギャンブルでスリルや興奮を味わうと、脳の「報酬系」という回路が刺激され、くり返すうちに「したい・続けたい」という命令を、本人の意思と関係なく出すようになると説明しています。そして、「ほどほど」でやめられなくなると書いています。</li>
+<li>サルの実験（2003年、Science誌）では、ごほうびが出るかどうか分からない度合いが大きいほど、ドーパミンをつくる神経の活動が高まりました。分からない度合いがいちばん大きいのは、五分五分のときです。</li>
+</ul>
+<p class="asknote">勝つか負けるか分からない取引も、勝ち負けが不確かという点ではギャンブルと似ています（このサイトの考え）。やめたいのにやめられないと感じたら、<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000070789.html" target="_blank" rel="noopener">厚生労働省の依存症対策のページ</a>に相談先がまとまっています。</p>
+<p class="src">出典：<a href="https://izonsho.mhlw.go.jp/pdf/leaf_gbl.pdf" target="_blank" rel="noopener">厚生労働省 依存症の啓発資料「ギャンブル等依存症」</a>、<a href="https://pubmed.ncbi.nlm.nih.gov/12649484/" target="_blank" rel="noopener">Fiorillo, Tobler, Schultz「Discrete coding of reward probability and uncertainty by dopamine neurons」Science 2003年</a></p></details>
 <div class="calc" id="calcbox">
 <div class="row"><label for="c-cap">元手（はじめのお金）<small>円</small></label><input id="c-cap" type="number" inputmode="numeric" min="0" value="1000000"></div>
 <div class="row"><label for="c-d">1日に取引する回数<small>回</small></label><input id="c-d" type="number" inputmode="numeric" min="0" max="100" value="5"></div>
