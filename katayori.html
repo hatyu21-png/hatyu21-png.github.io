@@ -383,7 +383,12 @@ details.ask[open]>summary::before{transform:rotate(90deg)}
 .loop li::before{content:counter(lp);position:absolute;left:0;top:6px;width:24px;height:24px;background:#1b2a4a;color:#ffd23f;text-align:center;line-height:24px}
 .loop li:not(:last-child)::after{content:"▼";display:block;color:#2e7a34;font-size:12px;margin-top:4px}
 .loop li:last-child::after{content:" ↺";color:#2e7a34}
-/* PHRASE: break Japanese headings between phrases */h1,h2,h3,summary{word-break:auto-phrase}
+/* PHRASE: break Japanese headings between phrases */h1,h2,h3,summary{word-break:auto-phrase}/* SHINDAN-ENTRY: start button above the tree */
+.sd-entry{text-align:center;margin:18px auto 4px}
+.sd-entry a{display:inline-block;font-family:"DotGothic16",monospace;font-size:clamp(17px,2.8vw,21px);color:#1b1b3a;background:#ffd23f;border:4px solid #1b2a4a;box-shadow:4px 4px 0 #1b2a4a;padding:12px 22px;min-height:52px;text-decoration:none;line-height:1.5}
+.sd-entry a:hover,.sd-entry a:focus-visible{background:#ffe58a}
+.sd-entry a:active{transform:translate(2px,2px);box-shadow:2px 2px 0 #1b2a4a}
+
 /* KATAYORI: bar graphs (CSS only, no scripts) */
 .kbox{margin:12px 14px;padding:12px 12px 8px;border:1px solid var(--rule);border-radius:12px;background:var(--paper)}
 .kbox figcaption{font-weight:700;margin:0 0 8px;font-size:16px}
@@ -451,6 +456,7 @@ details.fold>summary:hover h2{color:var(--slate)}
 <li><a href="annai.html#mamoru">お金を守る知識</a>：公的な出典つきの7つの題目</li>
 <li><a href="annai.html#kokoro">人の判断のくせ</a>：感情と理性のちがい</li>
 <li><a href="nagare.html#shikumi">多くの人がもうからない仕組みと、心のくせ</a></li>
+<li><a href="shinri.html">売れる仕組みと心理</a>：ガチャ、セール、サブスクなど35の仕組み</li>
 <li><a href="kiki.html">詐欺に注意</a>：国や公的機関の最近の注意</li>
 <li><a href="annai.html#about">このサイトの情報の選び方</a></li>
 </ul>

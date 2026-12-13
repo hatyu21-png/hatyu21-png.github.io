@@ -103,6 +103,7 @@ LINKS = '''<ul class="kb-links">
 <li><a href="annai.html#mamoru">お金を守る知識</a>：公的な出典つきの7つの題目</li>
 <li><a href="annai.html#kokoro">人の判断のくせ</a>：感情と理性のちがい</li>
 <li><a href="nagare.html#shikumi">多くの人がもうからない仕組みと、心のくせ</a></li>
+<li><a href="shinri.html">売れる仕組みと心理</a>：ガチャ、セール、サブスクなど35の仕組み</li>
 <li><a href="kiki.html">詐欺に注意</a>：国や公的機関の最近の注意</li>
 <li><a href="annai.html#about">このサイトの情報の選び方</a></li>
 </ul>'''
