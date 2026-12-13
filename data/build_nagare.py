@@ -102,8 +102,8 @@ GA = GA.group(0) if GA else ''
 # 損の計算機（ゆうさんの依頼、2026-12-13）。ブラウザの中だけで計算し、何も送らない。
 CALC = r'''<section class="band sec" id="keisan"><div class="wrap">
 <h2>損の計算機：1か月、1年でどれだけ減るか</h2>
-<p class="point">金額を入れると、1か月、3か月、半年、1年で、お金が平均でどれだけ減るかを棒で見られます。</p>
-<p class="intro">勝ち負けと手数料だけで考える、単純な計算のモデルです。実際の取引の結果や、これからの値動きを示すものではありません。入れた数字はこのページの中だけで計算し、どこにも送りません。</p>
+<p class="point">元手と回数を入れると、1か月、3か月、半年、1年で、お金が平均でどれだけ減るかを棒で見られます。</p>
+<p class="intro">勝ち負けと手数料だけで考える、単純な計算のモデルです。勝つか負けるかは自分では決められないので、毎回五分五分（50%）と置きます。1回の勝ち額と負け額も自分では決められないので、毎回、元手の0%から2%のあいだ（平均で元手の1%）でランダムに決まる形で試算します。実際の取引の結果や、これからの値動きを示すものではありません。入れた数字はこのページの中だけで計算し、どこにも送りません。</p>
 <style>
 .calc{border:3px solid var(--ink);background:#fff;padding:16px;margin:12px 0}
 .calc .row{display:grid;grid-template-columns:1fr 150px;gap:8px;align-items:center;margin:8px 0}
@@ -125,6 +125,9 @@ CALC = r'''<section class="band sec" id="keisan"><div class="wrap">
 .calc .kc-bar .kc-fill{height:100%;background:#7fd36b}
 .calc .kc-bar .kc-fill.low{background:#ffb347}
 .calc .kc-bar .kc-fill.zero{background:#ff8a8f}
+.calc .kc-win{border:2px solid #ffd23f;padding:10px 12px;margin-top:12px}
+.calc .kc-win ul{margin:6px 0;padding-left:1.2em}
+.calc .kc-win li{margin:4px 0}
 .calc .note{font-size:.9em;color:#445;margin-top:10px}
 @media (max-width:520px){.calc .row{grid-template-columns:1fr 120px}}
 </style>
@@ -132,13 +135,10 @@ CALC = r'''<section class="band sec" id="keisan"><div class="wrap">
 <div class="row"><label for="c-cap">元手（はじめのお金）<small>円</small></label><input id="c-cap" type="number" inputmode="numeric" min="0" value="1000000"></div>
 <div class="row"><label for="c-d">1日に取引する回数<small>回</small></label><input id="c-d" type="number" inputmode="numeric" min="0" max="100" value="5"></div>
 <div class="row"><label for="c-m">1か月に取引する日数<small>日</small></label><input id="c-m" type="number" inputmode="numeric" min="1" max="31" value="20"></div>
-<div class="row"><label for="c-p">勝つ確率<small>%（五分なら50）</small></label><input id="c-p" type="number" inputmode="decimal" min="0" max="100" value="50"></div>
-<div class="row"><label for="c-w">勝ったときの利益<small>1回あたり、円</small></label><input id="c-w" type="number" inputmode="numeric" min="0" value="10000"></div>
-<div class="row"><label for="c-l">負けたときの損<small>1回あたり、円</small></label><input id="c-l" type="number" inputmode="numeric" min="1" value="10000"></div>
 <div class="row"><label for="c-c">手数料・スプレッド<small>1回あたり、円</small></label><input id="c-c" type="number" inputmode="numeric" min="0" value="200"></div>
-<div class="btns"><button type="button" id="c-go">計算する</button><button type="button" id="c-p1">例：利益は早く、損は遅く確定したとき</button><button type="button" id="c-p2">例：取り返そうと額を5倍にしたとき</button></div>
+<div class="btns"><button type="button" id="c-go">計算する</button><button type="button" id="c-p2">例：取り返そうと額を5倍にしたとき</button><button type="button" id="c-again">もう一度ランダムに試す</button></div>
 <div class="out" id="c-out" aria-live="polite"><p>数字を入れて「計算する」を押してください。</p></div>
-<p class="note">計算のしかた：1回あたりの平均の増減＝勝つ確率×利益－負ける確率×損－手数料。期間ごとの平均の増減＝1回あたりの平均の増減×（1日の回数×1か月の日数×月数）。損をしないために必要な勝率＝（損＋手数料）÷（利益＋損）。資金がなくなる確率は、この条件で勝ち負けの並びを1,000通り作り、その時までに元手が「負けたときの損」より少なくなった割合です（このサイトの計算）。投資や特定の商品をすすめるものではありません。</p>
+<p class="note">計算のしかた：勝ち負けは五分五分、1回の勝ち額と負け額はそれぞれ元手の0%から2%のあいだでランダムに決め、勝ち負けと額の並びを1,000通り作ります。平均の増減は、その1,000通りの平均です。資金がなくなった並びは、そこで取引をやめたとして、その時の残りで数えます。ランダムなので、押すたびに少し数字が変わります。「プラスにするために必要なこと」は、この試算で出た勝ち額と負け額の平均と手数料から計算します（必要な勝率＝（負け額の平均＋手数料）÷（勝ち額の平均＋負け額の平均））。資金がなくなる確率は、その時までに元手が「元手の1%」より少なくなった割合です（このサイトの計算）。投資や特定の商品をすすめるものではありません。</p>
 </div>
 <script>
 (function(){
@@ -146,26 +146,35 @@ var $=function(i){return document.getElementById(i)};
 var yen=function(v){var s=Math.round(Math.abs(v)).toLocaleString('ja-JP');return (v<0?'－':v>0?'＋':'')+s+'円'};
 var yen0=function(v){return Math.round(v).toLocaleString('ja-JP')+'円'};
 var num=function(i){var v=parseFloat($(i).value);return isFinite(v)?v:0};
-var P=[[1,'1か月'],[3,'3か月'],[6,'半年'],[12,'1年']];
+var P=[[1,'1か月'],[3,'3か月'],[6,'半年'],[12,'1年']],K=0.01;
 function run(){
- var cap=Math.max(0,num('c-cap')),d=Math.min(100,Math.max(0,num('c-d'))),md=Math.min(31,Math.max(1,num('c-m'))),p=Math.min(100,Math.max(0,num('c-p')))/100,w=Math.max(0,num('c-w')),l=Math.max(1,num('c-l')),c=Math.max(0,num('c-c'));
- var per=Math.round(d*md),ev=p*w-(1-p)*l-c,need=(l+c)/(w+l);
- var T=1000,maxN=per*12,hits=[0,0,0,0];
- for(var t=0;t<T;t++){var m=cap,gone=-1;for(var k=1;k<=maxN;k++){m+=(Math.random()<p?w:-l)-c;if(m<l){gone=k;break;}}
+ var cap=Math.max(0,num('c-cap')),d=Math.min(100,Math.max(0,num('c-d'))),md=Math.min(31,Math.max(1,num('c-m'))),c=Math.max(0,num('c-c'));
+ var a=cap*K,per=Math.round(d*md),maxN=per*12,T=1000,hits=[0,0,0,0],sums=[0,0,0,0],ws=0,wn=0,ls=0,ln=0;
+ for(var t=0;t<T;t++){var m=cap,gone=-1,q=0;
+  for(var k=1;k<=maxN;k++){
+   if(gone<0){var x=2*a*Math.random();if(Math.random()<0.5){m+=x;ws+=x;wn++;}else{m-=x;ls+=x;ln++;}m-=c;if(m<a||m<=0){gone=k;m=Math.max(0,m);}}
+   if(q<4&&k===per*P[q][0]){sums[q]+=m;q++;}
+  }
   if(gone>0)for(var j=0;j<4;j++)if(gone<=per*P[j][0])hits[j]++;}
- var y=ev*per*12;
- var h='<p class="kc-head">'+(ev<0?'1年で、平均 <b>'+yen0(Math.min(cap,-y))+'</b> 減る計算です'+(cap+y<0?'（元手をすべて失う計算）':''):'1年の平均の増減は <b>'+yen(y)+'</b> です')+'</p>';
- h+='<p>1回あたりの平均の増減：<b>'+yen(ev)+'</b>　1か月の取引：<b>'+per.toLocaleString('ja-JP')+'回</b></p><div class="kc-bars">';
- for(var j=0;j<4;j++){var n=per*P[j][0],ch=ev*n,rem=Math.max(0,cap+ch),pct=cap>0?Math.min(100,rem/cap*100):0,cls=pct<=0?'zero':pct<50?'low':'';
-  h+='<div class="kc-bar"><div class="kc-lab"><span>'+P[j][1]+'後（'+n.toLocaleString('ja-JP')+'回）：平均 <b>'+yen0(rem)+'</b>（'+yen(Math.max(ch,-cap))+'）</span><span>資金がなくなる確率 約'+(Math.round(hits[j]/T*1000)/10)+'%</span></div>'
+ var aw=wn?ws/wn:0,al=ln?ls/ln:0,avg=sums.map(function(v){return v/T});
+ var y=avg[3]-cap;
+ var h='<p class="kc-head">'+(y<0?'1年で、平均 <b>'+yen0(-y)+'</b> 減りました':'1年の平均の増減は <b>'+yen(y)+'</b> でした')+'</p>';
+ h+='<p>1か月の取引：<b>'+per.toLocaleString('ja-JP')+'回</b>　この試算での1回の勝ち額の平均：<b>'+yen0(aw)+'</b>　負け額の平均：<b>'+yen0(al)+'</b></p><div class="kc-bars">';
+ for(var j=0;j<4;j++){var n=per*P[j][0],rem=avg[j],ch=rem-cap,pct=cap>0?Math.max(0,Math.min(100,rem/cap*100)):0,cls=pct<=0?'zero':pct<50?'low':'';
+  h+='<div class="kc-bar"><div class="kc-lab"><span>'+P[j][1]+'後（'+n.toLocaleString('ja-JP')+'回）：平均 <b>'+yen0(rem)+'</b>（'+yen(ch)+'）</span><span>資金がなくなる確率 約'+(Math.round(hits[j]/T*1000)/10)+'%</span></div>'
    +'<div class="kc-track" role="img" aria-label="'+P[j][1]+'後に残るお金は元手の'+Math.round(pct)+'%"><div class="kc-fill '+cls+'" style="width:'+pct+'%"></div></div></div>';}
- h+='</div><p>手数料・スプレッドの合計（1年）：<b>'+yen0(c*per*12)+'</b></p>';
- h+='<p>損をしないために必要な勝率：<b>'+(need>1?'100%を超える（勝てない）':(Math.round(need*1000)/10)+'%')+'</b>（入れた勝率は '+Math.round(p*1000)/10+'%）</p>';
+ h+='</div><p>手数料・スプレッドの合計（1年、資金がなくならなかった場合）：<b>'+yen0(c*per*12)+'</b></p>';
+ var need=(al+c)/(aw+al),needW=al+2*c,needL=aw-2*c;
+ h+='<div class="kc-win"><p class="kc-head">結果でプラスにするために必要なこと</p><ul>'
+  +'<li>勝つ確率：<b>'+(need>1?'100%を超える（勝てない）':(Math.round(need*1000)/10)+'%を超える')+'</b>（この試算の勝ち額と負け額の平均なら）</li>'
+  +'<li>1回の勝ち額：平均 <b>'+yen0(needW)+'を超える</b>（勝率50%で、負け額の平均が '+yen0(al)+'なら）</li>'
+  +'<li>1回の負けを抑える額：'+(needL>0?'平均 <b>'+yen0(needL)+'未満</b>（勝率50%で、勝ち額の平均が '+yen0(aw)+'なら）':'<b>0円にしても足りません</b>（手数料が勝ち額の半分以上あるため）')+'</li>'
+  +'</ul><p>勝率も額も自分では決められないので、五分五分のままだと、平均では手数料の分だけ減っていきます。</p></div>';
  $('c-out').innerHTML=h;
 }
-$('c-go').addEventListener('click',run);
-$('c-p1').addEventListener('click',function(){$('c-w').value=5000;$('c-l').value=50000;$('c-p').value=50;run();});
-$('c-p2').addEventListener('click',function(){$('c-w').value=50000;$('c-l').value=50000;$('c-p').value=50;run();});
+$('c-go').addEventListener('click',function(){K=0.01;run();});
+$('c-again').addEventListener('click',run);
+$('c-p2').addEventListener('click',function(){K=0.05;run();});
 run();
 })();
 </script>
