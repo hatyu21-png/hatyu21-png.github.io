@@ -25,6 +25,7 @@ S = {
  'sdt': ('https://pubmed.ncbi.nlm.nih.gov/11392867/', 'Ryan & Deci（2000年）自己決定理論の論文（American Psychologist）'),
  'apa': ('https://apa.org/research-practice/conduct-research/self-determination-theory', 'アメリカ心理学会（APA）自己決定理論の解説（2025年3月2日）'),
  'okane': ('https://pmc.ncbi.nlm.nih.gov/articles/PMC10068796/', 'Buttrick & Oishi（2023年）収入と幸せの研究の解説（PNAS）'),
+ 'lottery': ('https://www.cmu.edu/homepage/health/2008/summer/a-losing-game.shtml', 'カーネギーメロン大学：Haisley・Mostafa・Loewenstein（2008年）宝くじを買う理由の研究の紹介'),
  'job': ('https://www.library.hbs.edu/working-knowledge/clay-christensens-milkshake-marketing', 'ハーバード・ビジネス・スクール「Clay Christensen\'s Milkshake Marketing」（2011年2月14日）'),
 }
 def src(*keys): return '<p class="src">出典：' + '、'.join(a(*S[k]) for k in keys) + '</p>'
@@ -111,6 +112,10 @@ SECS = [
  sec('yuu', 'ゆうの考え（ひとりの意見）', '<div class="kangae-note"><b>ここからは、作り手ひとりの考えです</b><br>上の数字とはちがい、確かめた事実ではありません。</div>'
   '<p>お金は、結局は道具だと思います。お金がほしい理由をつきつめると、生活を安定させたい、会社にしばられる働き方から抜け出したい、自由に生きたい、人間関係のしがらみから自由になりたい、というところに行き着きます。</p>'
   '<p>今は自分の欲から出発しています。でも、この欲は自分だけのものではなく、みんなが持っているものだと思います。だから、みんなが持っている欲求をこのサイトに集めて、人の困りごとを解決するひとりの商売のヒントを、まず見つけ出したいと思っています。</p>'
+  '<p>「億万長者になりたい」という夢に人が引きつけられるのも、根っこは同じだと思います。生活を安定させたいという気持ちは、ほぼ全員が持っています。億万長者という言葉は、その「安定したい」を一気にかなえてくれそうに見えるから、人を引きつけるのではないでしょうか。</p>'
+  '<div class="hint"><b>確かめた事実（アメリカの研究）</b>バスターミナルで集めた人たちに、自分の収入を答えてもらう実験がありました。自分が「収入の少ないほうだ」と感じるように質問を工夫したグループは、そうでないグループより、宝くじを2倍近く買いました（平均1.27枚と0.67枚）。研究者は、収入の少ない人の中には、宝くじを暮らしを良くするいちばんの機会と見る人がいて、買うことでかえって苦しくなることがあると述べています。</div>'
+  + src('lottery') +
+  '<p>一気に安定を手に入れようとすると、そこにつけこむ話に引き寄せられやすくなります。だからこのサイトは、増やす話より先に、<a href="annai.html#mamoru">お金を守る知識</a>に目を向けます。</p>'
   '<p>ほかの考えは<a href="kangae.html">「ゆうの考え」</a>のページにまとめています。</p>'),
  sec('shutten', '出典', '<p class="point">このページの数字と説明は、次のページを読んで書きました（' + CHECKED + '確認）。</p><ul>' + ''.join(f'<li>{a(u, t)}</li>' for u, t in S.values()) + '</ul>'
   '<p>マズローの論文にある満たされている割合の数字は、本人が「説明のための仮の数字」と書いているので、このページでは使っていません。</p>'),
