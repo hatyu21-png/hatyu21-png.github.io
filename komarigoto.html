@@ -376,7 +376,7 @@ details.ask[open]>summary::before{transform:rotate(90deg)}
 .loop li::before{content:counter(lp);position:absolute;left:0;top:6px;width:24px;height:24px;background:#1b2a4a;color:#ffd23f;text-align:center;line-height:24px}
 .loop li:not(:last-child)::after{content:"▼";display:block;color:#2e7a34;font-size:12px;margin-top:4px}
 .loop li:last-child::after{content:" ↺";color:#2e7a34}
-
+/* PHRASE: break Japanese headings between phrases */h1,h2,h3,summary{word-break:auto-phrase}
 .rows{display:grid;gap:10px;margin-top:12px}
 .row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 3.5em;gap:12px;align-items:center}
 .row .nm{display:flex;gap:8px;align-items:center}
@@ -402,7 +402,7 @@ article{border-top:2px solid var(--ink);padding-top:16px;margin-top:28px}
 .items{list-style:none;padding:0;margin:12px 0 0}
 .items li{padding:12px 0;border-bottom:1px solid var(--rule)}
 @media(max-width:600px){.row{grid-template-columns:minmax(0,1fr) 3em}.row .bar2{grid-column:1/-1;grid-row:2}}
-/* PHRASE: break Japanese headings between phrases */h1,h2,h3,summary{word-break:auto-phrase}
+
 /* FOLD: titles only, tap to open */
 nav[aria-label="ページ内の目次"]{display:none}
 main>section.band{padding-top:0;padding-bottom:0;border-top:1px solid var(--rule)}
@@ -426,13 +426,20 @@ details.fold>summary:hover h2{color:var(--slate)}
 <details class="about-page"><summary>このページについて</summary><p>副業とAIまわりで、世の中の人が困っていることを毎日集めて、分析して載せています。集めるのは公開されている調査、公的機関の発表、相談サイトで、どれも出典つきです。</p></details>
 <p class="meta">最終更新 2026年12月12日</p>
 </div></header>
-<nav aria-label="ページ内の目次"><div class="in"><a href="./">トップへ</a><a href="#latest">最新の分析</a><a href="#trend">これまでの傾向</a><a href="#d-2026-12-12">2026年12月12日</a><a href="#d-2026-12-11">2026年12月11日</a><a href="#d-2026-12-10">2026年12月10日</a><a href="#how">集め方</a></div></nav>
+<nav aria-label="ページ内の目次"><div class="in"><a href="./">トップへ</a><a href="#latest">最新の分析</a><a href="#age">40代・50代</a><a href="#trend">これまでの傾向</a><a href="#d-2026-12-12">2026年12月12日</a><a href="#d-2026-12-11">2026年12月11日</a><a href="#d-2026-12-10">2026年12月10日</a><a href="#how">集め方</a></div></nav>
 <main>
 <section class="band" id="latest"><div class="wrap">
 <details class="fold"><summary><h2>2026年12月12日の分析</h2></summary><div class="fold-body">
 <div class="hero" style="grid-template-columns:minmax(0,1fr)">
 <div><h3>今日見つけた困り事（2件）</h3><div class="tiles" aria-label="見つけた困り事の分類"><span class="s"><svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg>詐欺・高額な講座</span><span class=""><svg class="ic" aria-hidden="true"><use href="#i-chip"/></svg>AIで仕事や負担が変わる</span></div><h3>読み取れること</h3><ul class="sum"><li>高知県で、副業を持ちかける詐欺の被害が10月と11月に2件あり、合計は1,500万円を超えました。どちらも、少しのやりとりで信用させてから、大きな送金を求める流れです。</li><li>AIを使ったなりすましも広がっています。Googleは、ビデオ通話で顔と声をその場で差し替えて別人になりすます手口をあげ、短いビデオ通話は本人の証明にならないと注意しています。</li></ul></div>
 </div></div></details>
+</div></section>
+<section class="band sec" id="age"><div class="wrap">
+<details class="fold"><summary><h2>40代・50代の困りごと</h2></summary><div class="fold-body">
+<p class="intro">40代・50代が困っていることを、公開された調査から集めています。人の名前やひとりの体験はのせず、調査の傾向だけを書きます。数字は各調査の発表どおりで、調べた人の範囲はそれぞれ違います。</p>
+<h3>体の変化</h3><ul class="sum"><li>50歳の85.8%が、30〜40代のころより体や頭の衰えを感じていて、49.4%が記憶力の低下を感じています（ピクシーダストテクノロジーズ、50歳1,000人、2026年）。<a href="https://www.daily.co.jp/society/life/2026/07/13/0020584678.shtml" rel="noopener">出典</a></li><li>老眼で手元やスマホの文字が見えにくいと感じていても、老眼鏡を使っている人は半分ほど（53.81%）です（介護ポストセブン、2025年）。<a href="https://www.nippon.com/ja/japan-data/h02583/" rel="noopener">出典</a></li></ul><h3>仕事と収入</h3><ul class="sum"><li>50歳の64.9%が、AIやデジタルの変化についていくために学び続ける自信がないと答えています（上と同じ50歳の調査）。<a href="https://www.daily.co.jp/society/life/2026/07/13/0020584678.shtml" rel="noopener">出典</a></li><li>40代・50代の正社員の26.9%は直属の上司が年下で、そのうち53.5%が世代の差を感じています（マイナビ、2026年）。<a href="https://career-research.mynavi.jp/reserch/20260828_114482/" rel="noopener">出典</a></li><li>上場企業の早期・希望退職の募集は、2025年度に46社・20,781人で、前の年度の約2.5倍でした。募集した会社の69.6%は黒字でした（東京商工リサーチ）。対象の年齢は記事に書かれていません。<a href="https://webtan.impress.co.jp/n/2026/05/12/52595" rel="noopener">出典</a></li></ul><h3>親の介護</h3><ul class="sum"><li>親の介護でいちばん不安なのは費用（28.1%）、次が「何から始めればいいか分からない」（19.2%）です。仕事との両立が不安な人は59.6%でした（NEXER Groupほか、631人、2026年。年代別の数字はありません）。<a href="https://dime.jp/genre/2175244/" rel="noopener">出典</a></li><li>介護で仕事を辞めた人の60.3%は、介護休業やテレワークなどの制度を使ったうえで辞めていました（NPO法人となりのかいご「介護離職白書2026」）。<a href="https://newscast.jp/smart/news/4442288" rel="noopener">出典</a></li><li>仕事をしながら家族の介護をする人は、2030年に約318万人、経済の損失は約9兆円になると、国は見積もっています（経済産業省）。<a href="https://www.meti.go.jp/press/2023/03/20240326003/20240326003.html" rel="noopener">出典</a></li></ul><h3>老後のお金</h3><ul class="sum"><li>50代の78%が老後のお金に不安を感じています。必要だと思う額は2,000万〜3,000万円がいちばん多く、貯められると思う額は1,000万円未満がいちばん多い結果でした（NEXER Groupほか、20代〜50代以上の300人、2026年）。<a href="https://www.daily.co.jp/gossip/subculture/2026/07/16/0020596183.shtml" rel="noopener">出典</a></li></ul><h3>スマホとパスワード</h3><ul class="sum"><li>パスワードを使い回している人は84.3%で、50代と60代は紙のメモやノートで管理している人がいちばん多い結果でした（トレンドマイクロ、2026年）。<a href="https://atmarkit.itmedia.co.jp/ait/articles/2604/30/news045.html" rel="noopener">出典</a></li></ul>
+<p class="note">買い物や家事など、毎日の暮らしの困りごとは、出典つきで集まりしだい足します。</p>
+</div></details>
 </div></section>
 <section class="band sec" id="trend"><div class="wrap">
 <details class="fold"><summary><h2>これまでの傾向</h2></summary><div class="fold-body">

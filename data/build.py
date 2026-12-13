@@ -136,12 +136,18 @@ page = f'''<!DOCTYPE html>
 <p class="lede">副業とAIまわりで、世の中の人が困っていることを毎日集めて、分析して載せています。集めるのは公開されている調査、公的機関の発表、相談サイトで、どれも出典つきです。</p>
 <p class="meta">最終更新 {e(jdate(latest['date']))}</p>
 </div></header>
-<nav aria-label="ページ内の目次"><div class="in"><a href="./">トップへ</a><a href="#latest">最新の分析</a><a href="#trend">これまでの傾向</a>{day_links}<a href="#how">集め方</a></div></nav>
+<nav aria-label="ページ内の目次"><div class="in"><a href="./">トップへ</a><a href="#latest">最新の分析</a><a href="#age">40代・50代</a><a href="#trend">これまでの傾向</a>{day_links}<a href="#how">集め方</a></div></nav>
 <main>
 <section class="band" id="latest"><div class="wrap">
 <div class="hero" style="grid-template-columns:minmax(0,1fr)">
 <div><h2>{e(jdate(latest['date']))}の分析</h2>{stats_html(latest)}<h3>今日見つけた困り事（{len(latest['items'])}件）</h3>{tiles_html(latest)}<h3>読み取れること</h3><ul class="sum">{"".join(f"<li>{e(s)}</li>" for s in latest["summary"])}</ul></div>
 </div></div></section>
+<section class="band sec" id="age"><div class="wrap">
+<h2>40代・50代の困りごと</h2>
+<p class="intro">40代・50代が困っていることを、公開された調査から集めています。人の名前やひとりの体験はのせず、調査の傾向だけを書きます。数字は各調査の発表どおりで、調べた人の範囲はそれぞれ違います。</p>
+<h3>体の変化</h3><ul class="sum"><li>50歳の85.8%が、30〜40代のころより体や頭の衰えを感じていて、49.4%が記憶力の低下を感じています（ピクシーダストテクノロジーズ、50歳1,000人、2026年）。<a href="https://www.daily.co.jp/society/life/2026/07/13/0020584678.shtml" rel="noopener">出典</a></li><li>老眼で手元やスマホの文字が見えにくいと感じていても、老眼鏡を使っている人は半分ほど（53.81%）です（介護ポストセブン、2025年）。<a href="https://www.nippon.com/ja/japan-data/h02583/" rel="noopener">出典</a></li></ul><h3>仕事と収入</h3><ul class="sum"><li>50歳の64.9%が、AIやデジタルの変化についていくために学び続ける自信がないと答えています（上と同じ50歳の調査）。<a href="https://www.daily.co.jp/society/life/2026/07/13/0020584678.shtml" rel="noopener">出典</a></li><li>40代・50代の正社員の26.9%は直属の上司が年下で、そのうち53.5%が世代の差を感じています（マイナビ、2026年）。<a href="https://career-research.mynavi.jp/reserch/20260828_114482/" rel="noopener">出典</a></li><li>上場企業の早期・希望退職の募集は、2025年度に46社・20,781人で、前の年度の約2.5倍でした。募集した会社の69.6%は黒字でした（東京商工リサーチ）。対象の年齢は記事に書かれていません。<a href="https://webtan.impress.co.jp/n/2026/05/12/52595" rel="noopener">出典</a></li></ul><h3>親の介護</h3><ul class="sum"><li>親の介護でいちばん不安なのは費用（28.1%）、次が「何から始めればいいか分からない」（19.2%）です。仕事との両立が不安な人は59.6%でした（NEXER Groupほか、631人、2026年。年代別の数字はありません）。<a href="https://dime.jp/genre/2175244/" rel="noopener">出典</a></li><li>介護で仕事を辞めた人の60.3%は、介護休業やテレワークなどの制度を使ったうえで辞めていました（NPO法人となりのかいご「介護離職白書2026」）。<a href="https://newscast.jp/smart/news/4442288" rel="noopener">出典</a></li><li>仕事をしながら家族の介護をする人は、2030年に約318万人、経済の損失は約9兆円になると、国は見積もっています（経済産業省）。<a href="https://www.meti.go.jp/press/2023/03/20240326003/20240326003.html" rel="noopener">出典</a></li></ul><h3>老後のお金</h3><ul class="sum"><li>50代の78%が老後のお金に不安を感じています。必要だと思う額は2,000万〜3,000万円がいちばん多く、貯められると思う額は1,000万円未満がいちばん多い結果でした（NEXER Groupほか、20代〜50代以上の300人、2026年）。<a href="https://www.daily.co.jp/gossip/subculture/2026/07/16/0020596183.shtml" rel="noopener">出典</a></li></ul><h3>スマホとパスワード</h3><ul class="sum"><li>パスワードを使い回している人は84.3%で、50代と60代は紙のメモやノートで管理している人がいちばん多い結果でした（トレンドマイクロ、2026年）。<a href="https://atmarkit.itmedia.co.jp/ait/articles/2604/30/news045.html" rel="noopener">出典</a></li></ul>
+<p class="note">買い物や家事など、毎日の暮らしの困りごとは、出典つきで集まりしだい足します。</p>
+</div></section>
 <section class="band sec" id="trend"><div class="wrap">
 <h2>これまでの傾向</h2>
 <p class="intro">分類ごとに、これまで見つけた記事や調査の数です。世の中での多さそのものではなく、このページで集めた数です。「今日も」は最新の日にも見つかった分類です。</p>
