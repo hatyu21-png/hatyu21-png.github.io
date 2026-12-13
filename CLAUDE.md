@@ -143,3 +143,4 @@ python3 -I data/build_seikou.py .
 - robots.txt は検索とAIのクローラーを全部許可。名前や個人情報はメタ情報にも入れない。
 - 診断（shindan.html）は、結果が出たとき shindan_result、ページへのリンクを押したとき shindan_go を GA に送る。送るのは方向のID（例 oshieru）だけで、答えは送らない。
 - ichiran.html（ページの一覧）は data/build_ichiran.py で作る。ページを足したら作り直す。トップの木の一番下「ほかのページ」から入る。
+- privacy.html（プライバシーについて）と menseki.html（注意書き・免責）は data/build_policy.py で作る。全ページのフッターにリンクを置くのは data/simple.py の add_policy_links。使う仕組み（アクセス解析や広告）を変えたら privacy.html も書き直す。運営者の名前や連絡先は載せない。

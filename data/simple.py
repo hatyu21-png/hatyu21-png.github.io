@@ -227,11 +227,24 @@ def add_seo(s, name):
     j = json.dumps(blocks, ensure_ascii=False).replace('</', '<\\/')
     return s.replace('</head>', f'<script type="application/ld+json" data-seo>{j}</script>\n</head>', 1)
 
+POLICY_LINKS = ' ・ <a href="privacy.html">プライバシー</a> ・ <a href="menseki.html">注意書き</a>'
+def add_policy_links(s):
+    """Put links to privacy.html and menseki.html in the footer's first meta line (once)."""
+    m = re.search(r'<footer[\s\S]*?</footer>', s)
+    if not m or 'href="privacy.html"' in m.group(0):
+        return s
+    f = m.group(0)
+    pm = re.search(r'(<p class="meta"[^>]*>[\s\S]*?)(</p>)', f)
+    if not pm:
+        return s
+    f2 = f[:pm.start()] + pm.group(1) + POLICY_LINKS + pm.group(2) + f[pm.end():]
+    return s[:m.start()] + f2 + s[m.end():]
+
 def apply(path):
     name = os.path.basename(path)
     s = open(path, encoding='utf-8').read()
     if '<!-- simple -->' in s:
-        t = add_seo(add_phrase(add_fold(add_title_art(add_visits(s, name), name))), name)
+        t = add_policy_links(add_seo(add_phrase(add_fold(add_title_art(add_visits(s, name), name))), name))
         if t != s:
             open(path, 'w', encoding='utf-8').write(t)
         return False
@@ -269,7 +282,7 @@ def apply(path):
             s = s.replace(a, b)
     s = add_phrase(s)
     s = s.replace('</body>', '<!-- simple -->\n</body>', 1)
-    s = add_seo(add_fold(add_title_art(add_visits(s, name), name)), name)
+    s = add_policy_links(add_seo(add_fold(add_title_art(add_visits(s, name), name)), name))
     open(path, 'w', encoding='utf-8').write(s)
     return True
 if __name__ == '__main__':
