@@ -139,3 +139,4 @@ python3 -I data/build_pet.py .
 - data/simple.py の add_seo が、各ページにパンくず（BreadcrumbList）と twitter:card を足し、WebPage の情報がないページには WebPage（dateModified つき）を足す。ビルダーが apply を呼べば自動で入る。
 - ページを足したり日付が変わったりしたら `python3 -I data/build_sitemap.py .` で sitemap.xml を作り直す（lastmod はページの更新日）。llms.txt にも1行足す。
 - robots.txt は検索とAIのクローラーを全部許可。名前や個人情報はメタ情報にも入れない。
+- 診断（shindan.html）は、結果が出たとき shindan_result、ページへのリンクを押したとき shindan_go を GA に送る。送るのは方向のID（例 oshieru）だけで、答えは送らない。

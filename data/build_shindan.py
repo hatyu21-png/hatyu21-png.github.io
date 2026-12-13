@@ -176,12 +176,13 @@ function show(){var sc={},why={};DATA.d.forEach(function(d){sc[d.id]=0;why[d.id]
  ans.forEach(function(k,qi){var o=DATA.q[qi].o[k];for(var id in o.p){sc[id]+=o.p[id];if(o.p[id]>0&&o.w&&why[id].indexOf(o.w)<0)why[id].push(o.w)}});
  var order=DATA.d.map(function(d,i){return [d,i]}).sort(function(a,b){return sc[b[0].id]-sc[a[0].id]||a[1]-b[1]}).map(function(x){return x[0]});
  var top=order.filter(function(d){return sc[d.id]>0}).slice(0,3);if(top.length<2)top=order.slice(0,2);
+ if(window.gtag)gtag('event','shindan_result',{direction:top[0].id});
  box.innerHTML='';var r=el('div','sd-res');
  r.appendChild(el('h2',null,'あなたに向いていそうな方向'));
  r.appendChild(el('p','sd-warn','これは目安です。向いているかどうかも、収入も約束するものではありません。気になったものを、小さく試して確かめてください。'));
  top.forEach(function(d,n){var c=el('div','sd-card');c.appendChild(el('span','rank',(n+1)+'つ目'));c.appendChild(el('h3',null,d.name));
   var w=el('p','why');w.appendChild(el('b',null,'向いていそうな理由'));var t=d.fit;if(why[d.id].length)t='あなたの答え（'+why[d.id].slice(0,3).join('、')+'）から選びました。'+t;w.appendChild(document.createTextNode(t));c.appendChild(w);
-  var a=link(d.page,'このページが向いています','sd-go');a.appendChild(el('small',null,d.label));c.appendChild(a);
+  var a=link(d.page,'このページが向いています','sd-go');a.addEventListener('click',function(){if(window.gtag)gtag('event','shindan_go',{direction:d.id})});a.appendChild(el('small',null,d.label));c.appendChild(a);
   var s=el('p','step');s.appendChild(el('b',null,'最初の小さな一歩'));s.appendChild(document.createTextNode(d.step));c.appendChild(s);
   if(d.note)c.appendChild(el('p','note',d.note));
   if(d.more&&d.more.length){var m=el('p','more');m.appendChild(document.createTextNode('あわせて：'));d.more.forEach(function(x,j){if(j)m.appendChild(document.createTextNode('、'));m.appendChild(link(x[0],x[1]))});c.appendChild(m)}
