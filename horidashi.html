@@ -381,7 +381,7 @@ details.ask[open]>summary::before{transform:rotate(90deg)}
 .loop li::before{content:counter(lp);position:absolute;left:0;top:6px;width:24px;height:24px;background:#1b2a4a;color:#ffd23f;text-align:center;line-height:24px}
 .loop li:not(:last-child)::after{content:"▼";display:block;color:#2e7a34;font-size:12px;margin-top:4px}
 .loop li:last-child::after{content:" ↺";color:#2e7a34}
-
+/* PHRASE: break Japanese headings between phrases */h1,h2,h3,summary{word-break:auto-phrase}
 .picks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:12px}
 .pick{background:var(--paper);border:2px solid var(--panel);border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:6px}
 .pick .tag{align-self:flex-start}
@@ -392,7 +392,7 @@ details.ask[open]>summary::before{transform:rotate(90deg)}
 .pol{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
 .pol ul{margin:8px 0 0;padding-left:1.2em}
 @media(max-width:720px){.picks,.pol{grid-template-columns:minmax(0,1fr)}}
-/* PHRASE: break Japanese headings between phrases */h1,h2,h3,summary{word-break:auto-phrase}
+
 /* FOLD: titles only, tap to open */
 nav[aria-label="ページ内の目次"]{display:none}
 main>section.band{padding-top:0;padding-bottom:0;border-top:1px solid var(--rule)}

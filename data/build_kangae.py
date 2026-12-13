@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build kangae.html (ゆうの考え). Opinions and experience of the site's maker, kept apart from sourced facts.
+"""Build kangae.html (運営者の考え). Opinions and experience of the site's maker, kept apart from sourced facts.
 Usage: python3 -I data/build_kangae.py SITE_DIR
 Each entry is the maker's own view, labeled as such. Facts that sit beside a view carry their source.
 No ads or affiliate links on this page, ever. Name no individual people, channels or companies.
@@ -103,12 +103,12 @@ E = [
    '人は、いつか必ず死ぬと分かっていても、必死に生きようとし、安定を求めます。私は、そこでもう本能に生かされているのだと思います。',
    '副業をしたい、お金を稼ぎたい、会社を辞めたい、結婚したい、子どもが欲しい。どれも、基本は本能にしたがって動いているのだと考えています。自由があるのは、そのうちのほんの一握りです。',
    'それなのに、「人生を自由に楽しもう」という言葉だけが、ひとり歩きしているように見えます。そして、その「楽しむ」という言葉を盾にして、講座や商品にお金を払わせる仕組みがあると思います。「億万長者になれる」という夢に人が引きつけられるのと、同じ仕組みだと考えています。'],
-   '人がみんな持っている欲求と、「億万長者」の夢の話は<a href="yokkyu.html#yuu">「人の欲求のまとめ」</a>にあります。気持ちと理性の引っぱり合いについては、このページの14にも書いています。'),
+   '人がみんな持っている欲求と、「億万長者」の夢の話は<a href="yokkyu.html#iken">「人の欲求のまとめ」</a>にあります。気持ちと理性の引っぱり合いについては、このページの14にも書いています。'),
  entry(17, '夢や不安が集まる所には、お金も集まると思う', [
    '神社があるということは、人にとって夢を見ることがとても大事なのだと思います。「億万長者になりたい」という夢も、ある意味でみんながすがる神様のようなものだと感じています。',
    '人の夢や願いが集まる所には、お金も集まります。神社も、宝くじも、「すぐ稼げる」とあおる商売も、その点では形が似ていると私は思います。夢の大元にお金が集まる仕組みは、どこでも同じだと考えています。',
    'ただ、違いもあると思っています。神社は、長いあいだ人の心のよりどころとして続いてきた場所です。あおる商売は、夢そのものを売っていて、長くは続かないことが多いように私は感じています。信じている人や、お参りする気持ちを否定するつもりはありません。'],
-   'みんなが持っている欲求や「億万長者」の夢、宝くじの研究は<a href="yokkyu.html#yuu">「人の欲求のまとめ」</a>にあります。「楽しむ」という言葉でお金を払わせる仕組みについては、このページの16にも書いています。'),
+   'みんなが持っている欲求や「億万長者」の夢、宝くじの研究は<a href="yokkyu.html#iken">「人の欲求のまとめ」</a>にあります。「楽しむ」という言葉でお金を払わせる仕組みについては、このページの16にも書いています。'),
 ]
 items = ''.join(E)
 page = f'''<!DOCTYPE html>
@@ -116,16 +116,16 @@ page = f'''<!DOCTYPE html>
 <head>
 {GA}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ゆうの考え｜はじめて副業ナビ</title>
-<meta name="description" content="はじめて副業ナビの作り手「ゆう」の考えと体験。ひとりの意見で、確かめた事実ではありません。事実と出典は、意見とは分けて書いています。">
+<title>運営者の考え｜はじめて副業ナビ</title>
+<meta name="description" content="はじめて副業ナビの運営者の考えと体験。ひとりの意見で、確かめた事実ではありません。事実と出典は、意見とは分けて書いています。">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://hatyu21-png.github.io/kangae.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:site_name" content="はじめて副業ナビ">
-<meta property="og:title" content="ゆうの考え">
+<meta property="og:title" content="運営者の考え">
 <meta property="og:url" content="https://hatyu21-png.github.io/kangae.html">
-<meta property="og:description" content="作り手の考えと体験。ひとりの意見で、確かめた事実ではありません。">
+<meta property="og:description" content="運営者の考えと体験。ひとりの意見で、確かめた事実ではありません。">
 <meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
@@ -136,14 +136,14 @@ page = f'''<!DOCTYPE html>
 {sprite}
 <header class="band"><div class="wrap">
 <a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>
-<h1>ゆうの考え</h1>
-<p class="lede">このサイトの作り手「ゆう」が、思っていることをそのまま書くページです。</p>
+<h1>運営者の考え</h1>
+<p class="lede">このサイトの運営者が、思っていることをそのまま書くページです。</p>
 <p class="meta">最終確認 {CHECKED} ・ 特定の人や会社を指すものではありません</p>
 </div></header>
 <nav aria-label="ページ内の目次"><div class="in"><a href="./">トップへ</a><a href="annai.html#mamoru">お金を守る</a><a href="nagare.html">お金の流れ</a></div></nav>
 <main>
 <section class="band sec" id="kangae"><div class="wrap">
-<h2>作り手の考えと体験</h2>
+<h2>運営者の考えと体験</h2>
 <div class="kangae-note"><b>このページについて</b><br>ここに書くのは、ひとりの考えと体験です。確かめた事実ではありません。事実として確かめたことは「確かめた事実」の箱に出典つきで分けて書き、くわしくは<a href="nagare.html">お金の流れ</a>と<a href="annai.html#mamoru">お金を守る</a>にあります。特定の商品をすすめたり、投資を否定したりするものではありません。</div>
 <p class="intro">下の題目を押すと、中身が開きます。</p>
 <div class="asks">

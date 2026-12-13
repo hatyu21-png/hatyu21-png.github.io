@@ -56,7 +56,7 @@ style += '''
 .pc h3{margin-top:0}
 .why{margin:0 0 12px;padding:10px 12px;border-left:4px solid var(--slate);background:var(--panel)}
 .why b{display:block;margin-bottom:4px}
-.yuu{margin:0 0 12px;padding:10px 12px;border:2px dashed var(--slate);border-radius:8px}
+.iken{margin:0 0 12px;padding:10px 12px;border:2px dashed var(--slate);border-radius:8px}
 .src{font-size:15px;margin:6px 0 14px}
 .title-row{display:flex;align-items:center;gap:16px}
 .title-row h1{margin:0}
@@ -162,7 +162,7 @@ SECS = [
   '<li><b>社会保険</b>：日本年金機構、勤め先の担当。</li><li><b>会社のルール</b>：勤め先の就業規則。</li>'
   '<li><b>むずかしい場合</b>：税理士。</li></ul>'
   '<p>このページは、特定の商品やサービスをすすめるものではありません。</p>'),
- sec('yuu', 'ゆうの考え（ひとりの意見）', '<div class="yuu"><p>このサイトの作り手は、年金や長生きへの不安から、投資や副業へと人が向かう流れについて考えています。その考えは<a href="kangae.html">「ゆうの考え」</a>の1「「2000万円足りない」とNISAは、投資へ向かわせる仕組みだと思う」にあります。</p><p>これは作り手ひとりの意見です。このページの事実の説明とは分けています。</p></div>'),
+ sec('iken', '運営者の考え（ひとりの意見）', '<div class="iken"><p>このサイトの運営者は、年金や長生きへの不安から、投資や副業へと人が向かう流れについて考えています。その考えは<a href="kangae.html">「運営者の考え」</a>の1「「2000万円足りない」とNISAは、投資へ向かわせる仕組みだと思う」にあります。</p><p>これは運営者ひとりの意見です。このページの事実の説明とは分けています。</p></div>'),
  sec('shutten', '出典', '<p class="point">このページの説明は、次の公的な機関のページを読んで書きました（' + CHECKED + '確認）。</p><ul>' + ''.join(f'<li>{a(u, t)}</li>' for u, t in S.values()) + '</ul>'),
 ]
 

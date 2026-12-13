@@ -99,7 +99,7 @@ ld = json.dumps([
 faq = ''.join(f'<div class="item faq"><h3>{html.escape(q)}</h3><p>{html.escape(t)}</p></div>' for q, t in QA)
 GA = re.search(r'<!-- Google tag \(gtag\.js\) -->[\s\S]*?</script>\s*<script>[\s\S]*?</script>\n', idx)
 GA = GA.group(0) if GA else ''
-# 損の計算機（ゆうさんの依頼、2026-12-13）。ブラウザの中だけで計算し、何も送らない。
+# 損の計算機（運営者の依頼、2026-12-13）。ブラウザの中だけで計算し、何も送らない。
 CALC = r'''<section class="band sec" id="keisan"><div class="wrap">
 <h2>損の計算機：1か月、1年でどれだけ減るか</h2>
 <p class="point">元手と回数を入れると、1か月、3か月、半年、1年で、お金が平均でどれだけ減るかを棒で見られます。</p>
@@ -274,7 +274,7 @@ page = f'''<!DOCTYPE html>
 <p class="asknote">「感情を抑える」「自分のルールを守る」「なくなってもよいお金で」という助言は、それ自体はまちがいではありません。ただ、損の痛みは同じ額の得の約2.25倍と見積もられ、値下がりしたものほど持ち続けやすい傾向も見つかっています（8を参照）。厚生労働省の依存症の資料も、「負けたお金はギャンブルで取り返そう」という考え方を、依存が進むときにあらわれる考え方のゆがみとして挙げています。分かっていても、守るのはむずかしいことがあります。</p>
 <p class="asknote">続け方の情報は多くても、「いったんやめる」という選択肢は目立ちにくいと、このサイトは考えています。</p>
 <p class="asknote">大きな損や借金で頭がいっぱいになると、とてもつらい気持ちになり、落ち着いて考えられなくなることがあります。そんなときこそ、ひとりで抱えずに、だれかに話してください。借金は法テラスに相談でき、依存症も治療と支援で回復できると厚生労働省はしています。</p><div class="askwin" style="margin-bottom:10px"><p class="asklabel">▶ つらいときの相談先</p><ul style="margin:0;padding-left:1.3em"><li>こころの健康相談統一ダイヤル：0570-064-556（受付の曜日と時間は都道府県によってちがいます）</li><li>いのちの電話：0120-783-556（無料、毎日16時から21時）</li><li>借金の相談：法テラス・サポートダイヤル 0570-078374（平日9時から21時、土曜9時から17時）</li><li>お金の契約のトラブル：消費者ホットライン 188</li><li>依存症の相談先：<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000070789.html" target="_blank" rel="noopener">厚生労働省の依存症対策のページ</a></li></ul></div><div class="askwin" style="margin-bottom:10px"><p class="asklabel">▶ 気をつけること</p><p class="askq">損をしたら、続け方を調べる前に、まず取引を止める。やめる・休むも立派な選択肢として考え、ひとりで決めずに家族や188、<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000070789.html" target="_blank" rel="noopener">厚生労働省の依存症対策のページ</a>にある相談先に話す。</p></div><p class="src" style="margin:0 14px 14px">出典：<a href="https://izonsho.mhlw.go.jp/pdf/leaf_gbl.pdf" target="_blank" rel="noopener">厚生労働省 依存症の啓発資料「ギャンブル等依存症」</a>、<a href="https://www.mhlw.go.jp/mamorouyokokoro/soudan/tel/index.html" target="_blank" rel="noopener">厚生労働省「まもろうよ こころ」電話相談</a>、<a href="https://www.fsa.go.jp/policy/kashikin/poster2026.pdf" target="_blank" rel="noopener">金融庁 多重債務の相談ポスター（2026年）</a>、<a href="https://www.kantei.go.jp/jp/singi/gambletou_izonsho/setsumeikai/dai2/siryou5.pdf" target="_blank" rel="noopener">厚生労働省「ギャンブル等依存症に係る行政施策について」</a>。この項目の数字は8と同じ出典です</p></details>
-<details class="ask"><summary>13. 体験談：「いつか勝てる」と信じて続けていたころ</summary><p class="asknote" style="margin-top:0">このサイトの作り手が、自分で為替の証拠金取引をしていたころの体験です。ひとりの体験なので、すべての人に当てはまるわけではありません。</p>
+<details class="ask"><summary>13. 体験談：「いつか勝てる」と信じて続けていたころ</summary><p class="asknote" style="margin-top:0">このサイトの運営者が、自分で為替の証拠金取引をしていたころの体験です。ひとりの体験なので、すべての人に当てはまるわけではありません。</p>
 <p class="asknote">はじめは、「経験を積めばいつか勝てるようになる。勝てるようになれば、将来の安定にも、老後のお金にもつながる」と本気で考えていました。「多くの人は負けるけれど、一部の人は勝てるようになる」という話を聞いていたので、今の負けは、勝てる側に入るために必要な経験だと思っていました。</p>
 <p class="asknote">ところが途中から、取引すること自体が楽しみになっていきました。脳が取引を求めているような感じで、最初の「お金を増やす」という目的は、いつのまにか消えていました。</p>
 <p class="asknote">続けている間は、「自分はほかの人とはちがう経験を積んでいる。この経験は自分だけのもので、将来きっと役に立つ」と本気で思っていました。そう信じているからこそ、なおさらやめにくくなります。落ち着いてまわりを見れば、どんどん深みにはまっていると分かるはずなのに、そのことにすら気づけなくなっていきました。</p>

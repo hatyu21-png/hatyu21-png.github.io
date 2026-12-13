@@ -95,9 +95,9 @@ G.append(item(5, '数えられなかったこと',
   'ネットの記事が「増やす」と「守る」のどちらに多いかを数えた、確かな数字は見つけられませんでした。',
   '<p class="asknote">検索の「約◯件」という数は推計なので、このページでは使っていません。図書館の目録で本の題名を数えることも試しましたが、今回はできませんでした。確かな数え方が見つかったら、方法と日付をつけて足します。</p>'))
 
-YUU = '''<div class="kangae-note"><b>ここからは、作り手ひとりの考えです</b><br>上の数字とはちがい、確かめた事実ではありません。特定の人や会社を指すものではありません。</div>
+YUU = '''<div class="kangae-note"><b>ここからは、運営者ひとりの考えです</b><br>上の数字とはちがい、確かめた事実ではありません。特定の人や会社を指すものではありません。</div>
 <p class="asknote" style="margin-top:0">今のネットは、人の心の弱さにつけこむ情報が多いと思います。お金の話は「増やす」ばかりが目立って、「守る」知識は見つけにくい。そういうネットの情報のあり方を、なくしていきたいと思っています。</p>
-<p class="asknote">だからこのサイトは、増やす話より先に、お金を守る知識に目を向けます。ほかの考えは<a href="kangae.html">ゆうの考え</a>にまとめています。</p>'''
+<p class="asknote">だからこのサイトは、増やす話より先に、お金を守る知識に目を向けます。ほかの考えは<a href="kangae.html">運営者の考え</a>にまとめています。</p>'''
 
 LINKS = '''<ul class="kb-links">
 <li><a href="annai.html#mamoru">お金を守る知識</a>：公的な出典つきの7つの題目</li>
@@ -122,7 +122,7 @@ ld = json.dumps([
  {"@context": "https://schema.org", "@type": "WebPage", "name": "情報のかたより", "url": "https://hatyu21-png.github.io/katayori.html",
   "inLanguage": "ja", "dateModified": CHECKED_ISO,
   "isPartOf": {"@type": "WebSite", "name": "はじめて副業ナビ", "url": "https://hatyu21-png.github.io/"},
-  "description": "ネットのお金の情報や画面の作りが、どれくらいかたよっているかを、公的な数字と出典つきのグラフで見せるページ。作り手の考えは、事実と分けて書いています。"},
+  "description": "ネットのお金の情報や画面の作りが、どれくらいかたよっているかを、公的な数字と出典つきのグラフで見せるページ。運営者の考えは、事実と分けて書いています。"},
  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
    {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": t}} for q, t in FAQ]}],
  ensure_ascii=False).replace('</', '<\\/')
@@ -134,7 +134,7 @@ page = f'''<!DOCTYPE html>
 {GA}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>情報のかたより：数字とグラフで見る｜はじめて副業ナビ</title>
-<meta name="description" content="ネットのお金の情報や画面の作りが、どれくらいかたよっているかを、公的な数字と出典つきのグラフで見せます。作り手の考えは、事実と分けて書いています。">
+<meta name="description" content="ネットのお金の情報や画面の作りが、どれくらいかたよっているかを、公的な数字と出典つきのグラフで見せます。運営者の考えは、事実と分けて書いています。">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://hatyu21-png.github.io/katayori.html">
 <meta property="og:type" content="article">
@@ -158,7 +158,7 @@ page = f'''<!DOCTYPE html>
 <p class="lede">お金の話は「増やす」に、ネットの画面は「買わせる」にかたよりがちです。出どころのある数字で、目で見えるようにしました。</p>
 <p class="meta">最終確認 {CHECKED} ・ 数字はすべて出典つき</p>
 </div></header>
-<nav aria-label="ページ内の目次"><div class="in"><a href="./">トップへ</a><a href="#graph">グラフ</a><a href="#yuu">ゆうの考え</a><a href="annai.html#mamoru">お金を守る</a></div></nav>
+<nav aria-label="ページ内の目次"><div class="in"><a href="./">トップへ</a><a href="#graph">グラフ</a><a href="#iken">運営者の考え</a><a href="annai.html#mamoru">お金を守る</a></div></nav>
 <main>
 <section class="band sec" id="graph"><div class="wrap">
 <h2>グラフで見るかたより</h2>
@@ -166,8 +166,8 @@ page = f'''<!DOCTYPE html>
 <div class="asks">
 {"".join(G)}</div>
 </div></section>
-<section class="band sec" id="yuu"><div class="wrap">
-<h2>ゆうの考え（ひとりの意見）</h2>
+<section class="band sec" id="iken"><div class="wrap">
+<h2>運営者の考え（ひとりの意見）</h2>
 {YUU}
 </div></section>
 <section class="band sec" id="links"><div class="wrap">

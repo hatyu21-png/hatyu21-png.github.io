@@ -376,7 +376,7 @@ details.ask[open]>summary::before{transform:rotate(90deg)}
 .loop li::before{content:counter(lp);position:absolute;left:0;top:6px;width:24px;height:24px;background:#1b2a4a;color:#ffd23f;text-align:center;line-height:24px}
 .loop li:not(:last-child)::after{content:"▼";display:block;color:#2e7a34;font-size:12px;margin-top:4px}
 .loop li:last-child::after{content:" ↺";color:#2e7a34}
-
+/* PHRASE: break Japanese headings between phrases */h1,h2,h3,summary{word-break:auto-phrase}
 .alerts{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:12px}
 .alerts li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;background:var(--paper);border:2px solid var(--coralsoft);border-radius:20px;padding:14px 16px}
 .alerts time{font-weight:800;font-family:"M PLUS Rounded 1c",sans-serif;white-space:nowrap;color:var(--red)}
@@ -393,7 +393,7 @@ details.ask[open]>summary::before{transform:rotate(90deg)}
 .lr.hot .t i{background:var(--red)}
 .lr .v{font-weight:700;white-space:nowrap}
 @media(max-width:720px){.stop{grid-template-columns:minmax(0,1fr)}.alerts li{grid-template-columns:minmax(0,1fr)}.alerts p{grid-column:1}}
-/* PHRASE: break Japanese headings between phrases */h1,h2,h3,summary{word-break:auto-phrase}
+
 /* FOLD: titles only, tap to open */
 nav[aria-label="ページ内の目次"]{display:none}
 main>section.band{padding-top:0;padding-bottom:0;border-top:1px solid var(--rule)}
