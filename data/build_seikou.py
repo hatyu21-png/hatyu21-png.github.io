@@ -49,6 +49,7 @@ style += '''
 .sk-tag{display:inline-block;font-size:14px;padding:1px 8px;border-radius:999px;background:var(--panel);margin-left:6px;vertical-align:middle}
 .sk-chart{margin:12px 0 6px;padding:12px 14px;border:2px solid var(--rule);border-radius:10px;background:var(--paper)}
 .sk-chart b.sk-title{display:block;margin-bottom:8px}
+.sk-row>span:first-child{white-space:nowrap}
 .sk-row{display:grid;grid-template-columns:7.5em 1fr auto;align-items:center;gap:8px;margin:6px 0}
 .sk-track{height:18px;background:var(--panel);border-radius:4px;overflow:hidden}
 .sk-fill{height:100%;background:var(--slate)}
@@ -79,7 +80,7 @@ def sec(sid, title, body):
     return f'<section class="band sec" id="{sid}"><div class="wrap">\n<h2>{title}</h2>\n{body}\n</div></section>\n'
 def bar(label, val, maxv=100, unit='%', cls=''):
     w = max(0.5, min(100, val / maxv * 100))
-    shown = f'{val:g}{unit}'
+    shown = f'{val:.1f}{unit}'
     return f'<div class="sk-row"><span>{label}</span><div class="sk-track"><div class="sk-fill {cls}" style="width:{w:.1f}%"></div></div><span class="sk-val">{shown}</span></div>'
 def pair(label, a_val, b_val, unit='%', maxv=100):
     return (f'<div class="sk-pair"><span>{label}</span>' + bar('続いている', a_val, maxv, unit) + bar('やめた', b_val, maxv, unit, 'sk-c') + '</div>')
@@ -145,8 +146,8 @@ SECS = [
   + src('denrell')),
 
  sec('umakuikanai', 'うまくいかなかった人の中身（データと匿名の話）', '<p class="point">うまくいかなかった人の名前は出しません。公的な調査の数字と、公的機関が名前を伏せて出した相談の例だけを載せます。</p>'
-  '<div class="sk-chart"><b class="sk-title">副業の月収（すべての副業の合計、副業をしている11,358人）</b>'
-  + bar('5万円未満', 41.2, 45, cls='sk-b') + bar('5〜10万円', 30.0, 45, cls='sk-b') + bar('10〜15万円', 13.2, 45, cls='sk-b') + bar('15〜20万円', 4.9, 45, cls='sk-b') + bar('20〜25万円', 3.9, 45, cls='sk-b') + bar('25万円以上', 6.9, 45, cls='sk-b') +
+  '<div class="sk-chart"><b class="sk-title">副業の月収（単位は円。すべての副業の合計、副業をしている11,358人）</b>'
+  + bar('5万未満', 41.2, 45, cls='sk-b') + bar('5〜10万', 30.0, 45, cls='sk-b') + bar('10〜15万', 13.2, 45, cls='sk-b') + bar('15〜20万', 4.9, 45, cls='sk-b') + bar('20〜25万', 3.9, 45, cls='sk-b') + bar('25万以上', 6.9, 45, cls='sk-b') +
   '<p class="sk-legend">真ん中の値は5万円、平均は約9.2万円です。平均は、少数の大きな収入に引っぱられて高く見えます。</p></div>'
   + src('jil') +
   '<p><b>やめた会社に多かったこと</b>：2016年に開業した企業を5年追った調査では、やめた企業は、その仕事の経験がない人の割合や、準備が「あまりできなかった」という割合が高めでした（下の「分かれ目」に図があります）。飲食・宿泊や小売の割合も高めでした。この調査は、やめた理由そのものは聞いていません。</p>'
