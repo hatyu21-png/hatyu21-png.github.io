@@ -105,7 +105,7 @@ LIST = ''.join(f'<li><b>{esc(d["name"])}</b>：{esc(d["fit"])} <a href="{d["page
 QLIST = ''.join(f'<li>{esc(t)}（{"／".join(esc(l) for l, _, _ in o)}）</li>' for t, o in Q)
 
 FAQ = [
- ('答えはどこかに送られますか？', '送られません。答えはこのページの中だけで使い、保存もしません。ページを閉じると消えます。このサイト全体の閲覧数の数え方は「このサイトについて」にあります。'),
+ ('答えはどこかに送られますか？', '送られません。答えはこのページの中だけで使い、保存もしません。ページを閉じると消えます。どの方向が出たかと、結果のリンクが押されたかの数だけ、アクセス解析で数えます。このサイト全体の閲覧数の数え方は「このサイトについて」にあります。'),
  ('診断の結果どおりにすれば、稼げますか？', 'いいえ。この診断は、向いていそうな方向の目安です。向いているかどうかも、収入も約束するものではありません。まず小さく試して、自分に合うか確かめてください。'),
  ('結果のリンクはどこに飛びますか？', 'このサイトの中のページだけです。外のサービスや商品をすすめることはしません。'),
 ]
@@ -165,7 +165,7 @@ function link(h,x,c){var a=el('a',c,x);a.href=h;return a}
 function focusTop(){if(document.activeElement&&document.activeElement.blur)document.activeElement.blur();var h=box.querySelector('h2,.sd-q');if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})}box.scrollIntoView({block:'start'})}
 function start(){box.innerHTML='';var p=el('p','sd-q','10の質問に、いちばん近いものを押して答えてください。1分ほどで終わります。');box.appendChild(p);
  var b=el('button','sd-start','診断をはじめる');b.type='button';b.onclick=function(){ans=[];cur=0;ask()};box.appendChild(b);
- box.appendChild(el('p','sd-safe','答えはこのページの中だけで使います。どこにも送らず、保存もしません。'))}
+ box.appendChild(el('p','sd-safe','答えはこのページの中だけで使います。どこにも送らず、保存もしません。どの方向が出たかの数だけ、アクセス解析（Googleアナリティクス）で数えます。'))}
 function ask(){var q=DATA.q[cur];box.innerHTML='';
  var bar=el('div','sd-bar');var i=el('i');i.style.width=(cur/DATA.q.length*100)+'%';bar.appendChild(i);box.appendChild(bar);
  box.appendChild(el('p','sd-count','質問 '+(cur+1)+' / '+DATA.q.length));
