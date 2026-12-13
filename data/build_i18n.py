@@ -26,6 +26,7 @@ LANG_CSS = ('/* I18N */.langs{display:flex;flex-wrap:wrap;justify-content:flex-e
             'html:lang(ko) body.rpg h1,html:lang(ko) body.rpg header .lede,html:lang(ko) .pin text'
             '{font-family:system-ui,"Noto Sans SC","Noto Sans KR","PingFang SC","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-weight:700}'
             'html:lang(hi) body.rpg h1,html:lang(hi) body.rpg header .lede,html:lang(hi) .pin text{font-family:system-ui,"Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",sans-serif;font-weight:700}'
+            'html:lang(hi) *{letter-spacing:0!important}'
             'html:not(:lang(ja)) body.rpg h1{letter-spacing:.02em;font-size:clamp(30px,7vw,56px)}'
             '.i18n-note{font-size:14px;color:#1b2a4a;text-align:center;margin:10px auto 0;max-width:40em}')
 # runs on the Japanese top page only: send first-time visitors whose browser is not Japanese to their language
