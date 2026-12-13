@@ -105,6 +105,11 @@ CALC = r'''<section class="band sec" id="keisan"><div class="wrap">
 <p class="point">元手と回数を入れると、1か月、3か月、半年、1年で、お金が平均でどれだけ減るかを棒で見られます。</p>
 <p class="intro">勝ち負けと手数料だけで考える、単純な計算のモデルです。勝つか負けるかは自分では決められないので、毎回五分五分（50%）と置きます。1回の勝ち額と負け額も自分では決められないので、毎回、元手の0%から2%のあいだ（平均で元手の1%）でランダムに決まる形で試算します。実際の取引の結果や、これからの値動きを示すものではありません。入れた数字はこのページの中だけで計算し、どこにも送りません。</p>
 <style>
+.kc-video{margin:12px 0}
+.kc-video video{display:block;width:100%;max-width:360px;border:3px solid var(--ink);background:#1b2a4a}
+.kc-video figcaption{margin:8px 0 4px;font-weight:600}
+.kc-points{margin:4px 0 0;padding-left:1.4em}
+.kc-points li{margin:4px 0}
 .calc{border:3px solid var(--ink);background:#fff;padding:16px;margin:12px 0}
 .calc .row{display:grid;grid-template-columns:1fr 150px;gap:8px;align-items:center;margin:8px 0}
 .calc label{font-weight:600}
@@ -131,6 +136,8 @@ CALC = r'''<section class="band sec" id="keisan"><div class="wrap">
 .calc .note{font-size:.9em;color:#445;margin-top:10px}
 @media (max-width:520px){.calc .row{grid-template-columns:1fr 120px}}
 </style>
+<figure class="kc-video"><video controls playsinline muted preload="none" poster="shikumi-poster.png"><source src="shikumi.mp4" type="video/mp4">動画を再生できないときは、下の計算機で確かめてください。</video><figcaption>動画で見る（33秒・音声なし）：勝ち負けも額も自分では決められないと、なぜ減っていくのか。ポイントは3つです。</figcaption>
+<ol class="kc-points"><li>勝つか負けるか、勝ち額と負け額は、自分では決められません。</li><li>そうなると勝ち負けは五分五分ですが、1回ごとに手数料がかかります。</li><li>回数が増えるほど、手数料の分だけ平均で減っていきます。1日5回、月20日で、1年に1,200回です。</li></ol></figure>
 <div class="calc" id="calcbox">
 <div class="row"><label for="c-cap">元手（はじめのお金）<small>円</small></label><input id="c-cap" type="number" inputmode="numeric" min="0" value="1000000"></div>
 <div class="row"><label for="c-d">1日に取引する回数<small>回</small></label><input id="c-d" type="number" inputmode="numeric" min="0" max="100" value="5"></div>
@@ -195,6 +202,12 @@ page = f'''<!DOCTYPE html>
 <meta property="og:site_name" content="はじめて副業ナビ">
 <meta property="og:title" content="稼げる話のお金の流れ">
 <meta property="og:url" content="https://hatyu21-png.github.io/nagare.html">
+<meta property="og:description" content="勝つか負けるかも、勝ち額も負け額も自分では決められない。すると1年で平均24万円減る計算に。数字を入れて確かめられる損の計算機つき。">
+<meta property="og:image" content="https://hatyu21-png.github.io/og-keisan.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="1年で平均24万円減る計算。1か月後98万円から1年後76万円まで、残るお金を棒で表した図">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffffff">
 <script type="application/ld+json">{ld}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
