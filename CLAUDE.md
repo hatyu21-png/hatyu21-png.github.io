@@ -142,3 +142,4 @@ python3 -I data/build_seikou.py .
 - ページを足したり日付が変わったりしたら `python3 -I data/build_sitemap.py .` で sitemap.xml を作り直す（lastmod はページの更新日）。llms.txt にも1行足す。
 - robots.txt は検索とAIのクローラーを全部許可。名前や個人情報はメタ情報にも入れない。
 - 診断（shindan.html）は、結果が出たとき shindan_result、ページへのリンクを押したとき shindan_go を GA に送る。送るのは方向のID（例 oshieru）だけで、答えは送らない。
+- ichiran.html（ページの一覧）は data/build_ichiran.py で作る。ページを足したら作り直す。トップの木の一番下「ほかのページ」から入る。
