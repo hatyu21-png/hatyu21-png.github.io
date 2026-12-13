@@ -129,6 +129,7 @@ page = f'''<!DOCTYPE html>
 <li><span class="n">3</span><div><b>元の投稿をまねしないこと</b>文章や画像は使わず、自分の言葉と形で作ります。</div></li>
 </ol>
 <p class="src">この3つは、このサイトが考えた目安です。作れば稼げる、というものではありません。</p>
+<p>みんなが持っている欲求と、それがどんな困りごとにつながるかは、<a href="yokkyu.html">「人の欲求のまとめ」</a>に出典つきで集めています。</p>
 </div></section>
 <section class="band sec" id="how"><div class="wrap">
 <h2>このページの集め方</h2>
