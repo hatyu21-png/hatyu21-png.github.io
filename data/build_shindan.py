@@ -133,7 +133,8 @@ CSS = '''
 .sd-q{font-size:clamp(20px,3vw,24px);font-weight:700;line-height:1.5;margin:6px 0 16px}
 .sd-opts{display:grid;gap:12px}
 .sd-opt{font:inherit;font-size:18px;font-weight:700;text-align:left;min-height:56px;padding:12px 18px;background:var(--paper);color:var(--ink);border:2px solid var(--ink);border-radius:14px;cursor:pointer}
-.sd-opt:hover,.sd-opt:focus-visible{background:var(--panel)}
+@media(hover:hover){.sd-opt:hover{background:var(--panel)}}
+.sd-opt:focus-visible{background:var(--panel)}
 .sd-opt:focus-visible{outline:3px solid var(--slate);outline-offset:2px}
 .sd-back{font:inherit;font-size:15px;background:none;border:0;color:var(--slate);text-decoration:underline;cursor:pointer;padding:12px 0;min-height:44px;margin-top:6px}
 .sd-start{font:inherit;font-size:19px;font-weight:700;min-height:56px;padding:12px 28px;background:var(--sun);color:#1b1b3a;border:2px solid var(--ink);border-radius:999px;cursor:pointer;margin-top:8px}
@@ -161,7 +162,7 @@ var box=document.getElementById('sd');if(!box)return;
 var ans=[],cur=0;
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function link(h,x,c){var a=el('a',c,x);a.href=h;return a}
-function focusTop(){var h=box.querySelector('h2,.sd-q');if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})}box.scrollIntoView({block:'start'})}
+function focusTop(){if(document.activeElement&&document.activeElement.blur)document.activeElement.blur();var h=box.querySelector('h2,.sd-q');if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})}box.scrollIntoView({block:'start'})}
 function start(){box.innerHTML='';var p=el('p','sd-q','10の質問に、いちばん近いものを押して答えてください。1分ほどで終わります。');box.appendChild(p);
  var b=el('button','sd-start','診断をはじめる');b.type='button';b.onclick=function(){ans=[];cur=0;ask()};box.appendChild(b);
  box.appendChild(el('p','sd-safe','答えはこのページの中だけで使います。どこにも送らず、保存もしません。'))}
