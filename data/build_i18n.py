@@ -23,9 +23,9 @@ LANG_CSS = ('/* I18N */.langs{display:flex;flex-wrap:wrap;justify-content:flex-e
             '.langs a{font-size:14px;line-height:1;padding:7px 10px;border:2px solid #1b2a4a;background:#fff;color:#1b2a4a;text-decoration:none;font-weight:700}'
             '.langs a[aria-current]{background:#1b2a4a;color:#fff}'
             'html:lang(zh-Hans) body.rpg h1,html:lang(zh-Hans) body.rpg header .lede,html:lang(zh-Hans) body.rpg .mapsvg .pin text,html:lang(zh-Hans) .sd-entry a,'
-            'html:lang(ko) body.rpg h1,html:lang(ko) body.rpg header .lede,html:lang(ko) body.rpg .mapsvg .pin text,html:lang(ko) .sd-entry a'
+            'html:lang(ko) body.rpg h1,html:lang(ko) body.rpg header .lede,html:lang(ko) body.rpg .mapsvg .pin text,html:lang(ko) .sd-entry a,html:lang(zh-Hans) .others h2,html:lang(ko) .others h2'
             '{font-family:system-ui,"Noto Sans SC","Noto Sans KR","PingFang SC","Apple SD Gothic Neo","Malgun Gothic",sans-serif!important;font-weight:700}'
-            'html:lang(hi) body.rpg h1,html:lang(hi) body.rpg header .lede,html:lang(hi) body.rpg .mapsvg .pin text,html:lang(hi) .sd-entry a{font-family:system-ui,"Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",sans-serif!important;font-weight:700}'
+            'html:lang(hi) body.rpg h1,html:lang(hi) body.rpg header .lede,html:lang(hi) body.rpg .mapsvg .pin text,html:lang(hi) .sd-entry a,html:lang(hi) .others h2{font-family:system-ui,"Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",sans-serif!important;font-weight:700}'
             'html:lang(hi) *{letter-spacing:0!important}'
             'html:not(:lang(ja)) body.rpg h1{letter-spacing:.02em;font-size:clamp(30px,7vw,56px)}'
             '.i18n-note{font-size:14px;color:#1b2a4a;text-align:center;margin:10px auto 0;max-width:40em}')
@@ -44,12 +44,13 @@ T = {
   'title': 'First Side-Job Navi | Side jobs in Japan and "make money with AI" scams, with sources',
   'desc': 'An information site for people who want to work steadily and honestly and choose a side job in Japan without getting scammed. Sources and dates for every figure.',
   'lede_b': '▶ Your side-job adventure starts here.',
-  'lede': 'First, learn how to protect your money. A place for people who want to work steadily and honestly to move forward one step at a time, without getting scammed.',
+  'lede': "A site for choosing and starting your first side job without getting scammed. First, learn how to protect your money.",
   'note': 'This site covers side jobs and rules in Japan. Most pages are in Japanese for now, and we are translating them step by step.',
   'quiz': '▶ Find side jobs that suit you (10 questions, in Japanese)',
-  'map': 'A map shaped like a big tree. Its branches, roots, trunk and fruit lead to the site\'s 15 sections. Below the ground are "What people want" and "Success & failure", and under those, a list of all pages.',
-  'pins': ['By type', 'By license', 'Hidden gems', 'First steps', 'Trouble log', 'Scam alert', 'About', 'Where to ask', 'App ideas', 'Protect money', 'Money flow', 'How society works', 'Opinions', 'What people want', 'Success & failure', 'All pages'],
-  'updated': 'Updated December 13, 2026', 'privacy': 'Privacy (Japanese)', 'disclaimer': 'Disclaimer (Japanese)',
+  'map': "A map shaped like a big tree. Its branches, roots and trunk lead to 11 side-job sections.",
+  'pins': ["By type", "By license", "Hidden gems", "First steps", "Side-job taxes", "Scam alert", "Trouble log", "Where to ask", "Success & failure", "Protect money", "Money flow"],
+  'others': ["More topics beyond side jobs", "Money and society", "People and daily life", "Other", "How society works", "Bias in information", "Selling and psychology", "The world now", "What people want", "Social ties and pressure", "Pets are family", "Opinions", "App ideas", "About this site", "All pages"],
+  'updated': "Updated December 15, 2026", 'privacy': 'Privacy (Japanese)', 'disclaimer': 'Disclaimer (Japanese)',
   'visits': 'Today <b class="vt">―</b> ・ Total since Dec 12 <b class="va">―</b>',
   'page_name': 'First Side-Job Navi: connecting people who want to start a side job with suitable sites and places to ask',
   'page_desc': 'The top page of First Side-Job Navi. From the big tree, go to guides on choosing side-job sites, spotting scams, daily trouble reports and public help desks in Japan.',
@@ -59,12 +60,13 @@ T = {
   'title': '副业入门导航｜日本的副业与“用AI赚钱”诈骗知识（附出处）',
   'desc': '为想踏实做事、不被骗地选择日本副业的人准备的信息网站。所有数字都附有出处和日期。',
   'lede_b': '▶ 副业之旅，从这里开始。',
-  'lede': '首先，学习守护钱财的知识。这里是为想踏实认真的人准备的地方，帮助你不被骗、一步一步向前走。',
+  'lede': "这是一个帮助你不被骗地选择并开始第一份副业的网站。首先，学习守护钱财的知识。",
   'note': '本站介绍日本的副业和相关规定。目前大部分页面仍是日文，我们会逐步翻译。',
   'quiz': '▶ 测一测适合你的副业（10题，日文）',
-  'map': '一棵大树形状的地图。树枝、树根、树干和果实连接着本站的15个入口。地面下有“人的需求汇总”和“成功与失败的故事”，再往下是全部页面的列表。',
-  'pins': ['按类型选', '按资格选', '宝藏网站', '开始之前', '烦恼报告', '小心诈骗', '关于本站', '咨询窗口', '应用点子', '守护钱财', '钱的流向', '社会的运作', '运营者的想法', '人的需求汇总', '成功与失败的故事', '其他页面'],
-  'updated': '2026年12月13日更新', 'privacy': '隐私（日文）', 'disclaimer': '免责声明（日文）',
+  'map': "一棵大树形状的地图。树枝、树根和树干连接着11个副业入口。",
+  'pins': ["按类型选", "按资格选", "宝藏网站", "开始之前", "副业的税", "小心诈骗", "烦恼报告", "咨询窗口", "成功与失败的故事", "守护钱财", "钱的流向"],
+  'others': ["副业以外收集的话题", "钱与社会", "人与生活", "其他", "社会的运作", "信息的偏向", "销售的机制与心理", "世界的现在", "人的需求汇总", "人际关系的束缚", "宠物是家人", "运营者的想法", "应用点子", "关于本站", "全部页面"],
+  'updated': "2026年12月15日更新", 'privacy': '隐私（日文）', 'disclaimer': '免责声明（日文）',
   'visits': '今天 <b class="vt">―</b> 人 ・ 自12月12日起累计 <b class="va">―</b> 人',
   'page_name': '副业入门导航：连接想开始副业的人与合适的网站和咨询窗口',
   'page_desc': '副业入门导航的首页。从大树的入口可以前往副业网站的选择方法、识别诈骗、每日烦恼报告、日本的公共咨询窗口等页面。',
@@ -74,12 +76,13 @@ T = {
   'title': '처음 부업 내비｜일본의 부업과 “AI로 돈 벌기” 사기에 대한 지식(출처 포함)',
   'desc': '성실하게 꾸준히 하고 싶은 사람이 속지 않고 일본에서 부업을 고르기 위한 정보 사이트입니다. 모든 숫자에 출처와 날짜를 달았습니다.',
   'lede_b': '▶ 여기서 부업 여행이 시작됩니다.',
-  'lede': '먼저 돈을 지키는 지식부터. 성실하게 꾸준히 하고 싶은 사람이 속지 않고 한 걸음씩 나아가기 위한 곳입니다.',
+  'lede': "처음 하는 부업을 속지 않고 골라서 시작하기 위한 사이트입니다. 먼저 돈을 지키는 지식부터.",
   'note': '이 사이트는 일본의 부업과 규칙을 다룹니다. 지금은 대부분의 페이지가 일본어이며, 차례로 번역하고 있습니다.',
   'quiz': '▶ 나에게 맞는 부업 알아보기 (10문항, 일본어)',
-  'map': '큰 나무 모양의 지도입니다. 가지, 뿌리, 줄기, 열매가 사이트의 15개 입구로 이어집니다. 땅 아래에는 “사람의 욕구 정리”와 “성공과 실패 이야기”, 그 아래에 전체 페이지 목록이 있습니다.',
-  'pins': ['유형으로 찾기', '자격으로 찾기', '숨은 사이트', '시작하기 전에', '고민 리포트', '사기 주의', '사이트 소개', '상담 창구', '앱 아이디어', '돈 지키기', '돈의 흐름', '세상의 구조', '운영자 생각', '사람의 욕구 정리', '성공과 실패 이야기', '다른 페이지'],
-  'updated': '2026년 12월 13일 업데이트', 'privacy': '개인정보(일본어)', 'disclaimer': '면책(일본어)',
+  'map': "큰 나무 모양의 지도입니다. 가지, 뿌리, 줄기가 부업에 관한 11개의 입구로 이어집니다.",
+  'pins': ["유형으로 찾기", "자격으로 찾기", "숨은 사이트", "시작하기 전에", "부업 세금", "사기 주의", "고민 리포트", "상담 창구", "성공과 실패 이야기", "돈 지키기", "돈의 흐름"],
+  'others': ["부업 말고도 모아 둔 이야기", "돈과 세상", "사람과 생활", "그 밖에", "세상의 구조", "정보의 쏠림", "팔리는 구조와 심리", "지금의 세계", "사람의 욕구 정리", "인간관계의 얽매임", "반려동물은 가족", "운영자 생각", "앱 아이디어", "사이트 소개", "전체 페이지"],
+  'updated': "2026년 12월 15일 업데이트", 'privacy': '개인정보(일본어)', 'disclaimer': '면책(일본어)',
   'visits': '오늘 <b class="vt">―</b>명 ・ 12월 12일부터 합계 <b class="va">―</b>명',
   'page_name': '처음 부업 내비: 부업을 시작하고 싶은 사람과 맞는 사이트, 상담 창구를 이어 주는 곳',
   'page_desc': '처음 부업 내비의 첫 페이지입니다. 큰 나무의 입구에서 부업 사이트 고르는 법, 사기 구별법, 매일의 고민 리포트, 일본의 공적 상담 창구 등으로 이동할 수 있습니다.',
@@ -89,12 +92,13 @@ T = {
   'title': 'Guía Primer Trabajo Extra | Trabajos extra en Japón y estafas de "gana dinero con IA", con fuentes',
   'desc': 'Sitio informativo para quienes quieren trabajar con constancia y honestidad y elegir un trabajo extra en Japón sin caer en estafas. Todas las cifras llevan fuente y fecha.',
   'lede_b': '▶ Aquí empieza tu aventura del trabajo extra.',
-  'lede': 'Primero, aprende a proteger tu dinero. Un lugar para quienes quieren avanzar paso a paso, con constancia y honestidad, sin caer en estafas.',
+  'lede': "Un sitio para elegir y empezar tu primer trabajo extra sin caer en estafas. Primero, aprende a proteger tu dinero.",
   'note': 'Este sitio trata sobre los trabajos extra y las reglas en Japón. Por ahora la mayoría de las páginas están en japonés y las estamos traduciendo poco a poco.',
   'quiz': '▶ Descubre qué trabajo extra te va (10 preguntas, en japonés)',
-  'map': 'Un mapa en forma de gran árbol. Sus ramas, raíces, tronco y frutos llevan a las 15 secciones del sitio. Bajo tierra están «Deseos humanos» y «Éxito y fracaso», y debajo, la lista de todas las páginas.',
-  'pins': ['Por tipo', 'Por titulación', 'Sitios ocultos', 'Antes de empezar', 'Problemas', 'Ojo: estafas', 'Acerca de', 'Dónde consultar', 'Ideas de apps', 'Proteger dinero', 'Flujo del dinero', 'Cómo va la sociedad', 'Opiniones', 'Deseos humanos', 'Éxito y fracaso', 'Todas las páginas'],
-  'updated': 'Actualizado el 13 de diciembre de 2026', 'privacy': 'Privacidad (en japonés)', 'disclaimer': 'Aviso legal (en japonés)',
+  'map': "Un mapa en forma de gran árbol. Sus ramas, raíces y tronco llevan a 11 secciones sobre trabajos extra.",
+  'pins': ["Por tipo", "Por titulación", "Sitios ocultos", "Antes de empezar", "Impuestos", "Ojo: estafas", "Problemas", "Dónde consultar", "Éxito y fracaso", "Proteger dinero", "Flujo del dinero"],
+  'others': ["Más temas, además del trabajo extra", "Dinero y sociedad", "Personas y vida diaria", "Otros", "Cómo va la sociedad", "Sesgos en la información", "Ventas y psicología", "El mundo hoy", "Deseos humanos", "Lazos y presiones sociales", "Las mascotas son familia", "Opiniones", "Ideas de apps", "Acerca del sitio", "Todas las páginas"],
+  'updated': "Actualizado el 15 de diciembre de 2026", 'privacy': 'Privacidad (en japonés)', 'disclaimer': 'Aviso legal (en japonés)',
   'visits': 'Hoy <b class="vt">―</b> ・ Total desde el 12 de dic. <b class="va">―</b>',
   'page_name': 'Guía Primer Trabajo Extra: conecta a quien quiere empezar un trabajo extra con sitios adecuados y lugares donde consultar',
   'page_desc': 'Portada de la Guía Primer Trabajo Extra. Desde el gran árbol puedes ir a guías para elegir sitios de trabajo extra, reconocer estafas, informes diarios de problemas y ventanillas públicas de consulta en Japón.',
@@ -104,12 +108,13 @@ T = {
   'title': 'Guia Primeiro Trabalho Extra | Trabalhos extras no Japão e golpes de "ganhe dinheiro com IA", com fontes',
   'desc': 'Site informativo para quem quer trabalhar com constância e honestidade e escolher um trabalho extra no Japão sem cair em golpes. Todos os números têm fonte e data.',
   'lede_b': '▶ Aqui começa a sua aventura no trabalho extra.',
-  'lede': 'Primeiro, aprenda a proteger o seu dinheiro. Um lugar para quem quer avançar passo a passo, com constância e honestidade, sem cair em golpes.',
+  'lede': "Um site para escolher e começar seu primeiro trabalho extra sem cair em golpes. Primeiro, aprenda a proteger seu dinheiro.",
   'note': 'Este site trata de trabalhos extras e regras no Japão. Por enquanto, a maioria das páginas está em japonês, e estamos traduzindo aos poucos.',
   'quiz': '▶ Descubra o trabalho extra ideal para você (10 perguntas, em japonês)',
-  'map': 'Um mapa em forma de grande árvore. Galhos, raízes, tronco e frutos levam às 15 seções do site. Abaixo do chão estão «Desejos humanos» e «Sucesso e fracasso» e, mais abaixo, a lista de todas as páginas.',
-  'pins': ['Por tipo', 'Por certificação', 'Sites escondidos', 'Antes de começar', 'Problemas', 'Cuidado: golpes', 'Sobre', 'Onde pedir ajuda', 'Ideias de apps', 'Proteger dinheiro', 'Fluxo do dinheiro', 'Como a sociedade funciona', 'Opiniões', 'Desejos humanos', 'Sucesso e fracasso', 'Todas as páginas'],
-  'updated': 'Atualizado em 13 de dezembro de 2026', 'privacy': 'Privacidade (em japonês)', 'disclaimer': 'Aviso legal (em japonês)',
+  'map': "Um mapa em forma de grande árvore. Galhos, raízes e tronco levam a 11 seções sobre trabalho extra.",
+  'pins': ["Por tipo", "Por certificação", "Sites escondidos", "Antes de começar", "Impostos", "Cuidado: golpes", "Problemas", "Onde pedir ajuda", "Sucesso e fracasso", "Proteger dinheiro", "Fluxo do dinheiro"],
+  'others': ["Outros temas além do trabalho extra", "Dinheiro e sociedade", "Pessoas e dia a dia", "Outros", "Como a sociedade funciona", "Viés na informação", "Vendas e psicologia", "O mundo hoje", "Desejos humanos", "Laços e pressões sociais", "Pets são família", "Opiniões", "Ideias de apps", "Sobre o site", "Todas as páginas"],
+  'updated': "Atualizado em 15 de dezembro de 2026", 'privacy': 'Privacidade (em japonês)', 'disclaimer': 'Aviso legal (em japonês)',
   'visits': 'Hoje <b class="vt">―</b> ・ Total desde 12 de dez. <b class="va">―</b>',
   'page_name': 'Guia Primeiro Trabalho Extra: liga quem quer começar um trabalho extra a sites adequados e a lugares onde pedir ajuda',
   'page_desc': 'Página inicial do Guia Primeiro Trabalho Extra. Da grande árvore, você chega a guias para escolher sites de trabalho extra, reconhecer golpes, relatórios diários de problemas e serviços públicos de atendimento no Japão.',
@@ -119,12 +124,13 @@ T = {
   'title': "Guide Premier Job d'Appoint | Jobs d'appoint au Japon et arnaques « gagner de l'argent avec l'IA », avec sources",
   'desc': "Site d'information pour celles et ceux qui veulent travailler avec sérieux et choisir un job d'appoint au Japon sans se faire arnaquer. Chaque chiffre a une source et une date.",
   'lede_b': "▶ Votre aventure du job d'appoint commence ici.",
-  'lede': "D'abord, apprenez à protéger votre argent. Un lieu pour avancer pas à pas, avec sérieux et honnêteté, sans se faire arnaquer.",
+  'lede': "Un site pour choisir et commencer votre premier job d'appoint sans vous faire arnaquer. D'abord, apprenez à protéger votre argent.",
   'note': "Ce site porte sur les jobs d'appoint et les règles au Japon. Pour l'instant, la plupart des pages sont en japonais, et nous les traduisons peu à peu.",
   'quiz': "▶ Trouvez le job d'appoint qui vous convient (10 questions, en japonais)",
-  'map': "Une carte en forme de grand arbre. Ses branches, racines, tronc et fruits mènent aux 15 rubriques du site. Sous terre se trouvent « Désirs humains » et « Succès et échecs », et plus bas, la liste de toutes les pages.",
-  'pins': ['Par type', 'Par diplôme', 'Sites méconnus', 'Avant de commencer', 'Problèmes', 'Gare aux arnaques', 'À propos', 'Où demander', "Idées d'apps", 'Protéger son argent', "Flux de l'argent", 'La société', 'Opinions', 'Désirs humains', 'Succès et échecs', 'Toutes les pages'],
-  'updated': 'Mis à jour le 13 décembre 2026', 'privacy': 'Confidentialité (en japonais)', 'disclaimer': 'Avertissement (en japonais)',
+  'map': "Une carte en forme de grand arbre. Ses branches, ses racines et son tronc mènent à 11 rubriques sur les jobs d'appoint.",
+  'pins': ["Par type", "Par diplôme", "Sites méconnus", "Avant de commencer", "Impôts", "Gare aux arnaques", "Problèmes", "Où demander", "Succès et échecs", "Protéger son argent", "Flux de l'argent"],
+  'others': ["D'autres sujets, au-delà du job d'appoint", "Argent et société", "Les gens et la vie quotidienne", "Autres", "Comment marche la société", "Les biais de l'information", "Vente et psychologie", "Le monde aujourd'hui", "Désirs humains", "Liens et pressions sociales", "Les animaux, c'est la famille", "Opinions", "Idées d'apps", "À propos du site", "Toutes les pages"],
+  'updated': "Mis à jour le 15 décembre 2026", 'privacy': 'Confidentialité (en japonais)', 'disclaimer': 'Avertissement (en japonais)',
   'visits': 'Aujourd\'hui <b class="vt">―</b> ・ Total depuis le 12 déc. <b class="va">―</b>',
   'page_name': "Guide Premier Job d'Appoint : relier les personnes qui veulent commencer un job d'appoint à des sites adaptés et à des lieux où demander conseil",
   'page_desc': "Page d'accueil du Guide Premier Job d'Appoint. Depuis le grand arbre, accédez aux guides pour choisir un site de jobs d'appoint, repérer les arnaques, aux rapports quotidiens de problèmes et aux services publics de conseil au Japon.",
@@ -134,12 +140,13 @@ T = {
   'title': 'पहली साइड जॉब गाइड | जापान में साइड जॉब और "AI से पैसा कमाओ" ठगी की जानकारी, स्रोतों के साथ',
   'desc': 'उन लोगों के लिए जानकारी की साइट जो ईमानदारी और लगन से काम करना चाहते हैं और बिना ठगे जापान में साइड जॉब चुनना चाहते हैं। हर आँकड़े के साथ स्रोत और तारीख दी गई है।',
   'lede_b': '▶ आपकी साइड जॉब की यात्रा यहीं से शुरू होती है।',
-  'lede': 'सबसे पहले, अपने पैसे की सुरक्षा का ज्ञान। यह उन लोगों की जगह है जो ईमानदारी और लगन से, बिना ठगे, एक-एक कदम आगे बढ़ना चाहते हैं।',
+  'lede': "बिना ठगे अपनी पहली साइड जॉब चुनने और शुरू करने के लिए एक साइट। सबसे पहले, अपने पैसे बचाने का ज्ञान।",
   'note': 'यह साइट जापान की साइड जॉब और नियमों के बारे में है। अभी ज़्यादातर पेज जापानी में हैं, और हम उनका धीरे-धीरे अनुवाद कर रहे हैं।',
   'quiz': '▶ जानें कौन सी साइड जॉब आपके लिए सही है (10 सवाल, जापानी में)',
-  'map': 'एक बड़े पेड़ के आकार का नक्शा। उसकी शाखाएँ, जड़ें, तना और फल साइट के 15 हिस्सों तक ले जाते हैं। ज़मीन के नीचे "इंसान की इच्छाएँ" और "सफलता और असफलता" हैं, और उनके नीचे सभी पेजों की सूची है।',
-  'pins': ['प्रकार से', 'योग्यता से', 'छिपी साइटें', 'शुरू करने से पहले', 'परेशानियाँ', 'ठगी से सावधान', 'साइट के बारे में', 'कहाँ पूछें', 'ऐप के आइडिया', 'पैसे की सुरक्षा', 'पैसे का प्रवाह', 'समाज कैसे चलता है', 'संचालक के विचार', 'इंसान की इच्छाएँ', 'सफलता और असफलता', 'सभी पेज'],
-  'updated': '13 दिसंबर 2026 को अपडेट किया गया', 'privacy': 'गोपनीयता (जापानी में)', 'disclaimer': 'अस्वीकरण (जापानी में)',
+  'map': "बड़े पेड़ के आकार का नक्शा। इसकी शाखाएँ, जड़ें और तना साइड जॉब के 11 हिस्सों तक ले जाते हैं।",
+  'pins': ["प्रकार से", "योग्यता से", "छिपी साइटें", "शुरू करने से पहले", "साइड जॉब टैक्स", "ठगी से सावधान", "परेशानियाँ", "कहाँ पूछें", "सफलता और असफलता", "पैसे की सुरक्षा", "पैसे का प्रवाह"],
+  'others': ["साइड जॉब के अलावा और विषय", "पैसा और समाज", "लोग और रोज़मर्रा", "और", "समाज कैसे चलता है", "जानकारी का झुकाव", "बिक्री और मनोविज्ञान", "आज की दुनिया", "इंसान की इच्छाएँ", "रिश्तों का दबाव", "पालतू जानवर परिवार हैं", "संचालक के विचार", "ऐप के आइडिया", "साइट के बारे में", "सभी पेज"],
+  'updated': "15 दिसंबर 2026 को अपडेट किया गया", 'privacy': 'गोपनीयता (जापानी में)', 'disclaimer': 'अस्वीकरण (जापानी में)',
   'visits': 'आज <b class="vt">―</b> ・ 12 दिसंबर से कुल <b class="va">―</b>',
   'page_name': 'पहली साइड जॉब गाइड: साइड जॉब शुरू करने वालों को सही साइटों और सलाह की जगहों से जोड़ना',
   'page_desc': 'पहली साइड जॉब गाइड का मुख्य पेज। बड़े पेड़ से आप साइड जॉब साइट चुनने, ठगी पहचानने, रोज़ की परेशानियों की रिपोर्ट और जापान में सरकारी सलाह केंद्रों के पेजों पर जा सकते हैं।',
@@ -169,7 +176,8 @@ open(ja_path, 'w', encoding='utf-8').write(ja)
 
 JA = {
  'name': 'はじめて副業ナビ',
- 'lede': '<p class="lede"><b>▶ ここから、副業の旅がはじまる。</b>まずは、お金を守る知識から。まじめにコツコツやりたい人が、だまされずに一歩ずつ進むための場所です。</p>',
+ 'lede': '<p class="lede"><b>▶ ここから、副業の旅がはじまる。</b>はじめての副業を、だまされずに選んで始めるためのサイトです。まずは、お金を守る知識から。</p>',
+ 'others': ['副業のほかに集めている話','お金と世の中','人と暮らし','そのほか','世の中のしくみ','情報のかたより','売れる仕組みと心理','世界のいま','人の欲求のまとめ','人間関係のしがらみ','ペットは家族','運営者の考え','アプリのアイデア','サイトについて','全ページの一覧'],
  'quiz': '▶ 向いている副業を しらべる（10問）',
  'visits': '今日 <b class="vt">―</b>人 ・ 12月12日からの合計 <b class="va">―</b>人',
 }
@@ -188,7 +196,7 @@ for code, tag, label, path in LANGS[1:]:
     head = re.sub(r'<meta property="og:locale" content="[^"]*">', '', head)
     head = head.replace('<link rel="canonical" href="https://hatyu21-png.github.io/">', f'<link rel="canonical" href="{BASE}{path}">', 1)
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": t['name'], "alternateName": JA['name'], "url": BASE, "inLanguage": tag, "description": t['desc']},
-          {"@context": "https://schema.org", "@type": "WebPage", "name": t['page_name'], "url": BASE + path, "inLanguage": tag, "datePublished": "2026-12-13", "dateModified": "2026-12-13", "description": t['page_desc'], "isPartOf": {"@type": "WebSite", "url": BASE}}]
+          {"@context": "https://schema.org", "@type": "WebPage", "name": t['page_name'], "url": BASE + path, "inLanguage": tag, "datePublished": "2026-12-13", "dateModified": "2026-12-15", "description": t['page_desc'], "isPartOf": {"@type": "WebSite", "url": BASE}}]
     head = re.sub(r'<script type="application/ld\+json"[^>]*>[\s\S]*?</script>', '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>', head, count=1)
     # body text
     body = body.replace(switcher('ja'), switcher(code), 1)
@@ -198,7 +206,7 @@ for code, tag, label, path in LANGS[1:]:
     body = body.replace(JA['quiz'], t['quiz'], 1)
     body = re.sub(r'<title id="maptitle">[\s\S]*?</title>', f'<title id="maptitle">{t["map"]}</title>', body, count=1)
     pins = list(re.finditer(r'(<rect x="\d+" y="\d+" width="(\d+)" height="\d+"/>)<text ([^>]*)>([^<]*)</text>', body))
-    assert len(pins) == len(t['pins']) == 16, len(pins)
+    assert len(pins) == len(t['pins']) == 11, len(pins)
     out, last = [], 0
     for m, lab in zip(pins, t['pins']):
         attrs = m.group(3)
@@ -212,6 +220,14 @@ for code, tag, label, path in LANGS[1:]:
                   lambda m: f'{m.group(1)}{t["name"]} ・ {t["updated"]} ・ <a href="privacy.html" hreflang="ja">{t["privacy"]}</a> ・ <a href="menseki.html" hreflang="ja">{t["disclaimer"]}</a>', body, count=1)
     assert t['updated'] in body
     body = body.replace(JA['visits'], t['visits'], 1)
+    ob = body.split('<!-- OTHERS -->', 1)[1].split('<!-- /OTHERS -->', 1)[0]
+    nb = ob.replace(f'>{JA["others"][0]}</h2>', f'>{t["others"][0]}</h2>', 1)
+    for k in (1, 2, 3):
+        nb = nb.replace(f'<h3>{JA["others"][k]}</h3>', f'<h3>{t["others"][k]}</h3>', 1)
+    for k in range(4, len(JA['others'])):
+        assert f'>{JA["others"][k]}</a>' in nb, JA['others'][k]
+        nb = nb.replace(f'>{JA["others"][k]}</a>', f' hreflang="ja">{t["others"][k]}</a>', 1)
+    body = body.replace(ob, nb, 1)
     s = head + '</head>' + body
     # relative links point to the Japanese pages one level up
     s = re.sub(r'((?:href|src)=")(?!https?:|#|/|\.\./|data:|mailto:|tel:)([^"]+")', r'\1../\2', s)
