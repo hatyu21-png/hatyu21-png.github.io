@@ -11,7 +11,7 @@ style = re.search(r'<style>([\s\S]*?)</style>', idx).group(1)
 sprite = re.search(r'<svg width="0" height="0"[\s\S]*?</svg>', idx).group(0)
 GA = re.search(r'<!-- Google tag \(gtag\.js\) -->[\s\S]*?</script>\s*<script>[\s\S]*?</script>\n', idx)
 GA = GA.group(0) if GA else ''
-CHECKED = '2026年12月13日'
+CHECKED = '2026年12月15日'
 def a(u, t): return f'<a href="{u}" target="_blank" rel="noopener">{t}</a>'
 
 S = {
@@ -28,7 +28,20 @@ S = {
  'mhlw': ('https://www.mhlw.go.jp/content/12602000/000815636.pdf', '厚生労働省「社会保障教育モデル授業副教材（案）」（2021年4月1日）'),
  'mhlw_edu': ('https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hokabunya/shakaihoshou/kyouiku', '厚生労働省「社会保障教育」'),
  'boj_payoff': ('https://www.boj.or.jp/about/education/oshiete/pfsys/e28.htm', '日本銀行「ペイオフとは何ですか？」'),
+ 'meti_dpf': ('https://www.meti.go.jp/press/2022/12/20221222005/20221222005.html', '経済産業省「特定デジタルプラットフォームの透明性及び公正性についての評価」（2022年12月22日）'),
+ 'rakuten': ('https://www.rakuten.co.jp/ec/plan/', '楽天市場「出店プラン・料金」'),
+ 'mercari': ('https://help.jp.mercari.com/guide/articles/usage_fee/', 'メルカリ ガイド「販売手数料について」'),
+ 'apple': ('https://developer.apple.com/jp/support/payment-options-on-the-app-store-in-japan/', 'Apple Developer「日本のApp Storeにおける決済オプション」'),
+ 'jalan': ('https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/017/846/semina-siryou.pdf', 'リクルート「宿泊税に関するセミナー」資料（2025年12月11日、伊勢市掲載）'),
+ 'crowdworks': ('https://crowdworks.jp/p-journal/archives/1802/', 'クラウドワークス「システム利用料について」'),
+ 'coconala': ('https://coconala.com/news/226', 'ココナラ「出品者手数料の変更について」（2018年2月21日）'),
+ 'ubereats': ('https://merchants.ubereats.com/jp/ja/pricing/', 'Uber Eats レストランパートナー「価格設定」'),
+ 'kakaku': ('https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBGN.pdf', 'カカクコム「有価証券報告書」（2026年3月期、2026年6月17日提出）'),
+ 'caa_af': ('https://www.cao.go.jp/consumer/iinkai/2022/367/doc/20220303_shiryou1.pdf', 'アフィリエイト広告等に関する検討会「報告書」（2022年2月15日）'),
+ 'meti_cl': ('https://www.meti.go.jp/shingikai/mono_info_service/cashless_payment/pdf/20220318_3.pdf', '経済産業省「キャッシュレス決済の中小店舗への更なる普及促進に向けた環境整備検討会 とりまとめ 概要」（2022年3月）'),
+ 'daiwa': ('https://www.daiwa.jp/glossary/YST0295.html', '大和証券「金融・証券用語解説［株式売買委託手数料］」'),
 }
+OFFICIAL = ['boj_ff', 'boj_kids', 'boj_mopo', 'boj_ms', 'boj_note', 'boj_payoff', 'boj_rate', 'digital', 'fsa', 'jflec', 'mhlw', 'mhlw_edu', 'mof']
 def src(*keys): return '出典：' + '、'.join(a(*S[k]) for k in keys)
 
 style += '''
@@ -124,12 +137,29 @@ SECS = [
   + why('人や会社は、値段を手がかりに、何を買うか、何にお金を使うかを決めています。物価が大きく動くと、その手がかりが分かりにくくなり、お金がうまく使われなくなったり、収入の分かれ方にゆがみが出たりします（日本銀行）。') +
   '<p>同じ金額のお金でも、物価が上がれば買える量は減ります。お金を守る目で見るなら、「いくら持っているか」だけでなく、「それで何が買えるか」も見ておくことが大切です。</p>'
   f'<p class="src">{src("boj_mopo", "boj_kids")}</p>'),
+ sec('chukai', 'ネットの仲介手数料：場所を持つ会社のもうけ方', '<p class="point">ネットには、自分では物を作らずに、売りたい人と買いたい人を結ぶ「場所」を用意して、取引のたびに手数料を受け取る会社がたくさんあります。</p>'
+  '<p>日本でよく使われる例を、手数料をだれが払うかで10の形に分けました。手数料の割合は、会社ごと、時期ごとに変わるため、ここには書いていません。</p>'
+  '<ol>'
+  '<li><b>ネット通販モール</b>（楽天市場、Amazon、Yahoo!ショッピングなど）：お店がモールに出店し、月々の出店料や、売上に応じた利用料などを払います。（' + a(*S['rakuten']) + '、' + a(*S['meti_dpf']) + '）</li>'
+  '<li><b>フリマ</b>（メルカリなど）：品物が売れると、売れた金額の一定の割合が、出品した人の売上から引かれます。出品するだけならお金はかかりません。（' + a(*S['mercari']) + '）</li>'
+  '<li><b>アプリストア</b>（App Store、Google Play）：アプリやアプリの中での課金が売れると、作った会社や人がストアに手数料を払います。（' + a(*S['apple']) + '、' + a(*S['meti_dpf']) + '）</li>'
+  '<li><b>宿の予約サイト</b>（じゃらんなど）：予約サイトを通して泊まりの予約が入ると、宿が予約サイトに利用料を払います。（' + a(*S['jalan']) + '）</li>'
+  '<li><b>仕事やスキルの仲介</b>（クラウドワークス、ココナラなど）：仕事のお金から手数料が引かれ、残りが働いた人に支払われます。（' + a(*S['crowdworks']) + '、' + a(*S['coconala']) + '）</li>'
+  '<li><b>料理の配達</b>（Uber Eatsなど）：お店は、配達の方法に応じた手数料を払います。注文する人も、配送手数料を払うことがあります。（' + a(*S['ubereats']) + '）</li>'
+  '<li><b>比べるサイト</b>（価格.comなど）：比べたあとにお店やサービスへ人を送ると、送った数や売れた数、申し込みの数に応じて、お店や会社から手数料を受け取ります。広告の収入もあります。（' + a(*S['kakaku']) + '）</li>'
+  '<li><b>アフィリエイト</b>：ブログなどに広告のリンクをのせ、そこから買い物や申し込みがあると、広告を出した会社から、仲立ちの会社を通して報酬が支払われます。仲立ちの会社は、その報酬の一部などから収入を得ます。（' + a(*S['caa_af']) + '）</li>'
+  '<li><b>キャッシュレス決済</b>（クレジットカード、電子マネー、QRコード決済）：お店は、カードなどで支払いを受けるたびに、決済の会社に手数料を払います。（' + a(*S['meti_cl']) + '）</li>'
+  '<li><b>株の売買</b>（ネット証券など）：株を買ったり売ったりして取引が成立すると、注文した人が証券会社に手数料を払います。（' + a(*S['daiwa']) + '）</li>'
+  '</ol>'
+  + why('売りたい人と買いたい人が多く集まる場所ほど、どちらにとっても便利になり、さらに人が集まります。場所を持つ会社は、その一つひとつの取引から少しずつ受け取ることで、大きな収入になります。だから国は、大きなネット通販モールとアプリストアを「特定デジタルプラットフォーム」に指定し、取引条件が公正かどうかを見ています（経済産業省）。') +
+  '<p>使う側から見ると、手数料は、値段の中や、売上から引かれる形でかかっていることがあります。売る側でも買う側でも、使う前に、そのサービスの公式ページで手数料のしくみを確かめておくと安心です。</p>'
+  '<p>ここにのせた会社やサービスは、しくみを説明するための例です。すすめているわけではありません。</p>'),
  sec('mamoru', '守る目で見ると', '<p class="point">お金の回り方が分かると、自分のお金がどこにあって、何に左右されるかが見えてきます。</p>'
   '<ul><li><b>預けたお金</b>：銀行が破綻したとき、預金保険で守られるのは一定の額までで、それをこえる分は戻らないことがあります。くわしくは預金保険機構が案内しています（日本銀行）。</li><li><b>借りたお金</b>：借りると、利子を払う側になります。金利が上がると、払う額が増えることがあります（日本銀行）。</li><li><b>物価</b>：物価が上がると、同じお金で買えるものが減ります。</li><li><b>社会保険</b>：給料から引かれる保険料は、病気や老後、失業に備える支え合いのお金です（厚生労働省）。</li></ul>'
   '<p>増やす話の前に、守る知識を。お金を守るための具体的な知識は<a href="annai.html#mamoru">「お金を守る知識」</a>に、もうけ話のお金の流れは<a href="nagare.html">「お金の流れ」</a>に、運営者の考えは<a href="kangae.html">「運営者の考え」</a>にあります。日本の外の紛争や市場、文化は<a href="sekai.html">「世界のいま」</a>にまとめています。</p>'
   '<p>このページは、しくみの説明です。特定の商品やサービスをすすめるものではありません。</p>'
   f'<p class="src">{src("boj_payoff", "boj_rate")}</p>'),
- sec('shutten', '出典', '<p class="point">このページの説明は、次の公的な機関のページを読んで書きました（' + CHECKED + '確認）。</p><ul>' + ''.join(f'<li>{a(u, t)}</li>' for u, t in S.values()) + '</ul>'),
+ sec('shutten', '出典', '<p class="point">このページの説明は、次のページを読んで書きました。</p><p>公的な機関のページ（2026年12月13日確認）</p><ul>' + ''.join(f'<li>{a(*S[k])}</li>' for k in S if k in OFFICIAL) + '</ul><p>ネットの仲介手数料の項で読んだページ（2026年12月15日確認）</p><ul>' + ''.join(f'<li>{a(*S[k])}</li>' for k in S if k not in OFFICIAL) + '</ul>'),
 ]
 
 FAQ = [
@@ -137,12 +167,13 @@ FAQ = [
  ('銀行は預かったお金をどうしていますか？', '一部を払い戻しに備えて残し、残りをお金が必要な会社や人に貸し出します。余っているお金を必要なところに届けるこの働きを、金融仲介といいます（金融経済教育推進機構）。'),
  ('金利が上がると何が変わりますか？', '日本銀行の説明では、金利が上がると借りにくくなり、景気の行きすぎがおさえられ、物価は下がりやすくなります。金利が下がると、その逆になります。'),
  ('社会保険は何のためにありますか？', '病気、けが、失業、長生きなど、だれにでも起こりうることに備えるためです。多くの人が保険料を出し合い、困ったことが起きた人にお金やサービスを届けます（厚生労働省）。'),
+ ('ネットの仲介手数料とは何ですか？', '売りたい人と買いたい人を結ぶ場所を持つ会社が、取引のたびに受け取るお金です。ネット通販モール、フリマ、アプリストア、予約サイト、仕事の仲介、配達、比べるサイト、アフィリエイト、キャッシュレス決済、株の売買などがあります。'),
  ('税金にはどんな役割がありますか？', '財務省は、公共サービスのお金を集めること、収入や財産の差をやわらげること、景気の波を小さくすることの三つを挙げています。'),
 ]
 LD = json.dumps([
  {"@context": "https://schema.org", "@type": "WebPage", "name": "お金と世の中が回るしくみ", "url": "https://hatyu21-png.github.io/mawaru.html", "inLanguage": "ja",
   "description": "家計・会社・銀行・国のあいだでお金がどう回っているかを、理由と公的な出典つきで説明するページ。",
-  "isPartOf": {"@type": "WebSite", "name": "はじめて副業ナビ", "url": "https://hatyu21-png.github.io/"}, "dateModified": "2026-12-13",
+  "isPartOf": {"@type": "WebSite", "name": "はじめて副業ナビ", "url": "https://hatyu21-png.github.io/"}, "dateModified": "2026-12-15",
   "citation": [u for u, _ in S.values()]},
  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": t}} for q, t in FAQ]},
 ], ensure_ascii=False)
@@ -154,7 +185,7 @@ page = f'''<!DOCTYPE html>
 {GA}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>お金と世の中が回るしくみ｜はじめて副業ナビ</title>
-<meta name="description" content="家計・会社・銀行・国のあいだで、お金がどう回っているか。給料、買い物、預金、貸し出し、金利、税金、社会保険、物価を、理由と公的な出典つきでやさしく説明します。">
+<meta name="description" content="家計・会社・銀行・国のあいだで、お金がどう回っているか。給料、買い物、預金、貸し出し、金利、税金、社会保険、物価、ネットの仲介手数料を、理由と出典つきでやさしく説明します。">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://hatyu21-png.github.io/mawaru.html">
 <meta property="og:type" content="article">
@@ -176,7 +207,7 @@ page = f'''<!DOCTYPE html>
 <a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>
 <div class="title-row">{ART}<h1>お金と世の中が回るしくみ</h1></div>
 <p class="lede">世の中はどうなっているのか。働く人、会社、銀行、国のあいだを、お金がどう回っているかを、理由と出典つきでやさしく説明します。</p>
-<p class="meta">最終確認 {CHECKED} ・ 公的な機関の説明をもとにしています</p>
+<p class="meta">最終確認 {CHECKED} ・ 公的な機関や各社の公式ページの説明をもとにしています</p>
 </div></header>
 <nav aria-label="ページ内の目次"><div class="in"><a href="./">トップへ</a><a href="annai.html#mamoru">お金を守る</a><a href="nagare.html">お金の流れ</a></div></nav>
 <main>
