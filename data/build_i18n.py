@@ -49,7 +49,8 @@ T = {
   'quiz': '▶ Find side jobs that suit you (10 questions, in Japanese)',
   'map': "A map shaped like a big tree. Its branches, roots and trunk lead to 11 side-job sections.",
   'pins': ["By type", "By license", "Hidden gems", "First steps", "Side-job taxes", "Scam alert", "Trouble log", "Where to ask", "Success & failure", "Protect money", "Money flow"],
-  'others': ["More topics beyond side jobs", "Money and society", "People and daily life", "Other", "How society works", "Bias in information", "Selling and psychology", "The world now", "What people want", "Social ties and pressure", "Why earnest, kind people lose out", "Pets are family", "Opinions", "App ideas", "About this site", "All pages"],
+  'others': ["Our pillars", "Protect yourself", "Know yourself", "Don't carry it alone", "Live your way", "Other", "Why earnest, kind people lose out", "Selling and psychology", "Bias in information", "Social ties and pressure", "What people want", "Which side jobs suit you (quiz)", "Where to turn for help (Japan)", "How society works", "The world now", "Pets are family", "Opinions", "App ideas", "About this site", "All pages"],
+  'pillar': "In an unfair world: protect yourself, be yourself, and don't carry it all alone. So that people who deserve it are truly rewarded.",
   'updated': "Updated December 16, 2026", 'privacy': 'Privacy (Japanese)', 'disclaimer': 'Disclaimer (Japanese)',
   'visits': 'Today <b class="vt">―</b> ・ Total since Dec 12 <b class="va">―</b>',
   'page_name': 'First Side-Job Navi: connecting people who want to start a side job with suitable sites and places to ask',
@@ -65,7 +66,8 @@ T = {
   'quiz': '▶ 测一测适合你的副业（10题，日文）',
   'map': "一棵大树形状的地图。树枝、树根和树干连接着11个副业入口。",
   'pins': ["按类型选", "按资格选", "宝藏网站", "开始之前", "副业的税", "小心诈骗", "烦恼报告", "咨询窗口", "成功与失败的故事", "守护钱财", "钱的流向"],
-  'others': ["副业以外收集的话题", "钱与社会", "人与生活", "其他", "社会的运作", "信息的偏向", "销售的机制与心理", "世界的现在", "人的需求汇总", "人际关系的束缚", "认真善良的人为何容易吃亏", "宠物是家人", "运营者的想法", "应用点子", "关于本站", "全部页面"],
+  'others': ["本站的支柱", "保护自己", "了解自己", "不独自承担", "活出自己", "其他", "认真善良的人为何容易吃亏", "销售的机制与心理", "信息的偏向", "人际关系的束缚", "人的需求汇总", "适合你的副业测试", "撑不住时的咨询窗口（日本）", "社会的运作", "世界的现在", "宠物是家人", "运营者的想法", "应用点子", "关于本站", "全部页面"],
+  'pillar': "在不公平的世界里，保护自己，活出自己，不独自承担一切。让应得回报的人，真正得到回报。",
   'updated': "2026年12月16日更新", 'privacy': '隐私（日文）', 'disclaimer': '免责声明（日文）',
   'visits': '今天 <b class="vt">―</b> 人 ・ 自12月12日起累计 <b class="va">―</b> 人',
   'page_name': '副业入门导航：连接想开始副业的人与合适的网站和咨询窗口',
@@ -81,7 +83,8 @@ T = {
   'quiz': '▶ 나에게 맞는 부업 알아보기 (10문항, 일본어)',
   'map': "큰 나무 모양의 지도입니다. 가지, 뿌리, 줄기가 부업에 관한 11개의 입구로 이어집니다.",
   'pins': ["유형으로 찾기", "자격으로 찾기", "숨은 사이트", "시작하기 전에", "부업 세금", "사기 주의", "고민 리포트", "상담 창구", "성공과 실패 이야기", "돈 지키기", "돈의 흐름"],
-  'others': ["부업 말고도 모아 둔 이야기", "돈과 세상", "사람과 생활", "그 밖에", "세상의 구조", "정보의 쏠림", "팔리는 구조와 심리", "지금의 세계", "사람의 욕구 정리", "인간관계의 얽매임", "성실하고 착한 사람이 손해 보는 구조", "반려동물은 가족", "운영자 생각", "앱 아이디어", "사이트 소개", "전체 페이지"],
+  'others': ["이 사이트의 기둥", "나를 지키기", "나를 알기", "혼자 짊어지지 않기", "나답게 살기", "그 밖에", "성실하고 착한 사람이 손해 보는 구조", "팔리는 구조와 심리", "정보의 쏠림", "인간관계의 얽매임", "사람의 욕구 정리", "나에게 맞는 부업 진단", "혼자 감당하기 힘들 때의 상담처(일본)", "세상의 구조", "지금의 세계", "반려동물은 가족", "운영자 생각", "앱 아이디어", "사이트 소개", "전체 페이지"],
+  'pillar': "불합리한 세상에서 나를 지키고, 나답게, 혼자 다 짊어지지 않고 살기. 보상받아야 할 사람이 제대로 보상받도록.",
   'updated': "2026년 12월 16일 업데이트", 'privacy': '개인정보(일본어)', 'disclaimer': '면책(일본어)',
   'visits': '오늘 <b class="vt">―</b>명 ・ 12월 12일부터 합계 <b class="va">―</b>명',
   'page_name': '처음 부업 내비: 부업을 시작하고 싶은 사람과 맞는 사이트, 상담 창구를 이어 주는 곳',
@@ -97,7 +100,8 @@ T = {
   'quiz': '▶ Descubre qué trabajo extra te va (10 preguntas, en japonés)',
   'map': "Un mapa en forma de gran árbol. Sus ramas, raíces y tronco llevan a 11 secciones sobre trabajos extra.",
   'pins': ["Por tipo", "Por titulación", "Sitios ocultos", "Antes de empezar", "Impuestos", "Ojo: estafas", "Problemas", "Dónde consultar", "Éxito y fracaso", "Proteger dinero", "Flujo del dinero"],
-  'others': ["Más temas, además del trabajo extra", "Dinero y sociedad", "Personas y vida diaria", "Otros", "Cómo va la sociedad", "Sesgos en la información", "Ventas y psicología", "El mundo hoy", "Deseos humanos", "Lazos y presiones sociales", "Por qué pierden las personas responsables y amables", "Las mascotas son familia", "Opiniones", "Ideas de apps", "Acerca del sitio", "Todas las páginas"],
+  'others': ["Nuestros pilares", "Protegerte", "Conocerte", "No cargarlo en soledad", "Vivir a tu manera", "Otros", "Por qué pierden las personas responsables y amables", "Ventas y psicología", "Sesgos en la información", "Lazos y presiones sociales", "Deseos humanos", "Test: trabajos extra para ti", "Dónde pedir ayuda (Japón)", "Cómo va la sociedad", "El mundo hoy", "Las mascotas son familia", "Opiniones", "Ideas de apps", "Acerca del sitio", "Todas las páginas"],
+  'pillar': "En un mundo injusto: protégete, sé quien eres y no lo cargues todo en soledad. Para que quien lo merece reciba de verdad su recompensa.",
   'updated': "Actualizado el 16 de diciembre de 2026", 'privacy': 'Privacidad (en japonés)', 'disclaimer': 'Aviso legal (en japonés)',
   'visits': 'Hoy <b class="vt">―</b> ・ Total desde el 12 de dic. <b class="va">―</b>',
   'page_name': 'Guía Primer Trabajo Extra: conecta a quien quiere empezar un trabajo extra con sitios adecuados y lugares donde consultar',
@@ -113,7 +117,8 @@ T = {
   'quiz': '▶ Descubra o trabalho extra ideal para você (10 perguntas, em japonês)',
   'map': "Um mapa em forma de grande árvore. Galhos, raízes e tronco levam a 11 seções sobre trabalho extra.",
   'pins': ["Por tipo", "Por certificação", "Sites escondidos", "Antes de começar", "Impostos", "Cuidado: golpes", "Problemas", "Onde pedir ajuda", "Sucesso e fracasso", "Proteger dinheiro", "Fluxo do dinheiro"],
-  'others': ["Outros temas além do trabalho extra", "Dinheiro e sociedade", "Pessoas e dia a dia", "Outros", "Como a sociedade funciona", "Viés na informação", "Vendas e psicologia", "O mundo hoje", "Desejos humanos", "Laços e pressões sociais", "Por que pessoas dedicadas e gentis saem perdendo", "Pets são família", "Opiniões", "Ideias de apps", "Sobre o site", "Todas as páginas"],
+  'others': ["Nossos pilares", "Proteger-se", "Conhecer-se", "Não carregar tudo sem apoio", "Viver do seu jeito", "Outros", "Por que pessoas dedicadas e gentis saem perdendo", "Vendas e psicologia", "Viés na informação", "Laços e pressões sociais", "Desejos humanos", "Teste: trabalhos extras para você", "Onde pedir ajuda (Japão)", "Como a sociedade funciona", "O mundo hoje", "Pets são família", "Opiniões", "Ideias de apps", "Sobre o site", "Todas as páginas"],
+  'pillar': "Num mundo injusto: proteja-se, seja quem você é e não carregue tudo sem apoio. Para que quem merece receba de fato o reconhecimento.",
   'updated': "Atualizado em 16 de dezembro de 2026", 'privacy': 'Privacidade (em japonês)', 'disclaimer': 'Aviso legal (em japonês)',
   'visits': 'Hoje <b class="vt">―</b> ・ Total desde 12 de dez. <b class="va">―</b>',
   'page_name': 'Guia Primeiro Trabalho Extra: liga quem quer começar um trabalho extra a sites adequados e a lugares onde pedir ajuda',
@@ -129,7 +134,8 @@ T = {
   'quiz': "▶ Trouvez le job d'appoint qui vous convient (10 questions, en japonais)",
   'map': "Une carte en forme de grand arbre. Ses branches, ses racines et son tronc mènent à 11 rubriques sur les jobs d'appoint.",
   'pins': ["Par type", "Par diplôme", "Sites méconnus", "Avant de commencer", "Impôts", "Gare aux arnaques", "Problèmes", "Où demander", "Succès et échecs", "Protéger son argent", "Flux de l'argent"],
-  'others': ["D'autres sujets, au-delà du job d'appoint", "Argent et société", "Les gens et la vie quotidienne", "Autres", "Comment marche la société", "Les biais de l'information", "Vente et psychologie", "Le monde aujourd'hui", "Désirs humains", "Liens et pressions sociales", "Pourquoi les gens consciencieux et gentils y perdent", "Les animaux, c'est la famille", "Opinions", "Idées d'apps", "À propos du site", "Toutes les pages"],
+  'others': ["Nos piliers", "Se protéger", "Se connaître", "Ne pas tout porter sans soutien", "Vivre à sa façon", "Autres", "Pourquoi les gens consciencieux et gentils y perdent", "Vente et psychologie", "Les biais de l'information", "Liens et pressions sociales", "Désirs humains", "Quiz : quel job d'appoint pour vous", "Où demander de l'aide (Japon)", "Comment marche la société", "Le monde aujourd'hui", "Les animaux, c'est la famille", "Opinions", "Idées d'apps", "À propos du site", "Toutes les pages"],
+  'pillar': "Dans un monde injuste : se protéger, être soi-même et ne pas tout porter sans soutien. Pour que celles et ceux qui le méritent soient vraiment récompensés.",
   'updated': "Mis à jour le 16 décembre 2026", 'privacy': 'Confidentialité (en japonais)', 'disclaimer': 'Avertissement (en japonais)',
   'visits': 'Aujourd\'hui <b class="vt">―</b> ・ Total depuis le 12 déc. <b class="va">―</b>',
   'page_name': "Guide Premier Job d'Appoint : relier les personnes qui veulent commencer un job d'appoint à des sites adaptés et à des lieux où demander conseil",
@@ -145,7 +151,8 @@ T = {
   'quiz': '▶ जानें कौन सी साइड जॉब आपके लिए सही है (10 सवाल, जापानी में)',
   'map': "बड़े पेड़ के आकार का नक्शा। इसकी शाखाएँ, जड़ें और तना साइड जॉब के 11 हिस्सों तक ले जाते हैं।",
   'pins': ["प्रकार से", "योग्यता से", "छिपी साइटें", "शुरू करने से पहले", "साइड जॉब टैक्स", "ठगी से सावधान", "परेशानियाँ", "कहाँ पूछें", "सफलता और असफलता", "पैसे की सुरक्षा", "पैसे का प्रवाह"],
-  'others': ["साइड जॉब के अलावा और विषय", "पैसा और समाज", "लोग और रोज़मर्रा", "और", "समाज कैसे चलता है", "जानकारी का झुकाव", "बिक्री और मनोविज्ञान", "आज की दुनिया", "इंसान की इच्छाएँ", "रिश्तों का दबाव", "मेहनती और भले लोग नुकसान क्यों उठाते हैं", "पालतू जानवर परिवार हैं", "संचालक के विचार", "ऐप के आइडिया", "साइट के बारे में", "सभी पेज"],
+  'others': ["इस साइट के स्तंभ", "खुद की रक्षा", "खुद को जानना", "अकेले बोझ न उठाना", "अपने ढंग से जीना", "और", "मेहनती और भले लोग नुकसान क्यों उठाते हैं", "बिक्री और मनोविज्ञान", "जानकारी का झुकाव", "रिश्तों का दबाव", "इंसान की इच्छाएँ", "आपके लिए सही साइड जॉब (क्विज़)", "मदद कहाँ मिले (जापान)", "समाज कैसे चलता है", "आज की दुनिया", "पालतू जानवर परिवार हैं", "संचालक के विचार", "ऐप के आइडिया", "साइट के बारे में", "सभी पेज"],
+  'pillar': "अन्याय भरी दुनिया में खुद की रक्षा करें, खुद जैसे रहें, और सारा बोझ अकेले न उठाएँ। ताकि जो हक़दार हैं, उन्हें सच में उनका हक़ मिले।",
   'updated': "16 दिसंबर 2026 को अपडेट किया गया", 'privacy': 'गोपनीयता (जापानी में)', 'disclaimer': 'अस्वीकरण (जापानी में)',
   'visits': 'आज <b class="vt">―</b> ・ 12 दिसंबर से कुल <b class="va">―</b>',
   'page_name': 'पहली साइड जॉब गाइड: साइड जॉब शुरू करने वालों को सही साइटों और सलाह की जगहों से जोड़ना',
@@ -177,7 +184,8 @@ open(ja_path, 'w', encoding='utf-8').write(ja)
 JA = {
  'name': 'はじめて副業ナビ',
  'lede': '<p class="lede"><b>▶ ここから、副業の旅がはじまる。</b>はじめての副業を、だまされずに選んで始めるためのサイトです。まずは、お金を守る知識から。</p>',
- 'others': ['副業のほかに集めている話','お金と世の中','人と暮らし','そのほか','世の中のしくみ','情報のかたより','売れる仕組みと心理','世界のいま','人の欲求のまとめ','人間関係のしがらみ','まじめな人が損をするしくみ','ペットは家族','運営者の考え','アプリのアイデア','サイトについて','全ページの一覧'],
+ 'others': ['このサイトの柱','自分を守る','自分を知る','ひとりで抱えない','自分らしく暮らす','そのほか','まじめな人が損をするしくみ','売れる仕組みと心理','情報のかたより','人間関係のしがらみ','人の欲求のまとめ','向いている副業の診断','ひとりで抱えきれないときの相談先','世の中のしくみ','世界のいま','ペットは家族','運営者の考え','アプリのアイデア','サイトについて','全ページの一覧'],
+ 'pillar': '理不尽な世の中で、自分を守り、自分らしく、ひとりで抱えずに生きる。報われるべき人が、ちゃんと報われるように。',
  'quiz': '▶ 向いている副業を しらべる（10問）',
  'visits': '今日 <b class="vt">―</b>人 ・ 12月12日からの合計 <b class="va">―</b>人',
 }
@@ -222,9 +230,11 @@ for code, tag, label, path in LANGS[1:]:
     body = body.replace(JA['visits'], t['visits'], 1)
     ob = body.split('<!-- OTHERS -->', 1)[1].split('<!-- /OTHERS -->', 1)[0]
     nb = ob.replace(f'>{JA["others"][0]}</h2>', f'>{t["others"][0]}</h2>', 1)
-    for k in (1, 2, 3):
+    NG = 5  # pillar groups (h3)
+    nb = nb.replace(f'>{JA["pillar"]}</p>', f'>{t["pillar"]}</p>', 1)
+    for k in range(1, NG + 1):
         nb = nb.replace(f'<h3>{JA["others"][k]}</h3>', f'<h3>{t["others"][k]}</h3>', 1)
-    for k in range(4, len(JA['others'])):
+    for k in range(NG + 1, len(JA['others'])):
         assert f'>{JA["others"][k]}</a>' in nb, JA['others'][k]
         nb = nb.replace(f'>{JA["others"][k]}</a>', f' hreflang="ja">{t["others"][k]}</a>', 1)
     body = body.replace(ob, nb, 1)
