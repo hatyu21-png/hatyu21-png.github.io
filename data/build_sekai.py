@@ -192,7 +192,7 @@ FAQ = [
 LD = json.dumps([
  {"@context": "https://schema.org", "@type": "WebPage", "name": "世界のいま：紛争・市場・文化のまとめ", "url": "https://hatyu21-png.github.io/sekai.html", "inLanguage": "ja",
   "description": "日本で報道が少ない紛争と人道危機、アメリカ・ヨーロッパ・世界の経済と市場のルールの変化、国ごとの文化と国民性の調査を、国連・IMF・ジェトロ・Pew などの出典と日付つきでまとめ、副業や商売につながりそうなヒントを添えたページ。",
-  "isPartOf": {"@type": "WebSite", "name": "はじめて副業ナビ", "url": "https://hatyu21-png.github.io/"}, "dateModified": "2026-12-13",
+  "isPartOf": {"@type": "WebSite", "name": "はじめて福業ナビ", "url": "https://hatyu21-png.github.io/"}, "dateModified": "2026-12-13",
   "citation": [u for u, _ in S.values()]},
  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": t}} for q, t in FAQ]},
 ], ensure_ascii=False)
@@ -203,13 +203,13 @@ page = f'''<!DOCTYPE html>
 <head>
 {GA}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>世界のいま：紛争・市場・文化のまとめ｜はじめて副業ナビ</title>
+<title>世界のいま：紛争・市場・文化のまとめ｜はじめて福業ナビ</title>
 <meta name="description" content="日本で報道が少ない紛争、アメリカとヨーロッパの市場のルールの変化、国ごとの文化と国民性の調査を、国連・IMF・ジェトロなどの出典と日付つきで一か所に集めました。副業につながりそうなヒントも。">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://hatyu21-png.github.io/sekai.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:site_name" content="はじめて副業ナビ">
+<meta property="og:site_name" content="はじめて福業ナビ">
 <meta property="og:title" content="世界のいま：紛争・市場・文化のまとめ">
 <meta property="og:url" content="https://hatyu21-png.github.io/sekai.html">
 <meta property="og:description" content="世界の紛争、市場、文化を出典と日付つきで一か所に。">
@@ -223,7 +223,7 @@ page = f'''<!DOCTYPE html>
 <body>
 {sprite}
 <header class="band"><div class="wrap">
-<a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>
+<a class="tab" href="./" style="text-decoration:none">はじめて福業ナビ</a>
 <div class="title-row">{ART}<h1>世界のいま：紛争・市場・文化のまとめ</h1></div>
 <p class="lede">日本だけでは見えにくい世界のことを、国連や国際機関などの出典と日付つきで一か所に集めました。</p>
 <p class="asof">この情報は {CHECKED} 時点のものです。紛争の状況は変わりやすいので、最新は国連などで確かめてください。</p>
@@ -232,7 +232,7 @@ page = f'''<!DOCTYPE html>
 <nav aria-label="ページ内の目次"><div class="in"><a href="./">トップへ</a><a href="mawaru.html">お金と世の中が回るしくみ</a><a href="yokkyu.html">人の欲求のまとめ</a></div></nav>
 <main>
 {''.join(SECS)}{FAQ_HTML}</main>
-<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて副業ナビ</a> ・ {CHECKED}更新</p></div></footer>
+<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて福業ナビ</a> ・ {CHECKED}更新</p></div></footer>
 </body>
 </html>
 '''

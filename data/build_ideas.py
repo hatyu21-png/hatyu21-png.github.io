@@ -80,7 +80,7 @@ QA = [
 ]
 ld = json.dumps([
  {"@context":"https://schema.org","@type":"WebPage","name":"「こんなアプリが欲しい」アイデア帳","url":"https://hatyu21-png.github.io/ideas.html","inLanguage":"ja","dateModified":"2026-12-12",
-  "isPartOf":{"@type":"WebSite","name":"はじめて副業ナビ","url":"https://hatyu21-png.github.io/"},
+  "isPartOf":{"@type":"WebSite","name":"はじめて福業ナビ","url":"https://hatyu21-png.github.io/"},
   "description":"アプリを作れるけれどアイデアが浮かばない人のために、ネット上の「こんなアプリがあったらいいな」という声を、困りごとと出典つきで集めたページ。"},
  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":t}} for q, t in QA]}
 ], ensure_ascii=False).replace('</', '<\\/')
@@ -92,13 +92,13 @@ page = f'''<!DOCTYPE html>
 <head>
 {GA}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>「こんなアプリが欲しい」アイデア帳｜はじめて副業ナビ</title>
+<title>「こんなアプリが欲しい」アイデア帳｜はじめて福業ナビ</title>
 <meta name="description" content="アプリを作れるけれどアイデアが浮かばない人へ。ネット上の「こんなアプリがあったらいいな」という声を{count}件、困りごとと出典つきで集めました。暮らしとお金、料理と家のこと、仕事と勉強、ネットと情報、人とのつながり。">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://hatyu21-png.github.io/ideas.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:site_name" content="はじめて副業ナビ">
+<meta property="og:site_name" content="はじめて福業ナビ">
 <meta property="og:title" content="「こんなアプリが欲しい」アイデア帳">
 <meta property="og:url" content="https://hatyu21-png.github.io/ideas.html">
 <meta name="theme-color" content="#ffffff">
@@ -110,7 +110,7 @@ page = f'''<!DOCTYPE html>
 <body>
 {sprite}
 <header class="band"><div class="wrap">
-<a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>
+<a class="tab" href="./" style="text-decoration:none">はじめて福業ナビ</a>
 <h1>「こんなアプリが欲しい」アイデア帳</h1>
 <p class="lede">アプリを作る技術はあるのに、何を作ればいいか思いつかない人のためのページです。ネット上で見つけた「こんなアプリがあったらいいな」という声を、困りごとと出典つきで{count}件集めました。内容はこのサイトの言葉で短くまとめていて、投稿した人の名前は載せていません。このページに広告や紹介リンクはありません。</p>
 <p class="meta">最終確認 {CHECKED}</p>
@@ -140,7 +140,7 @@ page = f'''<!DOCTYPE html>
 <div class="grid2">{faq}</div>
 </div></section>
 </main>
-<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて副業ナビ</a> ・ {CHECKED}更新</p></div></footer>
+<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて福業ナビ</a> ・ {CHECKED}更新</p></div></footer>
 </body>
 </html>
 '''

@@ -25,10 +25,10 @@ for f in sorted(glob.glob(os.path.join(site, '*.html'))):
 pages.sort(key=lambda x: (x[0], x[1]))
 items = ''.join(f'<li><a href="{n}"><b>{html.escape(t)}</b></a><br><span>{html.escape(d)}</span></li>\n' for _, t, n, d in pages)
 TITLE = 'ページの一覧'
-DESC = 'はじめて副業ナビのすべてのページを、ひとことの説明つきで並べた一覧です。'
+DESC = 'はじめて福業ナビのすべてのページを、ひとことの説明つきで並べた一覧です。'
 head = tpl[:tpl.index('</head>')]
 head = re.sub(r'<script type="application/ld\+json"[\s\S]*?</script>\n?', '', head)
-head = re.sub(r'<title>[\s\S]*?</title>', f'<title>{TITLE}｜はじめて副業ナビ</title>', head)
+head = re.sub(r'<title>[\s\S]*?</title>', f'<title>{TITLE}｜はじめて福業ナビ</title>', head)
 head = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{DESC}">', head)
 head = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{BASE}ichiran.html">', head)
 head = re.sub(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{TITLE}">', head)
@@ -38,7 +38,7 @@ head = head.replace('<meta property="og:type" content="article">', '<meta proper
 CSS = '/* ICHIRAN */.ichiran{list-style:none;padding:0;margin:0}.ichiran li{padding:14px 0;border-bottom:1px solid var(--line,#d8e2f0)}.ichiran a{font-size:18px}.ichiran span{color:var(--sub);font-size:15px}'
 head = head.replace('</style>', CSS + '</style>', 1)
 body_start = tpl[tpl.index('</head>'):tpl.index('<header class="band">')]
-header = (f'<header class="band"><div class="wrap">\n<a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>\n'
+header = (f'<header class="band"><div class="wrap">\n<a class="tab" href="./" style="text-decoration:none">はじめて福業ナビ</a>\n'
           f'<h1>{TITLE}</h1>\n<p class="lede">このサイトのすべてのページです。トップの木に入口がないページも、ここから行けます。</p>\n'
           f'<p class="meta">最終確認 {TODAY} ・ {len(pages)}ページ</p>\n</div></header>\n')
 main = f'<main>\n<section class="band sec" id="all"><div class="wrap">\n<ul class="ichiran">\n{items}</ul>\n<p style="margin-top:18px"><a href="./">トップの木へもどる</a></p>\n</div></section>\n</main>'

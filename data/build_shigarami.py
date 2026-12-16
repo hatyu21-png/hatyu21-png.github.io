@@ -173,7 +173,7 @@ FAQ = [
 LD = json.dumps([
  {"@context": "https://schema.org", "@type": "WebPage", "name": "人間関係のしがらみの心理学", "url": "https://hatyu21-png.github.io/shigarami.html", "inLanguage": "ja",
   "description": "人間関係のしがらみが生まれる心のしくみ（返報性、同調、多元的無知、世間と空気、仲間はずれ、サンクコスト、人の目）を、心理学の研究と公的な調査から出典と年つきでまとめ、ほどよい距離のとり方と相談先を書いたページ。",
-  "isPartOf": {"@type": "WebSite", "name": "はじめて副業ナビ", "url": "https://hatyu21-png.github.io/"}, "dateModified": "2026-12-13",
+  "isPartOf": {"@type": "WebSite", "name": "はじめて福業ナビ", "url": "https://hatyu21-png.github.io/"}, "dateModified": "2026-12-13",
   "citation": [u for u, _ in S.values()]},
  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": t}} for q, t in FAQ]},
 ], ensure_ascii=False)
@@ -184,13 +184,13 @@ page = f'''<!DOCTYPE html>
 <head>
 {GA}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>人間関係のしがらみの心理学｜はじめて副業ナビ</title>
+<title>人間関係のしがらみの心理学｜はじめて福業ナビ</title>
 <meta name="description" content="借りを返したくなる、まわりに合わせてしまう、やめたくてもやめられない。人間関係のしがらみが生まれる心のしくみを、心理学の研究と公的な調査から出典と年つきでまとめ、ほどよい距離のとり方と相談先を書きました。">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://hatyu21-png.github.io/shigarami.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:site_name" content="はじめて副業ナビ">
+<meta property="og:site_name" content="はじめて福業ナビ">
 <meta property="og:title" content="人間関係のしがらみの心理学">
 <meta property="og:url" content="https://hatyu21-png.github.io/shigarami.html">
 <meta property="og:description" content="しがらみが生まれる心のしくみを、研究の出典つきで。ほどよい距離のとり方と相談先も。">
@@ -204,7 +204,7 @@ page = f'''<!DOCTYPE html>
 <body>
 {sprite}
 <header class="band"><div class="wrap">
-<a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>
+<a class="tab" href="./" style="text-decoration:none">はじめて福業ナビ</a>
 <div class="title-row">{ART}<h1>人間関係のしがらみの心理学</h1></div>
 <p class="lede">人間関係のしがらみは、だれにでもある心のしくみから生まれます。心理学の研究と公的な調査を、出典と年つきで集めました。</p>
 <p class="meta">最終確認 {CHECKED} ・ 研究と数字はすべて出典と年つき</p>
@@ -212,7 +212,7 @@ page = f'''<!DOCTYPE html>
 <nav aria-label="ページ内の目次"><div class="in"><a href="./">トップへ</a><a href="yokkyu.html">人の欲求のまとめ</a><a href="kangae.html">運営者の考え</a></div></nav>
 <main>
 {''.join(SECS)}{FAQ_HTML}</main>
-<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて副業ナビ</a> ・ {CHECKED}更新</p></div></footer>
+<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて福業ナビ</a> ・ {CHECKED}更新</p></div></footer>
 </body>
 </html>
 '''

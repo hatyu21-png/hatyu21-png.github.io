@@ -29,7 +29,7 @@ style += '''
 cards = ''.join(f'''<article class="pick"><span class="tag">{e(p["cat"])}</span><div class="ih"><span class="dot">{ic(p["icon"])}</span><div><h3>{e(p["name"])}</h3><span class="w">{e(p["who"])}</span></div></div><div class="y"><b>なぜ信頼できるか</b>{e(p["why"])}</div><p class="src" style="margin:0"><a href="{e(p["url"])}" target="_blank" rel="noopener">ページを開く</a> ・ 確認 {e(checked)}</p></article>''' for p in d['picks'])
 ld = json.dumps({"@context":"https://schema.org","@type":"CollectionPage","name":"掘り出しサイト",
     "url":"https://hatyu21-png.github.io/horidashi.html","inLanguage":"ja","dateModified":d['checked'],
-    "isPartOf":{"@type":"WebSite","name":"はじめて副業ナビ","url":"https://hatyu21-png.github.io/"},
+    "isPartOf":{"@type":"WebSite","name":"はじめて福業ナビ","url":"https://hatyu21-png.github.io/"},
     "description":"検索結果の上のほうに出にくいが信頼できる、副業とお金に関する公的なページを、選んだ理由と確かめた日つきで紹介する一覧。お金をもらって載せることはなく、広告や紹介リンクも入れません。",
     "mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"name":p["name"],"url":p["url"],"description":p["why"]} for i,p in enumerate(d['picks'])]}},
     ensure_ascii=False).replace('</','<\\/')
@@ -48,13 +48,13 @@ page = f'''<!DOCTYPE html>
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>掘り出しサイト：検索の上に出にくい、信頼できるページ｜はじめて副業ナビ</title>
+<title>掘り出しサイト：検索の上に出にくい、信頼できるページ｜はじめて福業ナビ</title>
 <meta name="description" content="検索結果の上のほうに出にくいが信頼できる、副業とお金に関する公的なページを、選んだ理由と確かめた日つきで紹介します。お金をもらって載せることはなく、広告や紹介リンクも入れません。">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://hatyu21-png.github.io/horidashi.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:site_name" content="はじめて副業ナビ">
+<meta property="og:site_name" content="はじめて福業ナビ">
 <meta property="og:title" content="掘り出しサイト">
 <meta property="og:url" content="https://hatyu21-png.github.io/horidashi.html">
 <meta name="theme-color" content="#ffffff">
@@ -66,7 +66,7 @@ page = f'''<!DOCTYPE html>
 <body>
 {sprite}
 <header class="band"><div class="wrap">
-<a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>
+<a class="tab" href="./" style="text-decoration:none">はじめて福業ナビ</a>
 <h1>掘り出しサイト</h1>
 <p class="lede">検索結果の上のほうには、広告や売り込みのためのページが多く並びがちです。ここでは、目立たなくても信頼できるページを、選んだ理由と確かめた日つきで紹介します。</p>
 <p class="meta">最終確認 {e(checked)} ・ {len(d["picks"])}件</p>
@@ -86,7 +86,7 @@ page = f'''<!DOCTYPE html>
 </div>
 </div></section>
 </main>
-<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて副業ナビ</a> ・ {e(checked)}更新</p></div></footer>
+<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて福業ナビ</a> ・ {e(checked)}更新</p></div></footer>
 </body>
 </html>
 '''

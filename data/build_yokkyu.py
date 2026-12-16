@@ -146,7 +146,7 @@ FAQ = [
 LD = json.dumps([
  {"@context": "https://schema.org", "@type": "WebPage", "name": "人の欲求のまとめ", "url": "https://hatyu21-png.github.io/yokkyu.html", "inLanguage": "ja",
   "description": "人がみんな持っている欲求を、心理学の理論と日本の公的な調査から出典つきでまとめ、どんな困りごとにつながるかを商売のヒントとして書いたページ。",
-  "isPartOf": {"@type": "WebSite", "name": "はじめて副業ナビ", "url": "https://hatyu21-png.github.io/"}, "dateModified": "2026-12-13",
+  "isPartOf": {"@type": "WebSite", "name": "はじめて福業ナビ", "url": "https://hatyu21-png.github.io/"}, "dateModified": "2026-12-13",
   "citation": [u for u, _ in S.values()]},
  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": t}} for q, t in FAQ]},
 ], ensure_ascii=False)
@@ -157,13 +157,13 @@ page = f'''<!DOCTYPE html>
 <head>
 {GA}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>人の欲求のまとめ｜はじめて副業ナビ</title>
+<title>人の欲求のまとめ｜はじめて福業ナビ</title>
 <meta name="description" content="安心したい、自分で決めたい、人とつながりたい。人がみんな持っている欲求を、心理学の理論と日本の公的な調査から出典つきでまとめ、どんな困りごとにつながるかを商売のヒントとして書きました。">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://hatyu21-png.github.io/yokkyu.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:site_name" content="はじめて副業ナビ">
+<meta property="og:site_name" content="はじめて福業ナビ">
 <meta property="og:title" content="人の欲求のまとめ">
 <meta property="og:url" content="https://hatyu21-png.github.io/yokkyu.html">
 <meta property="og:description" content="人がみんな持っている欲求を、出典つきで。どんな困りごとにつながるかのヒントも。">
@@ -177,7 +177,7 @@ page = f'''<!DOCTYPE html>
 <body>
 {sprite}
 <header class="band"><div class="wrap">
-<a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>
+<a class="tab" href="./" style="text-decoration:none">はじめて福業ナビ</a>
 <div class="title-row">{ART}<h1>人の欲求のまとめ</h1></div>
 <p class="lede">人がみんな持っている欲求を、心理学の理論と日本の公的な調査から集めました。それぞれに、どんな困りごとにつながるかという商売のヒントをつけています。</p>
 <p class="meta">最終確認 {CHECKED} ・ 数字はすべて出典つき</p>
@@ -185,7 +185,7 @@ page = f'''<!DOCTYPE html>
 <nav aria-label="ページ内の目次"><div class="in"><a href="./">トップへ</a><a href="ideas.html">アプリのアイデア</a><a href="kangae.html">運営者の考え</a></div></nav>
 <main>
 {''.join(SECS)}{FAQ_HTML}</main>
-<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて副業ナビ</a> ・ {CHECKED}更新</p></div></footer>
+<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて福業ナビ</a> ・ {CHECKED}更新</p></div></footer>
 </body>
 </html>
 '''

@@ -92,7 +92,7 @@ QA = [
 ]
 ld = json.dumps([
  {"@context":"https://schema.org","@type":"WebPage","name":"稼げる話のお金の流れ","url":"https://hatyu21-png.github.io/nagare.html","inLanguage":"ja","dateModified":"2026-12-11",
-  "isPartOf":{"@type":"WebSite","name":"はじめて副業ナビ","url":"https://hatyu21-png.github.io/"},
+  "isPartOf":{"@type":"WebSite","name":"はじめて福業ナビ","url":"https://hatyu21-png.github.io/"},
   "description":"「レバレッジ取引で稼げる」「副業で稼げる」という発信の裏にあるお金の流れを、レバレッジ取引の会社の紹介報酬の仕組み、欧州で義務になっている損失口座の割合の表示、アフィリエイト収入の調査、ステルスマーケティング規制をもとに出典つきで説明するページ。"},
  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":t}} for q, t in QA]}
 ], ensure_ascii=False).replace('</', '<\\/')
@@ -204,13 +204,13 @@ page = f'''<!DOCTYPE html>
 <head>
 {GA}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>稼げる話のお金の流れ｜はじめて副業ナビ</title>
+<title>稼げる話のお金の流れ｜はじめて福業ナビ</title>
 <meta name="description" content="「レバレッジ取引で稼げる」「副業で稼げる」という発信の裏にあるお金の流れを、紹介報酬の仕組み、欧州で義務の「損をした口座の割合」の表示、アフィリエイト収入の調査、ステマ規制をもとに出典つきで説明します。広告や紹介リンクはありません。">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://hatyu21-png.github.io/nagare.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:site_name" content="はじめて副業ナビ">
+<meta property="og:site_name" content="はじめて福業ナビ">
 <meta property="og:title" content="稼げる話のお金の流れ">
 <meta property="og:url" content="https://hatyu21-png.github.io/nagare.html">
 <meta property="og:description" content="勝つか負けるかも、勝ち額も負け額も自分では決められない。すると1年で平均24万円減る計算に。数字を入れて確かめられる損の計算機つき。">
@@ -229,7 +229,7 @@ page = f'''<!DOCTYPE html>
 <body>
 {sprite}
 <header class="band"><div class="wrap">
-<a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>
+<a class="tab" href="./" style="text-decoration:none">はじめて福業ナビ</a>
 <h1>稼げる話のお金の流れ</h1>
 <p class="lede">「レバレッジ取引で稼げる」「この副業で稼げる」という話を見たら、誰にお金が入る仕組みなのかを一度確かめてみてください。紹介する人は、読者がもうかったかどうかに関係なく報酬を受け取れることがあります。為替の証拠金取引、デイトレード、ビットコインなどで損をした人の割合も、確かめられた範囲で載せています。このページに広告や紹介リンクはありません。</p>
 <p class="meta">最終確認 {CHECKED} ・ 特定の人やチャンネルを指すものではありません</p>
@@ -349,7 +349,7 @@ page = f'''<!DOCTYPE html>
 <div class="grid2">{faq}</div>
 </div></section>
 </main>
-<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて副業ナビ</a> ・ {CHECKED}更新</p></div></footer>
+<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて福業ナビ</a> ・ {CHECKED}更新</p></div></footer>
 </body>
 </html>
 '''

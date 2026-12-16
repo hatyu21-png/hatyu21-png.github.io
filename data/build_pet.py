@@ -173,7 +173,7 @@ FAQ = [
 LD = json.dumps([
  {"@context": "https://schema.org", "@type": "WebPage", "name": "ペットは家族：飼い主の気持ちと困りごと", "url": "https://hatyu21-png.github.io/pet.html", "inLanguage": "ja",
   "description": "犬や猫を家族と感じる飼い主の気持ちと困りごと（飼われている数、飼ってよかったこと、飼えない理由、高齢のペット、災害と同行避難、ペットロス、市場、マイクロチップ、アメリカ）を、公的な調査と研究から出典と年つきでまとめ、困りごとから見える商売のヒントを書いたページ。",
-  "isPartOf": {"@type": "WebSite", "name": "はじめて副業ナビ", "url": "https://hatyu21-png.github.io/"}, "dateModified": "2026-12-13",
+  "isPartOf": {"@type": "WebSite", "name": "はじめて福業ナビ", "url": "https://hatyu21-png.github.io/"}, "dateModified": "2026-12-13",
   "citation": [u for u, _ in S.values()]},
  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": t}} for q, t in FAQ]},
 ], ensure_ascii=False)
@@ -184,13 +184,13 @@ page = f'''<!DOCTYPE html>
 <head>
 {GA}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ペットは家族：飼い主の気持ちと困りごと｜はじめて副業ナビ</title>
+<title>ペットは家族：飼い主の気持ちと困りごと｜はじめて福業ナビ</title>
 <meta name="description" content="犬や猫を家族と感じる飼い主の気持ちと困りごとを、公的な調査と研究から出典と年つきでまとめました。飼えない理由、年をとるペット、災害、別れ、市場の数字と、困りごとから見える商売のヒントも。">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://hatyu21-png.github.io/pet.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:site_name" content="はじめて副業ナビ">
+<meta property="og:site_name" content="はじめて福業ナビ">
 <meta property="og:title" content="ペットは家族：飼い主の気持ちと困りごと">
 <meta property="og:url" content="https://hatyu21-png.github.io/pet.html">
 <meta property="og:description" content="犬と猫を家族と感じる人の気持ちと困りごとを、出典つきで。商売のヒントも。">
@@ -204,7 +204,7 @@ page = f'''<!DOCTYPE html>
 <body>
 {sprite}
 <header class="band"><div class="wrap">
-<a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>
+<a class="tab" href="./" style="text-decoration:none">はじめて福業ナビ</a>
 <div class="title-row">{ART}<h1>ペットは家族：飼い主の気持ちと困りごと</h1></div>
 <p class="lede">犬や猫を家族と感じる人の気持ちと、そこから生まれる困りごとを、公的な調査と研究から出典と年つきで集めました。</p>
 <p class="meta">最終確認 {CHECKED} ・ 数字はすべて出典と年つき</p>
@@ -212,7 +212,7 @@ page = f'''<!DOCTYPE html>
 <nav aria-label="ページ内の目次"><div class="in"><a href="./">トップへ</a><a href="yokkyu.html">人の欲求のまとめ</a><a href="kangae.html">運営者の考え</a></div></nav>
 <main>
 {''.join(SECS)}{FAQ_HTML}</main>
-<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて副業ナビ</a> ・ {CHECKED}更新</p></div></footer>
+<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて福業ナビ</a> ・ {CHECKED}更新</p></div></footer>
 </body>
 </html>
 '''

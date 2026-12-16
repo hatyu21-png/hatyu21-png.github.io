@@ -123,13 +123,13 @@ page = f'''<!DOCTYPE html>
 <head>
 {GA}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>運営者の考え｜はじめて副業ナビ</title>
-<meta name="description" content="はじめて副業ナビの運営者の考えと体験。ひとりの意見で、確かめた事実ではありません。事実と出典は、意見とは分けて書いています。">
+<title>運営者の考え｜はじめて福業ナビ</title>
+<meta name="description" content="はじめて福業ナビの運営者の考えと体験。ひとりの意見で、確かめた事実ではありません。事実と出典は、意見とは分けて書いています。">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://hatyu21-png.github.io/kangae.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:site_name" content="はじめて副業ナビ">
+<meta property="og:site_name" content="はじめて福業ナビ">
 <meta property="og:title" content="運営者の考え">
 <meta property="og:url" content="https://hatyu21-png.github.io/kangae.html">
 <meta property="og:description" content="運営者の考えと体験。ひとりの意見で、確かめた事実ではありません。">
@@ -142,7 +142,7 @@ page = f'''<!DOCTYPE html>
 <body>
 {sprite}
 <header class="band"><div class="wrap">
-<a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>
+<a class="tab" href="./" style="text-decoration:none">はじめて福業ナビ</a>
 <h1>運営者の考え</h1>
 <p class="lede">このサイトの運営者が、思っていることをそのまま書くページです。</p>
 <p class="meta">最終確認 {CHECKED} ・ 特定の人や会社を指すものではありません</p>
@@ -157,7 +157,7 @@ page = f'''<!DOCTYPE html>
 {items}</div>
 </div></section>
 </main>
-<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて副業ナビ</a> ・ {CHECKED}更新</p></div></footer>
+<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて福業ナビ</a> ・ {CHECKED}更新</p></div></footer>
 </body>
 </html>
 '''

@@ -40,7 +40,7 @@ FSA_FX = 'https://www.fsa.go.jp/ordinary/iwagai/index.html'
 FSA_MU = 'https://www.fsa.go.jp/ordinary/chuui/mutouroku.html'
 ld = json.dumps({"@context":"https://schema.org","@type":"WebPage","name":"お金と詐欺の危機管理",
     "url":"https://hatyu21-png.github.io/kiki.html","inLanguage":"ja","dateModified":d['checked'],
-    "isPartOf":{"@type":"WebSite","name":"はじめて副業ナビ","url":"https://hatyu21-png.github.io/"},
+    "isPartOf":{"@type":"WebSite","name":"はじめて福業ナビ","url":"https://hatyu21-png.github.io/"},
     "description":"金融庁、警察庁、国民生活センターの発表をもとに、SNS型投資詐欺の手口と見分け方、レバレッジ取引など合法な取引にもある損失のリスク、相談先をまとめたページ。最近の注意情報を日付つきで載せています。"},
     ensure_ascii=False).replace('</','<\\/')
 page = f'''<!DOCTYPE html>
@@ -56,13 +56,13 @@ page = f'''<!DOCTYPE html>
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>お金と詐欺の危機管理｜はじめて副業ナビ</title>
+<title>お金と詐欺の危機管理｜はじめて福業ナビ</title>
 <meta name="description" content="SNS型投資詐欺の手口と見分け方、レバレッジ取引など合法な取引にもある損失のリスク、困ったときの相談先を、金融庁、警察庁、国民生活センターの発表をもとにまとめました。最近の注意情報も日付つきで載せています。">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://hatyu21-png.github.io/kiki.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:site_name" content="はじめて副業ナビ">
+<meta property="og:site_name" content="はじめて福業ナビ">
 <meta property="og:title" content="お金と詐欺の危機管理">
 <meta property="og:url" content="https://hatyu21-png.github.io/kiki.html">
 <meta name="theme-color" content="#ffffff">
@@ -74,7 +74,7 @@ page = f'''<!DOCTYPE html>
 <body>
 {sprite}
 <header class="band"><div class="wrap">
-<a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>
+<a class="tab" href="./" style="text-decoration:none">はじめて福業ナビ</a>
 <h1>お金と詐欺の危機管理</h1>
 <p class="lede">「必ずもうかる」「AIが自動で増やす」という話の多くは、お金をだまし取る入口です。法律で認められた取引でも、お金が減ることはあります。公的な発表をもとに、守り方をまとめました。このページに広告は置いていません。</p>
 <p class="meta">最終確認 {e(checked)}</p>
@@ -129,7 +129,7 @@ page = f'''<!DOCTYPE html>
 </div>
 </div></section>
 </main>
-<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて副業ナビ</a> ・ {e(checked)}更新</p></div></footer>
+<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて福業ナビ</a> ・ {e(checked)}更新</p></div></footer>
 </body>
 </html>
 '''

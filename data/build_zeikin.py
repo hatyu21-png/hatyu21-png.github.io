@@ -176,7 +176,7 @@ FAQ = [
 LD = json.dumps([
  {"@context": "https://schema.org", "@type": "WebPage", "name": "副業の税金のしくみと、メリット・デメリット", "url": "https://hatyu21-png.github.io/zeikin.html", "inLanguage": "ja",
   "description": "副業の所得税（確定申告）と住民税のしくみ、雑所得と事業所得、経費、帳簿、インボイス、社会保険、メリットとデメリット、よく出回っている税金の話と実際を、国税庁などの出典つきで説明するページ。",
-  "isPartOf": {"@type": "WebSite", "name": "はじめて副業ナビ", "url": "https://hatyu21-png.github.io/"}, "dateModified": "2026-12-13",
+  "isPartOf": {"@type": "WebSite", "name": "はじめて福業ナビ", "url": "https://hatyu21-png.github.io/"}, "dateModified": "2026-12-13",
   "citation": [u for u, _ in S.values()]},
  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": t}} for q, t in FAQ]},
 ], ensure_ascii=False)
@@ -187,13 +187,13 @@ page = f'''<!DOCTYPE html>
 <head>
 {GA}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>副業の税金のしくみと、メリット・デメリット｜はじめて副業ナビ</title>
+<title>副業の税金のしくみと、メリット・デメリット｜はじめて福業ナビ</title>
 <meta name="description" content="副業の確定申告と住民税のしくみを順番に。雑所得と事業所得、経費、帳簿、インボイス、社会保険、メリットとデメリット、ネットでよく見る税金の話と実際を、国税庁などの出典つきでやさしく説明します。">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://hatyu21-png.github.io/zeikin.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:site_name" content="はじめて副業ナビ">
+<meta property="og:site_name" content="はじめて福業ナビ">
 <meta property="og:title" content="副業の税金のしくみと、メリット・デメリット">
 <meta property="og:url" content="https://hatyu21-png.github.io/zeikin.html">
 <meta property="og:description" content="確定申告と住民税、経費、インボイス、よく出回っている話と実際。国税庁などの出典つきで。">
@@ -207,7 +207,7 @@ page = f'''<!DOCTYPE html>
 <body>
 {sprite}
 <header class="band"><div class="wrap">
-<a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>
+<a class="tab" href="./" style="text-decoration:none">はじめて福業ナビ</a>
 <div class="title-row">{ART}<h1>副業の税金のしくみと、メリット・デメリット</h1></div>
 <p class="lede">副業をするときの税金（確定申告と住民税）を順番に。メリットとデメリット、ネットでよく見る税金の話と実際も、国税庁などの出典つきでまとめました。</p>
 <p class="meta">最終確認 {CHECKED} ・ 決まりは変わります。自分の場合は国税庁、税務署、市区町村、税理士で確かめてください</p>
@@ -215,7 +215,7 @@ page = f'''<!DOCTYPE html>
 <nav aria-label="ページ内の目次"><div class="in"><a href="./">トップへ</a><a href="annai.html#start">始める前に</a><a href="mawaru.html">世の中のしくみ</a></div></nav>
 <main>
 {''.join(SECS)}{FAQ_HTML}</main>
-<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて副業ナビ</a> ・ {CHECKED}更新</p></div></footer>
+<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて福業ナビ</a> ・ {CHECKED}更新</p></div></footer>
 </body>
 </html>
 '''

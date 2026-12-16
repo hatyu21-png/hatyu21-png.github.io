@@ -125,7 +125,7 @@ FAQ = [
 LD = json.dumps([
  {"@context": "https://schema.org", "@type": "WebPage", "name": "まじめな人・いい人が損をしやすいしくみ", "url": "https://hatyu21-png.github.io/majime.html", "inLanguage": "ja",
   "description": "世の中の不条理に見える「まじめな人・いい人が損をする」しくみを、ただ乗り、情報の差、期待の重さ、評価されにくい仕事、協調性と収入、与える人の6つに分け、研究の出典つきで説明するページ。",
-  "isPartOf": {"@type": "WebSite", "name": "はじめて副業ナビ", "url": "https://hatyu21-png.github.io/"}, "dateModified": "2026-12-16",
+  "isPartOf": {"@type": "WebSite", "name": "はじめて福業ナビ", "url": "https://hatyu21-png.github.io/"}, "dateModified": "2026-12-16",
   "citation": [u for u, _ in S.values()]},
  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": t}} for q, t in FAQ]},
 ], ensure_ascii=False)
@@ -136,13 +136,13 @@ page = f'''<!DOCTYPE html>
 <head>
 {GA}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>世の中の不条理：まじめな人・いい人が損をしやすいしくみ｜はじめて副業ナビ</title>
+<title>世の中の不条理：まじめな人・いい人が損をしやすいしくみ｜はじめて福業ナビ</title>
 <meta name="description" content="まじめな人やいい人が損をしやすいのはなぜか。ただ乗り、情報の差、期待の重さ、評価されにくい仕事、やさしさと収入、与える人の6つのしくみを、研究の出典つきで説明し、守る目も紹介します。">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://hatyu21-png.github.io/majime.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:site_name" content="はじめて副業ナビ">
+<meta property="og:site_name" content="はじめて福業ナビ">
 <meta property="og:title" content="まじめな人・いい人が損をしやすいしくみ">
 <meta property="og:url" content="https://hatyu21-png.github.io/majime.html">
 <meta property="og:description" content="世の中の不条理を、6つのしくみに分けて、研究の出典つきで。">
@@ -156,7 +156,7 @@ page = f'''<!DOCTYPE html>
 <body>
 {sprite}
 <header class="band"><div class="wrap">
-<a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>
+<a class="tab" href="./" style="text-decoration:none">はじめて福業ナビ</a>
 <div class="title-row">{ART}<h1>まじめな人・いい人が損をしやすいしくみ</h1></div>
 <p class="lede">世の中の不条理に見えることを、しくみごとに分けて、研究の出典つきで説明します。よさをやめずに損を減らす手がかりも、同じ研究から紹介します。</p>
 <p class="meta">最終確認 {CHECKED} ・ 研究論文と、研究機関や学会の公式ページをもとにしています</p>
@@ -164,7 +164,7 @@ page = f'''<!DOCTYPE html>
 <nav aria-label="ページ内の目次"><div class="in"><a href="./">トップへ</a><a href="shigarami.html">人間関係のしがらみ</a><a href="kangae.html">運営者の考え</a></div></nav>
 <main>
 {''.join(SECS)}{FAQ_HTML}</main>
-<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて副業ナビ</a> ・ {CHECKED}更新</p></div></footer>
+<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて福業ナビ</a> ・ {CHECKED}更新</p></div></footer>
 </body>
 </html>
 '''

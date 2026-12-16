@@ -113,7 +113,7 @@ FAQ_HTML = ('<section class="band sec" id="faq"><div class="wrap"><h2>よくあ�
             + ''.join(f'<div class="item"><h3>{esc(q)}</h3><p>{esc(a)}</p></div>' for q, a in FAQ) + '</div></div></section>')
 LD = json.dumps({'@context': 'https://schema.org', '@graph': [
   {'@type': 'WebPage', 'name': '向いている副業の診断', 'url': 'https://hatyu21-png.github.io/shindan.html', 'inLanguage': 'ja',
-   'dateModified': '2026-12-13', 'isPartOf': {'@type': 'WebSite', 'name': 'はじめて副業ナビ', 'url': 'https://hatyu21-png.github.io/'},
+   'dateModified': '2026-12-13', 'isPartOf': {'@type': 'WebSite', 'name': 'はじめて福業ナビ', 'url': 'https://hatyu21-png.github.io/'},
    'description': '10の質問にタップで答えると、向いていそうな副業の方向が2〜3つと、その理由、くわしいページ、最初の小さな一歩がわかる無料の診断。答えは送らず、保存もしません。収入を約束するものではありません。'},
   {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in FAQ]}]},
   ensure_ascii=False).replace('</', '<\\/')
@@ -201,13 +201,13 @@ page = f'''<!DOCTYPE html>
 <head>
 {GA}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>向いている副業の診断（無料・10問）｜はじめて副業ナビ</title>
+<title>向いている副業の診断（無料・10問）｜はじめて福業ナビ</title>
 <meta name="description" content="10の質問にタップで答えると、向いていそうな副業の方向が2〜3つと、くわしいページ、最初の小さな一歩がわかります。無料・登録なし。答えは送らず保存もしません。収入を約束するものではありません。">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://hatyu21-png.github.io/shindan.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:site_name" content="はじめて副業ナビ">
+<meta property="og:site_name" content="はじめて福業ナビ">
 <meta property="og:title" content="向いている副業の診断（無料・10問）">
 <meta property="og:url" content="https://hatyu21-png.github.io/shindan.html">
 <meta property="og:description" content="10問に答えると、向いていそうな副業の方向と最初の一歩がわかります。答えは送りません。">
@@ -220,7 +220,7 @@ page = f'''<!DOCTYPE html>
 <body>
 {sprite}
 <header class="band"><div class="wrap">
-<a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>
+<a class="tab" href="./" style="text-decoration:none">はじめて福業ナビ</a>
 <div class="title-row">{ART}<h1>向いている副業の診断</h1></div>
 <p class="lede">10の質問にタップで答えると、向いていそうな副業の方向と、最初の小さな一歩がわかります。無料で、登録もいりません。</p>
 <p class="meta">{CHECKED}作成 ・ 答えは送らず、保存もしません（数えるのは、どの方向が出たかと結果のリンクが押された数だけ）</p>
@@ -244,7 +244,7 @@ page = f'''<!DOCTYPE html>
 </ul></div></section>
 {FAQ_HTML}
 </main>
-<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて副業ナビ</a> ・ {CHECKED}更新</p></div></footer>
+<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて福業ナビ</a> ・ {CHECKED}更新</p></div></footer>
 {JS}
 </body>
 </html>

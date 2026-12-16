@@ -84,7 +84,7 @@ notice = ('このページには広告のリンクがあります。「広告」
 checked = jd(d['checked'])
 ld = json.dumps({"@context":"https://schema.org","@type":"WebPage","name":"資格・タイプ別 副業サイトの選び方",
     "url":"https://hatyu21-png.github.io/shikaku.html","inLanguage":"ja","dateModified":d['checked'],
-    "isPartOf":{"@type":"WebSite","name":"はじめて副業ナビ","url":"https://hatyu21-png.github.io/"},
+    "isPartOf":{"@type":"WebSite","name":"はじめて福業ナビ","url":"https://hatyu21-png.github.io/"},
     "description":"持っている資格や得意なことから、向いている副業サイトを選べるページ。タイミー、ジモティー、クラウドワークス、ランサーズ、ココナラ、教育訓練給付の特徴と手数料を、公式ページで確かめて出典つきでまとめています。"},
     ensure_ascii=False).replace('</','<\\/')
 page = f'''<!DOCTYPE html>
@@ -100,13 +100,13 @@ page = f'''<!DOCTYPE html>
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>資格・タイプ別 副業サイトの選び方｜はじめて副業ナビ</title>
+<title>資格・タイプ別 副業サイトの選び方｜はじめて福業ナビ</title>
 <meta name="description" content="持っている資格や得意なことから、向いている副業サイトを選べます。タイミー、ジモティー、クラウドワークス、ランサーズ、ココナラ、教育訓練給付の特徴、手数料、注意点を公式ページで確かめ、出典つきでまとめました。">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://hatyu21-png.github.io/shikaku.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:site_name" content="はじめて副業ナビ">
+<meta property="og:site_name" content="はじめて福業ナビ">
 <meta property="og:title" content="資格・タイプ別 副業サイトの選び方">
 <meta property="og:url" content="https://hatyu21-png.github.io/shikaku.html">
 <meta name="theme-color" content="#ffffff">
@@ -118,7 +118,7 @@ page = f'''<!DOCTYPE html>
 <body>
 {sprite}
 <header class="band" style="padding-bottom:0"><div class="wrap">
-<a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>
+<a class="tab" href="./" style="text-decoration:none">はじめて福業ナビ</a>
 <h1>資格・タイプ別 副業サイトの選び方</h1>
 <p class="lede">副業のサイトは数が多く、どれが自分に合うのか迷いがちです。持っている資格や得意なことから、向いているサイトを選べるようにまとめました。手数料は{e(checked)}に各サービスの公式ページで確かめた内容です。</p>
 <div class="notice">{ic("eye")}<p style="margin:0">{e(notice)}</p></div>
@@ -154,7 +154,7 @@ page = f'''<!DOCTYPE html>
 <p><a class="go" href="annai.html#scam">詐欺の見分け方を見る</a></p>
 </div></section>
 </main>
-<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて副業ナビ</a> ・ {e(checked)}更新</p></div></footer>
+<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて福業ナビ</a> ・ {e(checked)}更新</p></div></footer>
 </body>
 </html>
 '''

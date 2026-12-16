@@ -13,7 +13,7 @@ GOOGLE_COOKIES = ext('https://policies.google.com/technologies/cookies?hl=ja', '
 GA_OPTOUT = ext('https://tools.google.com/dlpage/gaoptout?hl=ja', 'Googleアナリティクス オプトアウト アドオン')
 PAGES = {
  'privacy.html': ('プライバシーについて',
-  'はじめて副業ナビが集める情報と、Googleアナリティクス（Cookie）の使い方、止め方をまとめたページです。',
+  'はじめて福業ナビが集める情報と、Googleアナリティクス（Cookie）の使い方、止め方をまとめたページです。',
   'このサイトが集める情報と、アクセス解析の使い方、止め方です。',
   [('ひとことで', '<p>会員登録や問い合わせフォームはなく、名前や連絡先など、あなたを特定する情報は集めません。どのページがよく読まれているかを知るために、アクセス解析（Googleアナリティクス）と閲覧数のカウンターを使っています。</p>'),
    ('Googleアナリティクス（アクセス解析）', '<p>ページの閲覧数や、どのページがよく読まれているかを知り、サイトを良くするために、Googleアナリティクスを使っています。Googleアナリティクスは、Cookie（ブラウザに保存される小さな記録）を使います。</p>'
@@ -24,7 +24,7 @@ PAGES = {
    ('広告について', '<p>今は、このサイトに広告や紹介リンクはありません。今後載せるときは、「広告」または「PR」と表示し、このページも書き直します。レバレッジ取引や投資をすすめる広告は載せません。</p>'),
    ('このページの変更', f'<p>このページは、使う仕組みが変わったときに書き直します。最終更新は{TODAY}です。サイトの考え方は<a href="annai.html#about">「このサイトについて」</a>、注意書きは<a href="menseki.html">「注意書き（免責）」</a>にあります。</p>')]),
  'menseki.html': ('注意書き（免責）',
-  'はじめて副業ナビの情報の使い方についての注意書きです。情報は参考で、判断はご自身で。収入の約束や、税金・法律・医療・投資の助言ではありません。',
+  'はじめて福業ナビの情報の使い方についての注意書きです。情報は参考で、判断はご自身で。収入の約束や、税金・法律・医療・投資の助言ではありません。',
   '情報は参考にとどめて、最後はご自身で判断してください。',
   [('ひとことで', '<p>このサイトの情報は、判断の参考にしてもらうためのものです。副業や、お金の使い方を決めるのは、あなた自身です。</p>'),
    ('収入は約束しません', '<p>「必ず稼げる」「このとおりにすれば稼げる」とは書きません。副業の収入は人によって大きく違い、お金が減ることもあります。「向いている副業の診断」の結果も目安で、向いているかどうかや収入を約束するものではありません。</p>'),
@@ -40,7 +40,7 @@ apply = runpy.run_path(os.path.join(here, 'simple.py'))['apply']
 for name, (title, desc, lede, secs) in PAGES.items():
     head = tpl[:tpl.index('</head>')]
     head = re.sub(r'<script type="application/ld\+json"[\s\S]*?</script>\n?', '', head)
-    head = re.sub(r'<title>[\s\S]*?</title>', f'<title>{title}｜はじめて副業ナビ</title>', head)
+    head = re.sub(r'<title>[\s\S]*?</title>', f'<title>{title}｜はじめて福業ナビ</title>', head)
     head = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{desc}">', head)
     head = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{BASE}{name}">', head)
     head = re.sub(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{title}">', head)
@@ -48,7 +48,7 @@ for name, (title, desc, lede, secs) in PAGES.items():
     head = re.sub(r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{desc}">', head)
     head = head.replace('<meta property="og:type" content="article">', '<meta property="og:type" content="website">')
     body_start = tpl[tpl.index('</head>'):tpl.index('<header class="band">')]
-    header = (f'<header class="band"><div class="wrap">\n<a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>\n'
+    header = (f'<header class="band"><div class="wrap">\n<a class="tab" href="./" style="text-decoration:none">はじめて福業ナビ</a>\n'
               f'<h1>{title}</h1>\n<p class="lede">{lede}</p>\n<p class="meta">最終更新 {TODAY}</p>\n</div></header>\n')
     body = ''.join(f'<section class="band sec" id="s{i+1}"><div class="wrap">\n<h2>{h}</h2>\n{c}\n</div></section>\n' for i, (h, c) in enumerate(secs))
     main = f'<main>\n{body}</main>'

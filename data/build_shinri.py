@@ -169,7 +169,7 @@ FAQ = [
 LD = json.dumps([
  {"@context": "https://schema.org", "@type": "WebPage", "name": "売れる仕組みと心理", "url": "https://hatyu21-png.github.io/shinri.html", "inLanguage": "ja",
   "description": "ガチャ、セール、サブスク、後払い、SNSなど、人の心理を使って売上を上げる35の仕組みを、論文と国の機関の資料から出典つきで6つの分野にまとめたページ。売る側として越えてはいけない線も書いています。",
-  "isPartOf": {"@type": "WebSite", "name": "はじめて副業ナビ", "url": "https://hatyu21-png.github.io/"}, "dateModified": "2026-12-13",
+  "isPartOf": {"@type": "WebSite", "name": "はじめて福業ナビ", "url": "https://hatyu21-png.github.io/"}, "dateModified": "2026-12-13",
   "citation": [u for u, _ in S.values()]},
  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": t}} for q, t in FAQ]},
 ], ensure_ascii=False)
@@ -180,13 +180,13 @@ page = f'''<!DOCTYPE html>
 <head>
 {GA}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>売れる仕組みと心理｜はじめて副業ナビ</title>
+<title>売れる仕組みと心理｜はじめて福業ナビ</title>
 <meta name="description" content="ガチャ、セールの「今だけ」、初回無料のサブスク、後払い、SNSのいいね。人の心理を使って売上を上げる35の仕組みを、論文と国の機関の資料から出典つきでまとめました。売る側として越えてはいけない線も書いています。">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://hatyu21-png.github.io/shinri.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:site_name" content="はじめて副業ナビ">
+<meta property="og:site_name" content="はじめて福業ナビ">
 <meta property="og:title" content="売れる仕組みと心理">
 <meta property="og:url" content="https://hatyu21-png.github.io/shinri.html">
 <meta property="og:description" content="人の心理を使って売上を上げる35の仕組みを、出典つきで。気づくための合図と、売る側の線も。">
@@ -200,7 +200,7 @@ page = f'''<!DOCTYPE html>
 <body>
 {sprite}
 <header class="band"><div class="wrap">
-<a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>
+<a class="tab" href="./" style="text-decoration:none">はじめて福業ナビ</a>
 <div class="title-row">{ART}<h1>売れる仕組みと心理</h1></div>
 <p class="lede">ガチャ、セール、サブスク、後払い、SNS。人の心理を使って売上を上げる35の仕組みを、出典つきで集めました。</p>
 <p class="meta">最終確認 {CHECKED} ・ 研究と数字はすべて出典つき</p>
@@ -208,7 +208,7 @@ page = f'''<!DOCTYPE html>
 <nav aria-label="ページ内の目次"><div class="in"><a href="./">トップへ</a><a href="katayori.html">情報のかたより</a><a href="kangae.html">運営者の考え</a></div></nav>
 <main>
 {''.join(SECS)}{FAQ_HTML}</main>
-<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて副業ナビ</a> ・ {CHECKED}更新</p></div></footer>
+<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて福業ナビ</a> ・ {CHECKED}更新</p></div></footer>
 </body>
 </html>
 '''

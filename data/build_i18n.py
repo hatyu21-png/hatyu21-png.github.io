@@ -40,8 +40,8 @@ REMEMBER = ('<script>document.addEventListener("click",function(e){var a=e.targe
 
 T = {
  'en': {
-  'name': 'First Side-Job Navi',
-  'title': 'First Side-Job Navi | Side jobs in Japan and "make money with AI" scams, with sources',
+  'name': 'Fukugyo Navi',
+  'title': 'Fukugyo Navi | Side jobs in Japan and "make money with AI" scams, with sources',
   'desc': 'An information site for people who want to work steadily and honestly and choose a side job in Japan without getting scammed. Sources and dates for every figure.',
   'lede_b': '▶ Your side-job adventure starts here.',
   'lede': "A site for choosing and starting your first side job without getting scammed. First, learn how to protect your money.",
@@ -51,14 +51,15 @@ T = {
   'pins': ["By type", "By license", "Hidden gems", "First steps", "Side-job taxes", "Scam alert", "Trouble log", "Where to ask", "Success & failure", "Protect money", "Money flow"],
   'others': ["Our pillars", "Protect yourself", "Know yourself", "Don't carry it alone", "Live your way", "Other", "Why earnest, kind people lose out", "Selling and psychology", "Bias in information", "Social ties and pressure", "What people want", "Which side jobs suit you (quiz)", "Where to turn for help (Japan)", "How society works", "The world now", "Pets are family", "Opinions", "App ideas", "About this site", "All pages"],
   'pillar': "Here, a side job is not only a way to earn money. It is a second kind of work that helps you find yourself, like a trusted companion in life. In an unfair world: protect yourself, know yourself, be yourself, and don't carry it all alone. So that people who deserve it are truly rewarded. People and AI, getting along. We want this to feel like coming home: a place to sort out your thoughts a little and be yourself again.",
+  'fuku': "Fukugyo is what this site calls a side job: in Japanese it sounds the same as the word for side job, and fuku means happiness. A side job that brings happiness to you and the people around you, not only money.",
   'updated': "Updated December 16, 2026", 'privacy': 'Privacy (Japanese)', 'disclaimer': 'Disclaimer (Japanese)',
   'visits': 'Today <b class="vt">―</b> ・ Total since Dec 12 <b class="va">―</b>',
-  'page_name': 'First Side-Job Navi: connecting people who want to start a side job with suitable sites and places to ask',
-  'page_desc': 'The top page of First Side-Job Navi. From the big tree, go to guides on choosing side-job sites, spotting scams, daily trouble reports and public help desks in Japan.',
+  'page_name': 'Fukugyo Navi: connecting people who want to start a side job with suitable sites and places to ask',
+  'page_desc': 'The top page of Fukugyo Navi. From the big tree, go to guides on choosing side-job sites, spotting scams, daily trouble reports and public help desks in Japan.',
  },
  'zh': {
-  'name': '副业入门导航',
-  'title': '副业入门导航｜日本的副业与“用AI赚钱”诈骗知识（附出处）',
+  'name': '福业导航',
+  'title': '福业导航｜日本的副业与“用AI赚钱”诈骗知识（附出处）',
   'desc': '为想踏实做事、不被骗地选择日本副业的人准备的信息网站。所有数字都附有出处和日期。',
   'lede_b': '▶ 副业之旅，从这里开始。',
   'lede': "这是一个帮助你不被骗地选择并开始第一份副业的网站。首先，学习守护钱财的知识。",
@@ -68,14 +69,15 @@ T = {
   'pins': ["按类型选", "按资格选", "宝藏网站", "开始之前", "副业的税", "小心诈骗", "烦恼报告", "咨询窗口", "成功与失败的故事", "守护钱财", "钱的流向"],
   'others': ["本站的支柱", "保护自己", "了解自己", "不独自承担", "活出自己", "其他", "认真善良的人为何容易吃亏", "销售的机制与心理", "信息的偏向", "人际关系的束缚", "人的需求汇总", "适合你的副业测试", "撑不住时的咨询窗口（日本）", "社会的运作", "世界的现在", "宠物是家人", "运营者的想法", "应用点子", "关于本站", "全部页面"],
   'pillar': "这里说的副业，不只是赚钱的手段，而是帮助你找到自己、像人生伙伴一样的另一份工作。在不公平的世界里，保护自己，了解自己，活出自己，不独自承担一切。让应得回报的人，真正得到回报。人与AI，和睦相处。我们希望这里像回家一样，让你稍微理清思绪，找回自己。",
+  'fuku': "“福业”是本站对副业的叫法：在日语里，它和“副业”读音相同，“福”是幸福的意思。不只是为了钱，而是能给自己和身边的人带来幸福的副业。",
   'updated': "2026年12月16日更新", 'privacy': '隐私（日文）', 'disclaimer': '免责声明（日文）',
   'visits': '今天 <b class="vt">―</b> 人 ・ 自12月12日起累计 <b class="va">―</b> 人',
-  'page_name': '副业入门导航：连接想开始副业的人与合适的网站和咨询窗口',
-  'page_desc': '副业入门导航的首页。从大树的入口可以前往副业网站的选择方法、识别诈骗、每日烦恼报告、日本的公共咨询窗口等页面。',
+  'page_name': '福业导航：连接想开始副业的人与合适的网站和咨询窗口',
+  'page_desc': '福业导航的首页。从大树的入口可以前往副业网站的选择方法、识别诈骗、每日烦恼报告、日本的公共咨询窗口等页面。',
  },
  'ko': {
-  'name': '처음 부업 내비',
-  'title': '처음 부업 내비｜일본의 부업과 “AI로 돈 벌기” 사기에 대한 지식(출처 포함)',
+  'name': '행복 부업 내비',
+  'title': '행복 부업 내비｜일본의 부업과 “AI로 돈 벌기” 사기에 대한 지식(출처 포함)',
   'desc': '성실하게 꾸준히 하고 싶은 사람이 속지 않고 일본에서 부업을 고르기 위한 정보 사이트입니다. 모든 숫자에 출처와 날짜를 달았습니다.',
   'lede_b': '▶ 여기서 부업 여행이 시작됩니다.',
   'lede': "처음 하는 부업을 속지 않고 골라서 시작하기 위한 사이트입니다. 먼저 돈을 지키는 지식부터.",
@@ -85,14 +87,15 @@ T = {
   'pins': ["유형으로 찾기", "자격으로 찾기", "숨은 사이트", "시작하기 전에", "부업 세금", "사기 주의", "고민 리포트", "상담 창구", "성공과 실패 이야기", "돈 지키기", "돈의 흐름"],
   'others': ["이 사이트의 기둥", "나를 지키기", "나를 알기", "혼자 짊어지지 않기", "나답게 살기", "그 밖에", "성실하고 착한 사람이 손해 보는 구조", "팔리는 구조와 심리", "정보의 쏠림", "인간관계의 얽매임", "사람의 욕구 정리", "나에게 맞는 부업 진단", "혼자 감당하기 힘들 때의 상담처(일본)", "세상의 구조", "지금의 세계", "반려동물은 가족", "운영자 생각", "앱 아이디어", "사이트 소개", "전체 페이지"],
   'pillar': "여기서 말하는 부업은 돈을 버는 것만이 아니라, 나를 찾기 위한, 인생의 든든한 동반자 같은 또 하나의 일입니다. 불합리한 세상에서 나를 지키고, 나를 알고, 나답게, 혼자 다 짊어지지 않고 살기. 보상받아야 할 사람이 제대로 보상받도록. 사람도 AI도 사이좋게. 이곳이 집에 돌아온 것처럼, 머릿속을 조금 정리하고 나 자신으로 돌아올 수 있는 곳이 되길 바랍니다.",
+  'fuku': "이 사이트에서는 부업을 ‘福業(후쿠교)’라고 부릅니다. 일본어로 ‘副業(부업)’과 발음이 같고, ‘福’은 행복이라는 뜻입니다. 돈만이 아니라 나와 주변 사람의 행복으로 이어지는 부업입니다.",
   'updated': "2026년 12월 16일 업데이트", 'privacy': '개인정보(일본어)', 'disclaimer': '면책(일본어)',
   'visits': '오늘 <b class="vt">―</b>명 ・ 12월 12일부터 합계 <b class="va">―</b>명',
-  'page_name': '처음 부업 내비: 부업을 시작하고 싶은 사람과 맞는 사이트, 상담 창구를 이어 주는 곳',
-  'page_desc': '처음 부업 내비의 첫 페이지입니다. 큰 나무의 입구에서 부업 사이트 고르는 법, 사기 구별법, 매일의 고민 리포트, 일본의 공적 상담 창구 등으로 이동할 수 있습니다.',
+  'page_name': '행복 부업 내비: 부업을 시작하고 싶은 사람과 맞는 사이트, 상담 창구를 이어 주는 곳',
+  'page_desc': '행복 부업 내비의 첫 페이지입니다. 큰 나무의 입구에서 부업 사이트 고르는 법, 사기 구별법, 매일의 고민 리포트, 일본의 공적 상담 창구 등으로 이동할 수 있습니다.',
  },
  'es': {
-  'name': 'Guía Primer Trabajo Extra',
-  'title': 'Guía Primer Trabajo Extra | Trabajos extra en Japón y estafas de "gana dinero con IA", con fuentes',
+  'name': 'Guía Fukugyo',
+  'title': 'Guía Fukugyo | Trabajos extra en Japón y estafas de "gana dinero con IA", con fuentes',
   'desc': 'Sitio informativo para quienes quieren trabajar con constancia y honestidad y elegir un trabajo extra en Japón sin caer en estafas. Todas las cifras llevan fuente y fecha.',
   'lede_b': '▶ Aquí empieza tu aventura del trabajo extra.',
   'lede': "Un sitio para elegir y empezar tu primer trabajo extra sin caer en estafas. Primero, aprende a proteger tu dinero.",
@@ -102,14 +105,15 @@ T = {
   'pins': ["Por tipo", "Por titulación", "Sitios ocultos", "Antes de empezar", "Impuestos", "Ojo: estafas", "Problemas", "Dónde consultar", "Éxito y fracaso", "Proteger dinero", "Flujo del dinero"],
   'others': ["Nuestros pilares", "Protegerte", "Conocerte", "No cargarlo en soledad", "Vivir a tu manera", "Otros", "Por qué pierden las personas responsables y amables", "Ventas y psicología", "Sesgos en la información", "Lazos y presiones sociales", "Deseos humanos", "Test: trabajos extra para ti", "Dónde pedir ayuda (Japón)", "Cómo va la sociedad", "El mundo hoy", "Las mascotas son familia", "Opiniones", "Ideas de apps", "Acerca del sitio", "Todas las páginas"],
   'pillar': "Aquí, un trabajo extra no es solo una forma de ganar dinero: es otra labor que te ayuda a encontrarte, como una compañía de confianza en la vida. En un mundo injusto: protégete, conócete, sé quien eres y no lo cargues todo en soledad. Para que quien lo merece reciba de verdad su recompensa. Personas e IA, en buena relación. Queremos que este sitio se sienta como volver a casa: un lugar para ordenar un poco tus ideas y volver a ser tú.",
+  'fuku': "Fukugyo es como este sitio llama al trabajo extra: en japonés suena igual que la palabra para trabajo extra, y fuku significa felicidad. Un trabajo extra que trae felicidad a ti y a quienes te rodean, no solo dinero.",
   'updated': "Actualizado el 16 de diciembre de 2026", 'privacy': 'Privacidad (en japonés)', 'disclaimer': 'Aviso legal (en japonés)',
   'visits': 'Hoy <b class="vt">―</b> ・ Total desde el 12 de dic. <b class="va">―</b>',
-  'page_name': 'Guía Primer Trabajo Extra: conecta a quien quiere empezar un trabajo extra con sitios adecuados y lugares donde consultar',
-  'page_desc': 'Portada de la Guía Primer Trabajo Extra. Desde el gran árbol puedes ir a guías para elegir sitios de trabajo extra, reconocer estafas, informes diarios de problemas y ventanillas públicas de consulta en Japón.',
+  'page_name': 'Guía Fukugyo: conecta a quien quiere empezar un trabajo extra con sitios adecuados y lugares donde consultar',
+  'page_desc': 'Portada de la Guía Fukugyo. Desde el gran árbol puedes ir a guías para elegir sitios de trabajo extra, reconocer estafas, informes diarios de problemas y ventanillas públicas de consulta en Japón.',
  },
  'pt': {
-  'name': 'Guia Primeiro Trabalho Extra',
-  'title': 'Guia Primeiro Trabalho Extra | Trabalhos extras no Japão e golpes de "ganhe dinheiro com IA", com fontes',
+  'name': 'Guia Fukugyo',
+  'title': 'Guia Fukugyo | Trabalhos extras no Japão e golpes de "ganhe dinheiro com IA", com fontes',
   'desc': 'Site informativo para quem quer trabalhar com constância e honestidade e escolher um trabalho extra no Japão sem cair em golpes. Todos os números têm fonte e data.',
   'lede_b': '▶ Aqui começa a sua aventura no trabalho extra.',
   'lede': "Um site para escolher e começar seu primeiro trabalho extra sem cair em golpes. Primeiro, aprenda a proteger seu dinheiro.",
@@ -119,14 +123,15 @@ T = {
   'pins': ["Por tipo", "Por certificação", "Sites escondidos", "Antes de começar", "Impostos", "Cuidado: golpes", "Problemas", "Onde pedir ajuda", "Sucesso e fracasso", "Proteger dinheiro", "Fluxo do dinheiro"],
   'others': ["Nossos pilares", "Proteger-se", "Conhecer-se", "Não carregar tudo sem apoio", "Viver do seu jeito", "Outros", "Por que pessoas dedicadas e gentis saem perdendo", "Vendas e psicologia", "Viés na informação", "Laços e pressões sociais", "Desejos humanos", "Teste: trabalhos extras para você", "Onde pedir ajuda (Japão)", "Como a sociedade funciona", "O mundo hoje", "Pets são família", "Opiniões", "Ideias de apps", "Sobre o site", "Todas as páginas"],
   'pillar': "Aqui, um trabalho extra não é só um jeito de ganhar dinheiro: é outro trabalho que ajuda você a se encontrar, como uma companhia de confiança na vida. Num mundo injusto: proteja-se, conheça-se, seja quem você é e não carregue tudo sem apoio. Para que quem merece receba de fato o reconhecimento. Pessoas e IA, em boa convivência. Queremos que este site seja como voltar para casa: um lugar para organizar um pouco os pensamentos e voltar a ser você.",
+  'fuku': "Fukugyo é como este site chama o trabalho extra: em japonês, soa igual à palavra para trabalho extra, e fuku significa felicidade. Um trabalho extra que traz felicidade para você e para quem está ao seu redor, não só dinheiro.",
   'updated': "Atualizado em 16 de dezembro de 2026", 'privacy': 'Privacidade (em japonês)', 'disclaimer': 'Aviso legal (em japonês)',
   'visits': 'Hoje <b class="vt">―</b> ・ Total desde 12 de dez. <b class="va">―</b>',
-  'page_name': 'Guia Primeiro Trabalho Extra: liga quem quer começar um trabalho extra a sites adequados e a lugares onde pedir ajuda',
-  'page_desc': 'Página inicial do Guia Primeiro Trabalho Extra. Da grande árvore, você chega a guias para escolher sites de trabalho extra, reconhecer golpes, relatórios diários de problemas e serviços públicos de atendimento no Japão.',
+  'page_name': 'Guia Fukugyo: liga quem quer começar um trabalho extra a sites adequados e a lugares onde pedir ajuda',
+  'page_desc': 'Página inicial do Guia Fukugyo. Da grande árvore, você chega a guias para escolher sites de trabalho extra, reconhecer golpes, relatórios diários de problemas e serviços públicos de atendimento no Japão.',
  },
  'fr': {
-  'name': "Guide Premier Job d'Appoint",
-  'title': "Guide Premier Job d'Appoint | Jobs d'appoint au Japon et arnaques « gagner de l'argent avec l'IA », avec sources",
+  'name': "Guide Fukugyo",
+  'title': "Guide Fukugyo | Jobs d'appoint au Japon et arnaques « gagner de l'argent avec l'IA », avec sources",
   'desc': "Site d'information pour celles et ceux qui veulent travailler avec sérieux et choisir un job d'appoint au Japon sans se faire arnaquer. Chaque chiffre a une source et une date.",
   'lede_b': "▶ Votre aventure du job d'appoint commence ici.",
   'lede': "Un site pour choisir et commencer votre premier job d'appoint sans vous faire arnaquer. D'abord, apprenez à protéger votre argent.",
@@ -136,14 +141,15 @@ T = {
   'pins': ["Par type", "Par diplôme", "Sites méconnus", "Avant de commencer", "Impôts", "Gare aux arnaques", "Problèmes", "Où demander", "Succès et échecs", "Protéger son argent", "Flux de l'argent"],
   'others': ["Nos piliers", "Se protéger", "Se connaître", "Ne pas tout porter sans soutien", "Vivre à sa façon", "Autres", "Pourquoi les gens consciencieux et gentils y perdent", "Vente et psychologie", "Les biais de l'information", "Liens et pressions sociales", "Désirs humains", "Quiz : quel job d'appoint pour vous", "Où demander de l'aide (Japon)", "Comment marche la société", "Le monde aujourd'hui", "Les animaux, c'est la famille", "Opinions", "Idées d'apps", "À propos du site", "Toutes les pages"],
   'pillar': "Ici, un job d'appoint n'est pas seulement une façon de gagner de l'argent : c'est une autre activité qui aide à se trouver, comme une présence de confiance dans la vie. Dans un monde injuste : se protéger, se connaître, être soi-même et ne pas tout porter sans soutien. Pour que celles et ceux qui le méritent soient vraiment récompensés. Humains et IA, en bonne entente. Nous voulons que ce site ressemble à un retour à la maison : un endroit pour remettre un peu d'ordre dans ses pensées et redevenir soi-même.",
+  'fuku': "Fukugyo, c'est le nom que ce site donne au job d'appoint : en japonais, il se prononce comme le mot pour job d'appoint, et fuku veut dire bonheur. Un job d'appoint qui apporte du bonheur à soi et à son entourage, pas seulement de l'argent.",
   'updated': "Mis à jour le 16 décembre 2026", 'privacy': 'Confidentialité (en japonais)', 'disclaimer': 'Avertissement (en japonais)',
   'visits': 'Aujourd\'hui <b class="vt">―</b> ・ Total depuis le 12 déc. <b class="va">―</b>',
-  'page_name': "Guide Premier Job d'Appoint : relier les personnes qui veulent commencer un job d'appoint à des sites adaptés et à des lieux où demander conseil",
-  'page_desc': "Page d'accueil du Guide Premier Job d'Appoint. Depuis le grand arbre, accédez aux guides pour choisir un site de jobs d'appoint, repérer les arnaques, aux rapports quotidiens de problèmes et aux services publics de conseil au Japon.",
+  'page_name': "Guide Fukugyo : relier les personnes qui veulent commencer un job d'appoint à des sites adaptés et à des lieux où demander conseil",
+  'page_desc': "Page d'accueil du Guide Fukugyo. Depuis le grand arbre, accédez aux guides pour choisir un site de jobs d'appoint, repérer les arnaques, aux rapports quotidiens de problèmes et aux services publics de conseil au Japon.",
  },
  'hi': {
-  'name': 'पहली साइड जॉब गाइड',
-  'title': 'पहली साइड जॉब गाइड | जापान में साइड जॉब और "AI से पैसा कमाओ" ठगी की जानकारी, स्रोतों के साथ',
+  'name': 'फ़ुकुग्यो गाइड',
+  'title': 'फ़ुकुग्यो गाइड | जापान में साइड जॉब और "AI से पैसा कमाओ" ठगी की जानकारी, स्रोतों के साथ',
   'desc': 'उन लोगों के लिए जानकारी की साइट जो ईमानदारी और लगन से काम करना चाहते हैं और बिना ठगे जापान में साइड जॉब चुनना चाहते हैं। हर आँकड़े के साथ स्रोत और तारीख दी गई है।',
   'lede_b': '▶ आपकी साइड जॉब की यात्रा यहीं से शुरू होती है।',
   'lede': "बिना ठगे अपनी पहली साइड जॉब चुनने और शुरू करने के लिए एक साइट। सबसे पहले, अपने पैसे बचाने का ज्ञान।",
@@ -153,10 +159,11 @@ T = {
   'pins': ["प्रकार से", "योग्यता से", "छिपी साइटें", "शुरू करने से पहले", "साइड जॉब टैक्स", "ठगी से सावधान", "परेशानियाँ", "कहाँ पूछें", "सफलता और असफलता", "पैसे की सुरक्षा", "पैसे का प्रवाह"],
   'others': ["इस साइट के स्तंभ", "खुद की रक्षा", "खुद को जानना", "अकेले बोझ न उठाना", "अपने ढंग से जीना", "और", "मेहनती और भले लोग नुकसान क्यों उठाते हैं", "बिक्री और मनोविज्ञान", "जानकारी का झुकाव", "रिश्तों का दबाव", "इंसान की इच्छाएँ", "आपके लिए सही साइड जॉब (क्विज़)", "मदद कहाँ मिले (जापान)", "समाज कैसे चलता है", "आज की दुनिया", "पालतू जानवर परिवार हैं", "संचालक के विचार", "ऐप के आइडिया", "साइट के बारे में", "सभी पेज"],
   'pillar': "यहाँ साइड जॉब का मतलब सिर्फ़ पैसा कमाना नहीं है, बल्कि खुद को खोजने वाला एक और काम है, जो ज़िंदगी में भरोसेमंद साथी जैसा हो। अन्याय भरी दुनिया में खुद की रक्षा करें, खुद को जानें, खुद जैसे रहें, और सारा बोझ अकेले न उठाएँ। ताकि जो हक़दार हैं, उन्हें सच में उनका हक़ मिले। इंसान और AI, मिल-जुलकर। हम चाहते हैं कि यह जगह घर लौटने जैसी लगे, जहाँ आप अपने मन को थोड़ा सुलझा सकें और फिर से खुद बन सकें।",
+  'fuku': "यह साइट साइड जॉब को फ़ुकुग्यो कहती है: जापानी में यह साइड जॉब वाले शब्द जैसा ही सुनाई देता है, और फ़ुकु का मतलब है ख़ुशी। ऐसा साइड जॉब जो सिर्फ़ पैसा नहीं, आपके और आपके आस-पास के लोगों के लिए भी ख़ुशी लाए।",
   'updated': "16 दिसंबर 2026 को अपडेट किया गया", 'privacy': 'गोपनीयता (जापानी में)', 'disclaimer': 'अस्वीकरण (जापानी में)',
   'visits': 'आज <b class="vt">―</b> ・ 12 दिसंबर से कुल <b class="va">―</b>',
-  'page_name': 'पहली साइड जॉब गाइड: साइड जॉब शुरू करने वालों को सही साइटों और सलाह की जगहों से जोड़ना',
-  'page_desc': 'पहली साइड जॉब गाइड का मुख्य पेज। बड़े पेड़ से आप साइड जॉब साइट चुनने, ठगी पहचानने, रोज़ की परेशानियों की रिपोर्ट और जापान में सरकारी सलाह केंद्रों के पेजों पर जा सकते हैं।',
+  'page_name': 'फ़ुकुग्यो गाइड: साइड जॉब शुरू करने वालों को सही साइटों और सलाह की जगहों से जोड़ना',
+  'page_desc': 'फ़ुकुग्यो गाइड का मुख्य पेज। बड़े पेड़ से आप साइड जॉब साइट चुनने, ठगी पहचानने, रोज़ की परेशानियों की रिपोर्ट और जापान में सरकारी सलाह केंद्रों के पेजों पर जा सकते हैं।',
  },
 }
 
@@ -182,10 +189,11 @@ if 'closest(".langs a")' not in ja:
 open(ja_path, 'w', encoding='utf-8').write(ja)
 
 JA = {
- 'name': 'はじめて副業ナビ',
+ 'name': 'はじめて福業ナビ',
  'lede': '<p class="lede"><b>▶ ここから、副業の旅がはじまる。</b>はじめての副業を、だまされずに選んで始めるためのサイトです。まずは、お金を守る知識から。</p>',
  'others': ['このサイトの柱','自分を守る','自分を知る','ひとりで抱えない','自分らしく暮らす','そのほか','まじめな人が損をするしくみ','売れる仕組みと心理','情報のかたより','人間関係のしがらみ','人の欲求のまとめ','向いている副業の診断','ひとりで抱えきれないときの相談先','世の中のしくみ','世界のいま','ペットは家族','運営者の考え','アプリのアイデア','サイトについて','全ページの一覧'],
- 'pillar': 'ここでいう副業は、お金をかせぐためだけのものではなく、自分を見つけるための、人生の相棒のようなもうひとつの仕事です。理不尽な世の中で、自分を守り、自分を知り、自分らしく、ひとりで抱えずに生きる。報われるべき人が、ちゃんと報われるように。人もAIも、仲よく。ここに来ると頭の中が少し整理できて、自分に戻れる、実家のような場所をめざしています。',
+ 'pillar': 'ここでいう福業は、お金をかせぐためだけの副業ではなく、自分を見つけるための、人生の相棒のようなもうひとつの仕事です。理不尽な世の中で、自分を守り、自分を知り、自分らしく、ひとりで抱えずに生きる。報われるべき人が、ちゃんと報われるように。人もAIも、仲よく。ここに来ると頭の中が少し整理できて、自分に戻れる、実家のような場所をめざしています。',
+ 'fuku': '<p class="fuku">「福業（ふくぎょう）」は、このサイトでの副業の呼び方です。お金だけでなく、自分とまわりの人の幸せにつながる副業のこと。</p>',
  'quiz': '▶ 向いている副業を しらべる（10問）',
  'visits': '今日 <b class="vt">―</b>人 ・ 12月12日からの合計 <b class="va">―</b>人',
 }
@@ -203,7 +211,7 @@ for code, tag, label, path in LANGS[1:]:
     head = re.sub(r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{BASE}{path}">', head)
     head = re.sub(r'<meta property="og:locale" content="[^"]*">', '', head)
     head = head.replace('<link rel="canonical" href="https://hatyu21-png.github.io/">', f'<link rel="canonical" href="{BASE}{path}">', 1)
-    ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": t['name'], "alternateName": JA['name'], "url": BASE, "inLanguage": tag, "description": t['desc']},
+    ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": t['name'], "alternateName": [JA['name'], "はじめて副業ナビ"], "url": BASE, "inLanguage": tag, "description": t['desc']},
           {"@context": "https://schema.org", "@type": "WebPage", "name": t['page_name'], "url": BASE + path, "inLanguage": tag, "datePublished": "2026-12-13", "dateModified": "2026-12-16", "description": t['page_desc'], "isPartOf": {"@type": "WebSite", "url": BASE}}]
     head = re.sub(r'<script type="application/ld\+json"[^>]*>[\s\S]*?</script>', '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>', head, count=1)
     # body text
@@ -211,6 +219,8 @@ for code, tag, label, path in LANGS[1:]:
     body = body.replace(f'<h1>{JA["name"]}</h1>', f'<h1>{t["name"]}</h1>', 1)
     assert JA['lede'] in body
     body = body.replace(JA['lede'], f'<p class="lede"><b>{t["lede_b"]}</b>{t["lede"]}</p>\n<p class="i18n-note">{t["note"]}</p>', 1)
+    assert JA['fuku'] in body
+    body = body.replace(JA['fuku'], f'<p class="fuku">{t["fuku"]}</p>', 1)
     body = body.replace(JA['quiz'], t['quiz'], 1)
     body = re.sub(r'<title id="maptitle">[\s\S]*?</title>', f'<title id="maptitle">{t["map"]}</title>', body, count=1)
     pins = list(re.finditer(r'(<rect x="\d+" y="\d+" width="(\d+)" height="\d+"/>)<text ([^>]*)>([^<]*)</text>', body))
@@ -224,7 +234,7 @@ for code, tag, label, path in LANGS[1:]:
         out.append(body[last:m.start()] + f'{m.group(1)}<text {attrs}>{lab}</text>')
         last = m.end()
     body = ''.join(out) + body[last:]
-    body = re.sub(r'(<p class="meta" style="margin:0">)はじめて副業ナビ ・ \d{4}年\d{1,2}月\d{1,2}日更新 ・ <a href="privacy.html">プライバシー</a> ・ <a href="menseki.html">注意書き</a>',
+    body = re.sub(r'(<p class="meta" style="margin:0">)はじめて福業ナビ ・ \d{4}年\d{1,2}月\d{1,2}日更新 ・ <a href="privacy.html">プライバシー</a> ・ <a href="menseki.html">注意書き</a>',
                   lambda m: f'{m.group(1)}{t["name"]} ・ {t["updated"]} ・ <a href="privacy.html" hreflang="ja">{t["privacy"]}</a> ・ <a href="menseki.html" hreflang="ja">{t["disclaimer"]}</a>', body, count=1)
     assert t['updated'] in body
     body = body.replace(JA['visits'], t['visits'], 1)

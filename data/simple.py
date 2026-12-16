@@ -212,14 +212,14 @@ def add_seo(s, name):
     title = re.sub(r'<[^>]+>', '', h1.group(1)).strip() if h1 else name
     url = SITE_URL + name
     blocks = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "はじめて副業ナビ", "item": SITE_URL},
+        {"@type": "ListItem", "position": 1, "name": "はじめて福業ナビ", "item": SITE_URL},
         {"@type": "ListItem", "position": 2, "name": title, "item": url}]}]
     if not re.search(r'"@type":\s*"(WebPage|CollectionPage|Article)"', s):
         t = re.search(r'<title>([\s\S]*?)</title>', s)
         d = re.search(r'<meta name="description" content="([^"]*)"', s)
         wp = {"@context": "https://schema.org", "@type": "WebPage", "name": t.group(1) if t else title,
               "url": url, "inLanguage": "ja",
-              "isPartOf": {"@type": "WebSite", "name": "はじめて副業ナビ", "url": SITE_URL}}
+              "isPartOf": {"@type": "WebSite", "name": "はじめて福業ナビ", "url": SITE_URL}}
         if d: wp["description"] = d.group(1)
         dm = page_date(s)
         if dm: wp["dateModified"] = dm

@@ -122,7 +122,7 @@ FAQ = [
 ld = json.dumps([
  {"@context": "https://schema.org", "@type": "WebPage", "name": "情報のかたより", "url": "https://hatyu21-png.github.io/katayori.html",
   "inLanguage": "ja", "dateModified": CHECKED_ISO,
-  "isPartOf": {"@type": "WebSite", "name": "はじめて副業ナビ", "url": "https://hatyu21-png.github.io/"},
+  "isPartOf": {"@type": "WebSite", "name": "はじめて福業ナビ", "url": "https://hatyu21-png.github.io/"},
   "description": "ネットのお金の情報や画面の作りが、どれくらいかたよっているかを、公的な数字と出典つきのグラフで見せるページ。運営者の考えは、事実と分けて書いています。"},
  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
    {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": t}} for q, t in FAQ]}],
@@ -134,13 +134,13 @@ page = f'''<!DOCTYPE html>
 <head>
 {GA}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>情報のかたより：数字とグラフで見る｜はじめて副業ナビ</title>
+<title>情報のかたより：数字とグラフで見る｜はじめて福業ナビ</title>
 <meta name="description" content="ネットのお金の情報や画面の作りが、どれくらいかたよっているかを、公的な数字と出典つきのグラフで見せます。運営者の考えは、事実と分けて書いています。">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://hatyu21-png.github.io/katayori.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:site_name" content="はじめて副業ナビ">
+<meta property="og:site_name" content="はじめて福業ナビ">
 <meta property="og:title" content="情報のかたより">
 <meta property="og:url" content="https://hatyu21-png.github.io/katayori.html">
 <meta property="og:description" content="ネットのお金の情報と画面の作りのかたよりを、出典つきのグラフで。">
@@ -154,7 +154,7 @@ page = f'''<!DOCTYPE html>
 <body>
 {sprite}
 <header class="band"><div class="wrap">
-<a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>
+<a class="tab" href="./" style="text-decoration:none">はじめて福業ナビ</a>
 <h1>情報のかたより</h1>
 <p class="lede">お金の話は「増やす」に、ネットの画面は「買わせる」にかたよりがちです。出どころのある数字で、目で見えるようにしました。</p>
 <p class="meta">最終確認 {CHECKED} ・ 数字はすべて出典つき</p>
@@ -185,7 +185,7 @@ page = f'''<!DOCTYPE html>
 {HOW}
 </div></section>
 </main>
-<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて副業ナビ</a> ・ {CHECKED}更新</p></div></footer>
+<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて福業ナビ</a> ・ {CHECKED}更新</p></div></footer>
 </body>
 </html>
 '''

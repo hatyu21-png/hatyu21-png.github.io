@@ -173,7 +173,7 @@ FAQ = [
 LD = json.dumps([
  {"@context": "https://schema.org", "@type": "WebPage", "name": "お金と世の中が回るしくみ", "url": "https://hatyu21-png.github.io/mawaru.html", "inLanguage": "ja",
   "description": "家計・会社・銀行・国のあいだでお金がどう回っているかを、理由と公的な出典つきで説明するページ。",
-  "isPartOf": {"@type": "WebSite", "name": "はじめて副業ナビ", "url": "https://hatyu21-png.github.io/"}, "dateModified": "2026-12-15",
+  "isPartOf": {"@type": "WebSite", "name": "はじめて福業ナビ", "url": "https://hatyu21-png.github.io/"}, "dateModified": "2026-12-15",
   "citation": [u for u, _ in S.values()]},
  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": t}} for q, t in FAQ]},
 ], ensure_ascii=False)
@@ -184,13 +184,13 @@ page = f'''<!DOCTYPE html>
 <head>
 {GA}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>お金と世の中が回るしくみ｜はじめて副業ナビ</title>
+<title>お金と世の中が回るしくみ｜はじめて福業ナビ</title>
 <meta name="description" content="家計・会社・銀行・国のあいだで、お金がどう回っているか。給料、買い物、預金、貸し出し、金利、税金、社会保険、物価、ネットの仲介手数料を、理由と出典つきでやさしく説明します。">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://hatyu21-png.github.io/mawaru.html">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:site_name" content="はじめて副業ナビ">
+<meta property="og:site_name" content="はじめて福業ナビ">
 <meta property="og:title" content="お金と世の中が回るしくみ">
 <meta property="og:url" content="https://hatyu21-png.github.io/mawaru.html">
 <meta property="og:description" content="給料、買い物、預金、貸し出し、金利、税金、物価。お金の回り方を、理由と出典つきで。">
@@ -204,7 +204,7 @@ page = f'''<!DOCTYPE html>
 <body>
 {sprite}
 <header class="band"><div class="wrap">
-<a class="tab" href="./" style="text-decoration:none">はじめて副業ナビ</a>
+<a class="tab" href="./" style="text-decoration:none">はじめて福業ナビ</a>
 <div class="title-row">{ART}<h1>お金と世の中が回るしくみ</h1></div>
 <p class="lede">世の中はどうなっているのか。働く人、会社、銀行、国のあいだを、お金がどう回っているかを、理由と出典つきでやさしく説明します。</p>
 <p class="meta">最終確認 {CHECKED} ・ 公的な機関や各社の公式ページの説明をもとにしています</p>
@@ -212,7 +212,7 @@ page = f'''<!DOCTYPE html>
 <nav aria-label="ページ内の目次"><div class="in"><a href="./">トップへ</a><a href="annai.html#mamoru">お金を守る</a><a href="nagare.html">お金の流れ</a></div></nav>
 <main>
 {''.join(SECS)}{FAQ_HTML}</main>
-<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて副業ナビ</a> ・ {CHECKED}更新</p></div></footer>
+<footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて福業ナビ</a> ・ {CHECKED}更新</p></div></footer>
 </body>
 </html>
 '''
