@@ -122,7 +122,7 @@ page = f'''<!DOCTYPE html>
 <section class="band sec" id="ask"><div class="wrap">
 <h2>困ったときの相談先</h2>
 <div class="grid2">
-<div class="item"><div class="ih"><span class="dot">{ic("phone")}</span><h3>金融庁 金融サービス利用者相談室</h3></div><p>電話 0570-050-588。平日の10時から17時です。詐欺的な投資の相談ができます。</p><p class="src"><a href="{FSA_SNS}" target="_blank" rel="noopener">金融庁</a></p></div>
+<div class="item"><div class="ih"><span class="dot">{ic("phone")}</span><h3>金融庁 金融サービス利用者相談室</h3></div><p>電話 0570-016811。平日の10時から17時です。詐欺的な投資の相談ができます。</p><p class="src"><a href="{FSA_SNS}" target="_blank" rel="noopener">金融庁</a></p></div>
 <div class="item"><div class="ih"><span class="dot r">{ic("phone")}</span><h3>警察相談専用電話 #9110</h3></div><p>詐欺の疑いが強いときや、すでにお金を払ってしまったときに。受付は原則として平日8時30分から17時15分です。</p><p class="src"><a href="{FSA_SNS}" target="_blank" rel="noopener">金融庁</a></p></div>
 <div class="item"><div class="ih"><span class="dot">{ic("phone")}</span><h3>消費者ホットライン 188</h3></div><p>講座や副業の契約で困ったときに、近くの消費生活センターにつながります。</p><p class="src"><a href="https://www.kokusen.go.jp/news/data/n-20260519_1.html" target="_blank" rel="noopener">国民生活センター</a></p></div>
 <div class="item"><div class="ih"><span class="dot r">{ic("undo")}</span><h3>「お金を取り戻します」に注意</h3></div><p>被害にあった人に、被害金を取り戻せると期待させて契約させる業者とのトラブルが起きています。その場で契約しないでください。</p><p class="src"><a href="https://www.kokusen.go.jp/news/data/n-20261201_1.html" target="_blank" rel="noopener">国民生活センター、2026年12月1日</a></p></div>
