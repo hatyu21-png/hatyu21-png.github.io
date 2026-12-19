@@ -125,8 +125,11 @@ page = f'''<!DOCTYPE html>
 <div class="item"><div class="ih"><span class="dot">{ic("phone")}</span><h3>金融庁 金融サービス利用者相談室</h3></div><p>電話 0570-016811。平日の10時から17時です。詐欺的な投資の相談ができます。</p><p class="src"><a href="{FSA_SNS}" target="_blank" rel="noopener">金融庁</a></p></div>
 <div class="item"><div class="ih"><span class="dot r">{ic("phone")}</span><h3>警察相談専用電話 #9110</h3></div><p>詐欺の疑いが強いときや、すでにお金を払ってしまったときに。受付は原則として平日8時30分から17時15分です。</p><p class="src"><a href="{FSA_SNS}" target="_blank" rel="noopener">金融庁</a></p></div>
 <div class="item"><div class="ih"><span class="dot">{ic("phone")}</span><h3>消費者ホットライン 188</h3></div><p>講座や副業の契約で困ったときに、近くの消費生活センターにつながります。</p><p class="src"><a href="https://www.kokusen.go.jp/news/data/n-20260519_1.html" target="_blank" rel="noopener">国民生活センター</a></p></div>
-<div class="item"><div class="ih"><span class="dot r">{ic("undo")}</span><h3>「お金を取り戻します」に注意</h3></div><p>被害にあった人に、被害金を取り戻せると期待させて契約させる業者とのトラブルが起きています。その場で契約しないでください。</p><p class="src"><a href="https://www.kokusen.go.jp/news/data/n-20261201_1.html" target="_blank" rel="noopener">国民生活センター、2026年12月1日</a></p></div>
+<div class="item"><div class="ih"><span class="dot">{ic("phone")}</span><h3>金融庁 詐欺的な投資に関する相談ダイヤル</h3></div><p>電話 0570-050588。平日の10時から17時です。あやしい投資の誘いを相談できます。</p><p class="src"><a href="https://www.fsa.go.jp/news/r5/sonota/20240619/toshisagi.html" target="_blank" rel="noopener">金融庁、2024年6月19日</a></p></div>
+<div class="item"><div class="ih"><span class="dot">{ic("phone")}</span><h3>日本貸金業協会 貸金業相談・紛争解決センター</h3></div><p>電話 0570-051-051。平日の9時から17時です。借金、返済、貸付自粛の相談ができます。</p><p class="src"><a href="https://www.j-fsa.or.jp/personal/" target="_blank" rel="noopener">日本貸金業協会</a></p></div>
+<div class="item"><div class="ih"><span class="dot">{ic("phone")}</span><h3>法テラス・サポートダイヤル</h3></div><p>電話 0570-078374。平日の9時から21時、土曜の9時から17時です。法律のもめごとの相談先を案内しています。</p><p class="src"><a href="https://www.houterasu.or.jp/site/soudanmadoguchi-houseido/support-dial.html" target="_blank" rel="noopener">法テラス</a></p></div>
 </div>
+<p class="intro" style="margin-top:16px">もう払ってしまったときの手順は<a href="annai.html#paid">はじめての副業ガイド</a>に、「お金を取り戻します」という業者への注意は上の<a href="#news">最近の注意情報</a>にあります。つらい気持ちのときの相談先は<a href="furimawasarenai.html#soudan">振り回されない・ためこまないしくみ</a>にまとめています。</p>
 </div></section>
 </main>
 <footer class="band"><div class="wrap"><p class="meta" style="margin:0"><a href="./">はじめて福業ナビ</a> ・ {e(checked)}更新</p></div></footer>

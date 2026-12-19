@@ -41,8 +41,8 @@ REMEMBER = ('<script>document.addEventListener("click",function(e){var a=e.targe
 T = {
  'en': {
   'name': 'Fukugyo Navi',
-  'title': 'Fukugyo Navi | Side jobs in Japan and "make money with AI" scams, with sources',
-  'desc': 'An information site for people who want to work steadily and honestly and choose a side job in Japan without getting scammed. Sources and dates for every figure.',
+  'title': 'Fukugyo Navi | Side jobs in Japan without getting scammed, and how to protect yourself, with sources',
+  'desc': 'A side-job site for protecting yourself, knowing yourself and living your own way in an unfair world. How to choose a side job in Japan, spot scams, protect your money, how the mind and relationships work, and where to get help, with public sources and dates.',
   'lede_b': '▶ Your side-job adventure starts here.',
   'lede': "A site for choosing and starting your first side job without getting scammed. First, learn how to protect your money.",
   'note': 'This site covers side jobs and rules in Japan. Most pages are in Japanese for now, and we are translating them step by step.',
@@ -59,8 +59,8 @@ T = {
  },
  'zh': {
   'name': '福业导航',
-  'title': '福业导航｜日本的副业与“用AI赚钱”诈骗知识（附出处）',
-  'desc': '为想踏实做事、不被骗地选择日本副业的人准备的信息网站。所有数字都附有出处和日期。',
+  'title': '福业导航｜在日本做副业不被骗，学会保护自己（附出处）',
+  'desc': '在不讲理的世界里保护自己、了解自己、活出自己的副业（福业）网站。用公共机构和研究的出处与日期，简明介绍日本副业的选择方法、识别诈骗、保护钱财的机制、心理与人际关系的机制以及咨询窗口。',
   'lede_b': '▶ 副业之旅，从这里开始。',
   'lede': "这是一个帮助你不被骗地选择并开始第一份副业的网站。首先，学习守护钱财的知识。",
   'note': '本站介绍日本的副业和相关规定。目前大部分页面仍是日文，我们会逐步翻译。',
@@ -77,8 +77,8 @@ T = {
  },
  'ko': {
   'name': '행복 부업 내비',
-  'title': '행복 부업 내비｜일본의 부업과 “AI로 돈 벌기” 사기에 대한 지식(출처 포함)',
-  'desc': '성실하게 꾸준히 하고 싶은 사람이 속지 않고 일본에서 부업을 고르기 위한 정보 사이트입니다. 모든 숫자에 출처와 날짜를 달았습니다.',
+  'title': '행복 부업 내비｜속지 않는 부업과 나를 지키는 지식(출처 포함)',
+  'desc': '불합리한 세상에서 나를 지키고, 나를 알고, 나답게 살기 위한 부업 사이트입니다. 일본에서 부업 고르는 법, 사기 구별법, 돈을 지키는 구조, 마음과 인간관계의 구조, 상담 창구를 공적 기관과 연구의 출처, 날짜와 함께 쉽게 정리했습니다.',
   'lede_b': '▶ 여기서 부업 여행이 시작됩니다.',
   'lede': "처음 하는 부업을 속지 않고 골라서 시작하기 위한 사이트입니다. 먼저 돈을 지키는 지식부터.",
   'note': '이 사이트는 일본의 부업과 규칙을 다룹니다. 지금은 대부분의 페이지가 일본어이며, 차례로 번역하고 있습니다.',
@@ -95,8 +95,8 @@ T = {
  },
  'es': {
   'name': 'Guía Fukugyo',
-  'title': 'Guía Fukugyo | Trabajos extra en Japón y estafas de "gana dinero con IA", con fuentes',
-  'desc': 'Sitio informativo para quienes quieren trabajar con constancia y honestidad y elegir un trabajo extra en Japón sin caer en estafas. Todas las cifras llevan fuente y fecha.',
+  'title': 'Guía Fukugyo | Trabajos extra en Japón sin caer en estafas y cómo protegerte, con fuentes',
+  'desc': 'Un sitio sobre trabajos extra para protegerte, conocerte y vivir a tu manera en un mundo injusto. Cómo elegir un trabajo extra en Japón, reconocer estafas, proteger tu dinero, cómo funcionan la mente y las relaciones, y dónde pedir ayuda, con fuentes públicas y fechas.',
   'lede_b': '▶ Aquí empieza tu aventura del trabajo extra.',
   'lede': "Un sitio para elegir y empezar tu primer trabajo extra sin caer en estafas. Primero, aprende a proteger tu dinero.",
   'note': 'Este sitio trata sobre los trabajos extra y las reglas en Japón. Por ahora la mayoría de las páginas están en japonés y las estamos traduciendo poco a poco.',
@@ -113,8 +113,8 @@ T = {
  },
  'pt': {
   'name': 'Guia Fukugyo',
-  'title': 'Guia Fukugyo | Trabalhos extras no Japão e golpes de "ganhe dinheiro com IA", com fontes',
-  'desc': 'Site informativo para quem quer trabalhar com constância e honestidade e escolher um trabalho extra no Japão sem cair em golpes. Todos os números têm fonte e data.',
+  'title': 'Guia Fukugyo | Trabalhos extras no Japão sem cair em golpes e como se proteger, com fontes',
+  'desc': 'Um site sobre trabalhos extras para se proteger, se conhecer e viver do seu jeito em um mundo injusto. Como escolher um trabalho extra no Japão, reconhecer golpes, proteger seu dinheiro, como funcionam a mente e os relacionamentos, e onde pedir ajuda, com fontes públicas e datas.',
   'lede_b': '▶ Aqui começa a sua aventura no trabalho extra.',
   'lede': "Um site para escolher e começar seu primeiro trabalho extra sem cair em golpes. Primeiro, aprenda a proteger seu dinheiro.",
   'note': 'Este site trata de trabalhos extras e regras no Japão. Por enquanto, a maioria das páginas está em japonês, e estamos traduzindo aos poucos.',
@@ -131,8 +131,8 @@ T = {
  },
  'fr': {
   'name': "Guide Fukugyo",
-  'title': "Guide Fukugyo | Jobs d'appoint au Japon et arnaques « gagner de l'argent avec l'IA », avec sources",
-  'desc': "Site d'information pour celles et ceux qui veulent travailler avec sérieux et choisir un job d'appoint au Japon sans se faire arnaquer. Chaque chiffre a une source et une date.",
+  'title': "Guide Fukugyo | Jobs d'appoint au Japon sans se faire arnaquer, et se protéger, avec sources",
+  'desc': "Un site sur les jobs d'appoint pour se protéger, mieux se connaître et vivre à sa façon dans un monde injuste. Choisir un job d'appoint au Japon, repérer les arnaques, protéger son argent, comprendre l'esprit et les relations, et savoir où demander de l'aide, avec des sources publiques et datées.",
   'lede_b': "▶ Votre aventure du job d'appoint commence ici.",
   'lede': "Un site pour choisir et commencer votre premier job d'appoint sans vous faire arnaquer. D'abord, apprenez à protéger votre argent.",
   'note': "Ce site porte sur les jobs d'appoint et les règles au Japon. Pour l'instant, la plupart des pages sont en japonais, et nous les traduisons peu à peu.",
@@ -149,8 +149,8 @@ T = {
  },
  'hi': {
   'name': 'फ़ुकुग्यो गाइड',
-  'title': 'फ़ुकुग्यो गाइड | जापान में साइड जॉब और "AI से पैसा कमाओ" ठगी की जानकारी, स्रोतों के साथ',
-  'desc': 'उन लोगों के लिए जानकारी की साइट जो ईमानदारी और लगन से काम करना चाहते हैं और बिना ठगे जापान में साइड जॉब चुनना चाहते हैं। हर आँकड़े के साथ स्रोत और तारीख दी गई है।',
+  'title': 'फ़ुकुग्यो गाइड | जापान में बिना ठगे साइड जॉब और खुद को बचाने की जानकारी, स्रोतों के साथ',
+  'desc': 'एक अन्यायपूर्ण दुनिया में खुद को बचाने, खुद को जानने और अपने ढंग से जीने के लिए साइड जॉब की साइट। जापान में साइड जॉब कैसे चुनें, ठगी कैसे पहचानें, अपना पैसा कैसे बचाएँ, मन और रिश्ते कैसे काम करते हैं, और मदद कहाँ मिलती है, यह सब सरकारी स्रोतों और तारीखों के साथ।',
   'lede_b': '▶ आपकी साइड जॉब की यात्रा यहीं से शुरू होती है।',
   'lede': "बिना ठगे अपनी पहली साइड जॉब चुनने और शुरू करने के लिए एक साइट। सबसे पहले, अपने पैसे बचाने का ज्ञान।",
   'note': 'यह साइट जापान की साइड जॉब और नियमों के बारे में है। अभी ज़्यादातर पेज जापानी में हैं, और हम उनका धीरे-धीरे अनुवाद कर रहे हैं।',
